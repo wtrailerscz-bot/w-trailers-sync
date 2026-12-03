@@ -17,8 +17,10 @@ s dodavatelem VAPP (vapp.cz). Majitel: Dzejby. Komunikace česky, stručně.
 2. `cd sync && nohup python3 check.py > ../work/check.log 2>&1 &` – trvá cca 30 min (šetrné tempo vůči VAPP).
    Čekej, dokud v logu není `hotovo:`. Pokud skončí chybou, zkus jednou znovu; pak to uveď v reportu a skonči.
 3. `python3 build_feed.py` → feed/stock.xml (ceny, dostupnost, viditelnost existujících produktů).
-4. Nové produkty (max **60 za běh**):
-   `python3 new_products.py prepare 60` → work/new/<kód>/source.json + images/<kód>/*.jpg
+4. Nové produkty – zpracuj **všechny** kandidáty ze state/candidates.json, a to po dávkách po 20:
+   `python3 new_products.py prepare 20` → work/new/<kód>/source.json + images/<kód>/*.jpg, pak pro každý z nich
+   napiš content (viz níže), `git add -A && git commit -m "Nové produkty – dávka" && git push` a pokračuj další dávkou,
+   dokud `prepare` nic nepřipraví. Díky průběžným commitům další běh naváže, kdyby se tento přerušil.
    Pro každý připravený produkt:
    - Prohlédni si fotky (jedna koláž všech fotek produktu stačí). Když je na fotce zbytek vodoznaku, nápis
      VAPP nebo je fotka zjevně špatně (useknutý produkt, prázdná), nastav `"status": "review"` a do `notes` napiš proč.
