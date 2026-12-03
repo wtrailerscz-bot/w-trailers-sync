@@ -17,8 +17,8 @@ s dodavatelem VAPP (vapp.cz). Majitel: Dzejby. Komunikace česky, stručně.
 2. `cd sync && nohup python3 check.py > ../work/check.log 2>&1 &` – trvá cca 30 min (šetrné tempo vůči VAPP).
    Čekej, dokud v logu není `hotovo:`. Pokud skončí chybou, zkus jednou znovu; pak to uveď v reportu a skonči.
 3. `python3 build_feed.py` → feed/stock.xml (ceny, dostupnost, viditelnost existujících produktů).
-4. Nové produkty (max **10 za noc**, aby se zásobník zpracovával postupně):
-   `python3 new_products.py prepare 10` → work/new/<kód>/source.json + images/<kód>/*.jpg
+4. Nové produkty (max **60 za běh**):
+   `python3 new_products.py prepare 60` → work/new/<kód>/source.json + images/<kód>/*.jpg
    Pro každý připravený produkt:
    - Prohlédni si fotky (jedna koláž všech fotek produktu stačí). Když je na fotce zbytek vodoznaku, nápis
      VAPP nebo je fotka zjevně špatně (useknutý produkt, prázdná), nastav `"status": "review"` a do `notes` napiš proč.
@@ -30,7 +30,8 @@ s dodavatelem VAPP (vapp.cz). Majitel: Dzejby. Komunikace česky, stručně.
    - Kategorii vyber z `shop_categories` v source.json (u svítilen, blatníků, spojek, pneu… podle názvu produktu).
    - `"prepared"`: dnešní datum, `"status": "ready"` (nebo `review`).
    - Když produkt nedává smysl (díl jiné kategorie, duplikát, chybná data), dej jeho kód do state/rejected.json a vynech ho.
-5. `python3 build_new_feed.py` → feed/new.xml.
+5. `python3 build_new_feed.py` → feed/new.xml. Dokud je v state/pilot.json `"enabled": true`, jde do feedu jen pilotní
+   produkt a ostatní hotové produkty čekají (v reportu je to uvedeno). Pilotní režim vypíná jen majitel.
 6. Do state/changes.json doplň klíč `"published"`: seznam kódů ze dneška se statusem ready (pro historii), pak
    `python3 build_feed.py` znovu (uloží historii) a `python3 report.py` → work/report.html.
 7. Publikuj work/report.html jako artefakt na stejnou adresu (URL je v state/report_url.txt; pokud soubor chybí,

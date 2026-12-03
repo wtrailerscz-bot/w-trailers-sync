@@ -8,7 +8,7 @@ from xml.sax.saxutils import escape
 from common import ROOT, load
 
 RAW = 'https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/'
-KEEP_DAYS = 14
+KEEP_DAYS = 30
 
 
 def item(p):
@@ -45,6 +45,7 @@ def item(p):
 def main():
     today = datetime.date.today()
     shop = load('shop.json', {})
+    pilot = load('pilot.json', {'enabled': False, 'codes': []})
     items, n = [], 0
     for f in sorted(glob.glob(os.path.join(ROOT, 'content', '*.json'))):
         p = json.load(open(f, encoding='utf-8'))
@@ -53,6 +54,8 @@ def main():
         age = (today - datetime.date.fromisoformat(p.get('prepared', today.isoformat()))).days
         if p['code'] in shop or age > KEEP_DAYS:
             continue
+        if pilot.get('enabled') and p['code'] not in pilot.get('codes', []):
+            continue   # pilotní režim: do feedu jen pilotní produkt, ostatní čekají na schválení
         items.append(item(p))
         n += 1
     with open(os.path.join(ROOT, 'feed', 'new.xml'), 'w', encoding='utf-8') as fo:
