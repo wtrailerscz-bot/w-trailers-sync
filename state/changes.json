@@ -1,0 +1,409 @@
+{
+ "availability": [
+  {
+   "code": "100398",
+   "name": "Svítilna boční obrysová GMAK G17 s odrazkou",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 40 dnů"
+  },
+  {
+   "code": "100486",
+   "name": "Svítilna doplňková obrysová LED Fristom FT-038 I (12-36V) na držáku",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 25 dnů"
+  },
+  {
+   "code": "100523",
+   "name": "Svítilna přední obrysová LED GMAK G17, 12-24V, s odrazkou, QS150",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 40 dnů"
+  },
+  {
+   "code": "100573",
+   "name": "Svítilna přední obrysová Jokon PLR 130-WP, s odrazkou, držák, levá",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 25 dnů"
+  },
+  {
+   "code": "101197",
+   "name": "AL-KO UK 53 K-2 klín zakládací žlutý, plastový",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 21 dnů"
+  },
+  {
+   "code": "101333",
+   "name": "Upínací popruh s ráčnou VAPP 35 mm, délka 6 m, nosnost 2 t, dvojité háky",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Očekáváme pátek 15.1."
+  },
+  {
+   "code": "101737",
+   "name": "ALR 065-25 Nájezd hliníkový 2500/300 mm (2600 kg na pár)",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Očekáváme pátek 11.12."
+  },
+  {
+   "code": "102029",
+   "name": "Disk 5Jx13 ET30 (112x5)",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Dočasně nedostupné"
+  },
+  {
+   "code": "102542",
+   "name": "Kolo 155/70 R13 74N Kenda Kargotrail 3G (375 kg), 4J, ET30, 100x4 M+S",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 21 dnů"
+  },
+  {
+   "code": "110434",
+   "name": "Svítilna přední obrysová LED Fristom MD-013, 12-36V, s odrazkou",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 25 dnů"
+  },
+  {
+   "code": "367022",
+   "name": "Tažná spojka AL-KO AK 7-A, 750 kg, 35 mm, V12",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Očekáváme čtvrtek 3.12."
+  },
+  {
+   "code": "90327",
+   "name": "Lanovod brzdový KNOTT nerez 1030/1220 mm, rychlomont. (s čočkou)",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 28 dnů"
+  },
+  {
+   "code": "90328",
+   "name": "Lanovod brzdový KNOTT nerez 1430/1620 mm, rychlomont. (s čočkou)",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Obvykle 28 dnů"
+  },
+  {
+   "code": "990082",
+   "name": "Tlumič KNOTT k polonápravě Pullman",
+   "new": "Na dotaz",
+   "old": "Skladem",
+   "vapp": "Do 1 týdne"
+  }
+ ],
+ "code": [
+  {
+   "code": "990083",
+   "name": "Zástěrka KNOTT 200x230 mm",
+   "vapp_code": "110109"
+  }
+ ],
+ "date": "2026-12-03",
+ "low": [
+  {
+   "code": "100034",
+   "name": "Svítilna doplňková obrysová GMAK G05/1 (MU-15, závěsná)",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "100035",
+   "name": "Svítilna doplňková obrysová GMAK G06/3 (130 mm)",
+   "vapp": "Skladem 6 ks"
+  },
+  {
+   "code": "100065",
+   "name": "Pneu 185 R14 C 104/102N Security TR603 M+S",
+   "vapp": "Skladem 5 ks"
+  },
+  {
+   "code": "100153",
+   "name": "Blatník plechový kombi 13''/190 mm s gumovým lemem, (2.jakost)",
+   "vapp": "Skladem 7 ks"
+  },
+  {
+   "code": "100176",
+   "name": "Svítilna Fristom FT-130 sdružená LED 12-24V, L/P-BL/BR/KO/ML/RZ, baj5",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "100255",
+   "name": "Svítilna doplňková obrysová LED WAS 295BC, 12-24V, levá 186 mm",
+   "vapp": "Skladem 6 ks"
+  },
+  {
+   "code": "100256",
+   "name": "Svítilna doplňková obrysová LED WAS 295BC, 12-24V, pravá 186 mm",
+   "vapp": "Skladem 4 ks"
+  },
+  {
+   "code": "100257",
+   "name": "Svítilna doplňková obrysová LED WAS W21.7RF 299BC, 12-24V, levá 108 mm",
+   "vapp": "Skladem 3 ks"
+  },
+  {
+   "code": "100258",
+   "name": "Svítilna doplňková obrysová LED WAS W21.7RF 299BC, 12-24V, pravá 108 mm",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "100259",
+   "name": "Svítilna doplňková obrysová LED WAS 296BC, 12-24V, P/L 78 mm",
+   "vapp": "Skladem 1 ks"
+  },
+  {
+   "code": "100393",
+   "name": "Svítilna doplňková obrysová GMAK G02",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "100404",
+   "name": "Svítilna Fristom FT-270 sdružená LED 12V, L-BL/BR/KO/ML, int. kontrolbox, baj5, IP68",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "100408",
+   "name": "Svítilna Fristom FT-270 sdružená LED 12V, P-BL/BR/KO/CO, int. kontrolbox, baj5, IP68",
+   "vapp": "Skladem 4 ks"
+  },
+  {
+   "code": "100474",
+   "name": "Svítilna Aspöck Multipoint I sdružená, L-BL/BR/KO/ML/RZ, baj5",
+   "vapp": "Skladem 4 ks"
+  },
+  {
+   "code": "100617",
+   "name": "Svítilna doplňková obrysová LED WAS W107/820I (12-24V)",
+   "vapp": "Skladem 5 ks"
+  },
+  {
+   "code": "100677",
+   "name": "Svítilna přední obrysová LED WAS W44/217Z, 12-24V, s odrazkou, na držáku",
+   "vapp": "Skladem 5 ks"
+  },
+  {
+   "code": "100706",
+   "name": "Tažná spojka Winterhoff WW 8-B, 800 kg, 60 mm, V10",
+   "vapp": "Skladem 5 ks"
+  },
+  {
+   "code": "100756",
+   "name": "Závěr bočnic – přezka BV 70-1 (bez protikusu, bez pojistky)",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "100807",
+   "name": "Svítilna Fristom FT-130 sdružená LED 12-24V, L/P-BL/BR/KO/ML, baj5",
+   "vapp": "Skladem 6 ks"
+  },
+  {
+   "code": "100905",
+   "name": "Kolová jednotka AL-KO nebrzděná pro nápravy STARR LS 750 kg, 100x4 / 1 ks",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "100933",
+   "name": "Redukce zásuvky 13>7 pólů krátká JAEGER",
+   "vapp": "Skladem posledních > 10 ks"
+  },
+  {
+   "code": "101165",
+   "name": "Svítilna přední obrysová LED WAS W198, 12-24V, eliptická, neon efekt, na držáku",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "101420",
+   "name": "Opěrné kolečko automatické Winterhoff VK 60-BH-200 VBB, 250 kg",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "101561",
+   "name": "Lanovod brzdový KNOTT 630/840 mm, závit M8",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "101731",
+   "name": "ALR 065-15 Nájezd hliníkový 1500/300 mm (3200 kg na pár)",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "101738",
+   "name": "ALR 065-30 Nájezd hliníkový 3000/300 mm (1900 kg na pár)",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "101750",
+   "name": "ALR 087-30 Nájezd hliníkový 3000/350 mm (2600 kg na pár)",
+   "vapp": "Skladem 5 ks"
+  },
+  {
+   "code": "101759",
+   "name": "ALR 136-30 Nájezd hliníkový 3000/400 mm (5250 kg na pár)",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "101785",
+   "name": "Svítilna doplňková obrysová LED WAS W140/1081L/II (12-24V) na držáku, levá, neon efekt",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "101801",
+   "name": "Svítilna Fristom FT-230 sdružená LED 12-36V, L/P-BL/BR/KO/CO, dynamický blinkr, baj5",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "101837",
+   "name": "Opěrné kolečko AL-KO 48, 225×65 mm, plastový disk, 150 kg",
+   "vapp": "Skladem 3 ks"
+  },
+  {
+   "code": "102577",
+   "name": "Svítilna Aspöck Multiled IV sdružená, L-BL/BR/KO/ML/RZ, baj5",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "102578",
+   "name": "Svítilna Aspöck Multiled IV sdružená, P-BL/BR/KO/CO/RZ, baj5",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "102642",
+   "name": "Karox ALBOX 7520 alu box na nářadí 750x350x200 mm",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "110008",
+   "name": "Blatník plast 14''/240 mm AL-KO černý",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "110657",
+   "name": "Opěrné kolečko s brzdou AL-KO 48, 200×50 mm, plastový disk, 150/90 kg",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "120000",
+   "name": "Svítilna Aspöck Earpoint III sdružená, L-BL/BR/KO/ML, baj5",
+   "vapp": "Skladem 7 ks"
+  },
+  {
+   "code": "188302",
+   "name": "Držák boxu univerzální na V oj (sada pro 1 box)",
+   "vapp": "Skladem 10 bal"
+  },
+  {
+   "code": "30166",
+   "name": "Nájezd pro motocykl 2070/190 mm (300 kg) pozink",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "30352",
+   "name": "Nájezd pro motocykl 2490/190 mm (300 kg) pozink",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "30353",
+   "name": "Nájezd pro motocykl 2070/260 mm (300 kg) pozink",
+   "vapp": "Skladem 5 ks"
+  },
+  {
+   "code": "31166",
+   "name": "Nájezd pro motocykl 2070/220 mm (300 kg) pozink",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "40003",
+   "name": "Lano k navijáku 7 mm/12,5 m (včetně háku)",
+   "vapp": "Skladem 7 ks"
+  },
+  {
+   "code": "40049",
+   "name": "Naviják KNOTT 702002 (450 kg), bez lana",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "40050",
+   "name": "Naviják AL-KO BASIC 900 A (900 kg) odním. klika s lanem 6mm/10m a odnímat. držákem",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "40051",
+   "name": "Popruh k navijáku 45 mm/7 m (včetně háku, do 850 kg)",
+   "vapp": "Skladem 5 ks"
+  },
+  {
+   "code": "50017",
+   "name": "Kolo 5,0-10 C 79M Kenda, 3,5B, ET0, 100x4",
+   "vapp": "Skladem 7 ks"
+  },
+  {
+   "code": "50031",
+   "name": "Pneu 155 R13 C 91/89N Kargomax ST-6000 M+S",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "70013",
+   "name": "Lanko pojistné AL-KO 1660 mm pro 101 VB, 161 VB",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "70138",
+   "name": "Ložisko do bubnu AL-KO 2361 EURO PLUS (80x42/h42) v setu, originál",
+   "vapp": "Skladem 6 ks"
+  },
+  {
+   "code": "82140",
+   "name": "Svítilna AJ.BA RL82 sdružená, P-BL/BR/KO/ML/RZ, baj5A/baj4A",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "90028",
+   "name": "Lanko pojistné KNOTT 1200 mm s kroužkem",
+   "vapp": "Skladem 6 ks"
+  },
+  {
+   "code": "90112",
+   "name": "Krytka náboje KNOTT pr. 64,2 mm WASSER (pro buben 200x50)",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "90125",
+   "name": "Krytka náboje DORA pr. 46,5/48,5 mm",
+   "vapp": "Skladem posledních > 10 ks"
+  },
+  {
+   "code": "90161",
+   "name": "Krytka náboje KNOTT pr. 52,1 mm WASSER (pro buben 250x40)",
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "90283",
+   "name": "Ložisko do bubnu KNOTT 250x40 (72x39/h37), SKF",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "90335",
+   "name": "Lanovod brzdový KNOTT nerez 1330/1520 mm, rychlomont. (s čočkou)",
+   "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "90380",
+   "name": "Krytka náboje BPW pr. 50,3 mm",
+   "vapp": "Skladem 7 ks"
+  }
+ ],
+ "missing": [],
+ "price": [],
+ "price_guarded": [],
+ "published": [
+  "100932"
+ ],
+ "removed": []
+}

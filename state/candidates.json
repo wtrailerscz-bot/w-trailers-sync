@@ -1,0 +1,4194 @@
+{
+ "100004": {
+  "avail": "Skladem > 10 ks",
+  "href": "/protikus-k-litinove-presce-se-stavitelnym-trmenem-p2802/",
+  "name": "Protikus k litinové přesce se stavitelným třmenem",
+  "price": 69,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/protikusy-uzaveru-c581/",
+  "vapp_category_name": "Protikusy uzávěrů"
+ },
+ "100015": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-al-ko-ak-7-d-750-kg-50x50-mm-h10v10-p40279/",
+  "name": "Tažná spojka AL-KO AK 7-D, 750 kg, 50x50 mm, H10V10",
+  "price": 323,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "100037": {
+  "avail": "Skladem > 10 ks",
+  "href": "/prezka-litinova-exzv-10-2-se-stavitelnym-trmenem-bez-protikusu-p8002/",
+  "name": "Přezka litinová EXZV 10-2 se stavitelným třmenem (bez protikusu)",
+  "price": 497,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/prezky-c582/",
+  "vapp_category_name": "Přezky"
+ },
+ "100042": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-p295/",
+  "name": "Svítilna přední obrysová Jokon/AJ.BA PLR 1007, s odrazkou",
+  "price": 162,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100052": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-sdruzena-fristom-md-2-l-p-bl-br-ko-rz-p1488/",
+  "name": "Svítilna sdružená Fristom MD-2 L/P-BL/BR/KO/RZ",
+  "price": 113,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100053": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-gmak-g02-p32199/?vid=2565",
+  "name": "Svítilna přední obrysová GMAK G02",
+  "price": 116,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100054": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-promot-lt70-sdruzena-l-p-bl-br-ko-rz-p2764/",
+  "name": "Svítilna PROMOT LT70 sdružená, L/P-BL/BR/KO/RZ",
+  "price": 184,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100060": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zastrcka-vidlice-7-pol-12v-kovova-jokon-p327/",
+  "name": "Zástrčka - vidlice 7 pól 12V kovová JOKON",
+  "price": 102,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zastrcky-c668/",
+  "vapp_category_name": "Zástrčky"
+ },
+ "100104": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lanko-pojistne-knott-s-vidlici-p30282/?vid=1272",
+  "name": "Lanko pojistné KNOTT 1700 mm s vidlicí",
+  "price": 306,
+  "shop_categories": [
+   {
+    "id": "15016",
+    "path": "Náhradní díly > Pojistná lanka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/lanka-pojistna-c728/",
+  "vapp_category_name": "Lanka pojistná"
+ },
+ "100171": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-aj-ba-fp11-sdruzena-l-p-bl-br-ko-rz-p1415/",
+  "name": "Svítilna AJ.BA FP11 sdružená, L/P-BL/BR/KO/RZ",
+  "price": 129,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100191": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-jokon-610-sdruzena-l-bl-br-ko-co-ml-baj6-p1538/",
+  "name": "Svítilna Jokon 610 sdružená, L-BL/BR/KO/CO/ML, baj6",
+  "price": 742,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100199": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-jokon-2002-sdruzena-l-bl-br-ko-ml-rz-p311/",
+  "name": "Svítilna Jokon 2002 sdružená, L-BL/BR/KO/ML/RZ",
+  "price": 424,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100224": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-doplnkova-obrysova-led-jokon-spl-2011-9-32v-qs150-p2478/",
+  "name": "Svítilna doplňková obrysová LED Jokon SPL 2011 (9-32V), QS150",
+  "price": 505,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100225": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-doplnkova-obrysova-led-jokon-spl-2011-p-r-9-32v-qs150-p33341/?vid=2479",
+  "name": "Svítilna doplňková obrysová LED Jokon SPL 2011 P-L (9-32V), QS150, levá",
+  "price": 496,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100236": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-jokon-2002-sdruzena-p-bl-br-ko-co-rz-p2570/",
+  "name": "Svítilna Jokon 2002 sdružená, P-BL/BR/KO/CO/RZ",
+  "price": 424,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100241": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-fristom-ft-130-sdruzena-led-12-24v-l-p-bl-br-ko-co-rz-baj5-p7995/",
+  "name": "Svítilna Fristom FT-130 sdružená LED 12-24V, L/P-BL/BR/KO/CO/RZ, baj5",
+  "price": 163,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100262": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-was-w61-283-12-24v-3-diody-p33340/?vid=2376",
+  "name": "Svítilna přední obrysová LED WAS W61/283, 12-24V, 3 diody",
+  "price": 179,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100263": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pojistka-uzaveru-bocnic-karhaku-na-plastove-snure-p2766/",
+  "name": "Pojistka uzávěru bočnic (karháku) na plastové šňůře",
+  "price": 48,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/karhaky-c580/",
+  "vapp_category_name": "Karháky"
+ },
+ "100271": {
+  "avail": "Skladem > 10 ks",
+  "href": "/podlozka-upinaciho-trmenu-zbf-20-po-2x-pr-12-mm-rozt-50-mm-p2901/",
+  "name": "Podložka upínacího třmenu ZBF 20-PO, 2x pr. 12 mm, rozt. 50 mm",
+  "price": 22,
+  "shop_categories": [
+   {
+    "id": "14914",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/upinaci-oka-a-misky-c684/",
+  "vapp_category_name": "Upínací oka a misky"
+ },
+ "100319": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-doplnkova-obrysova-led-was-w49-241p-12-24v-135-mm-p33343/?vid=3149",
+  "name": "Svítilna doplňková obrysová LED WAS W49/241P, 12-24V, pravá, 135 mm",
+  "price": 427,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100334": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-was-w18ud-476-sdruzena-led-12-24v-l-p-bl-br-ko-p3242/",
+  "name": "Svítilna WAS W18UD/476 sdružená LED 12-24V, L/P-BL/BR/KO",
+  "price": 593,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100343": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-was-w64-12-24-v-s-odrazkou-qs150-p32194/?vid=3336",
+  "name": "Svítilna přední obrysová LED WAS W64, 12-24V, s odrazkou, QS150",
+  "price": 240,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100369": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kabel-propojovaci-1-m-zakonceni-qs150-tesat-p351/",
+  "name": "Kabel propojovací 1 m, zakončení QS150 Tesat",
+  "price": 98,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "100382": {
+  "avail": "Skladem > 10 m",
+  "href": "/buzirka-smrstovaci-wapro-3-1-12-4-mm-metraz-p5329/",
+  "name": "Bužírka smršťovací WAPRO 3:1 (12/4 mm), metráž",
+  "price": 93,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "100391": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-gmak-g02-p32199/?vid=3509",
+  "name": "Svítilna boční obrysová GMAK G02",
+  "price": 120,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100426": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-was-w64-12-24v-elipticka-na-drzaku-p32195/?vid=3634",
+  "name": "Svítilna boční obrysová LED WAS W64, 12-24V, eliptická na držáku",
+  "price": 212,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100549": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-fristom-md-16-sdruzena-l-p-bl-br-ko-rz-p4666/",
+  "name": "Svítilna Fristom MD-16 sdružená, L/P-BL/BR/KO/RZ",
+  "price": 283,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100550": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-fristom-md-16-sdruzena-l-p-bl-br-ko-p4667/",
+  "name": "Svítilna Fristom MD-16 sdružená, L/P-BL/BR/KO",
+  "price": 283,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100552": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-fristom-ft-121-sdruzena-led-12-36v-l-p-bl-br-ko-baj5-p6501/",
+  "name": "Svítilna Fristom FT-121 sdružená LED 12-36V, L/P-BL/BR/KO, baj5",
+  "price": 647,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100553": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-was-w97-1-12-24v-plocha-p33328/?vid=4711",
+  "name": "Svítilna boční obrysová LED WAS W97.1, 12-24V, plochá",
+  "price": 138,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100558": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-was-w97-1-12-24v-plocha-p33328/?vid=4713",
+  "name": "Svítilna zadní obrysová LED WAS W97.1, 12-24V, plochá",
+  "price": 138,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100570": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-jokon-pl-115-p298/",
+  "name": "Svítilna přední obrysová Jokon PL 115",
+  "price": 108,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100577": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-doplnkova-obrysova-jokon-spl-115-p3506/",
+  "name": "Svítilna doplňková obrysová Jokon SPL 115",
+  "price": 188,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100580": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zasuvka-15-pol-24v-tesat-p4785/",
+  "name": "Zásuvka 15 pól 24V TESAT",
+  "price": 852,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zasuvky-c570/",
+  "vapp_category_name": "Zásuvky"
+ },
+ "100608": {
+  "avail": "Skladem > 10 ks",
+  "href": "/prodluzovaci-kabel-o-delce-3-2-m-spiralovy-1x-zastrcka-1x-zasuvka-kabelova-7-pol-12v-p5321/",
+  "name": "Prodlužovací kabel o délce 3,2 m spirálový, 1x zástrčka, 1x zásuvka kabelová 7 pól 12V",
+  "price": 680,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "100623": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-fristom-ft-088-sdruzena-p-bl-br-ko-ml-rz-baj5-p5654/",
+  "name": "Svítilna Fristom FT-088 sdružená, P-BL/BR/KO/ML/RZ, baj5",
+  "price": 404,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "100629": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zastrcka-vidlice-7-pol-12v-kovova-beo-p5949/",
+  "name": "Zástrčka - vidlice 7 pól 12V kovová BEO",
+  "price": 113,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zastrcky-c668/",
+  "vapp_category_name": "Zástrčky"
+ },
+ "100631": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zasuvka-7-pol-12v-kovova-b-o-p5951/",
+  "name": "Zásuvka 7 pól 12V kovová B.O.",
+  "price": 115,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zasuvky-c570/",
+  "vapp_category_name": "Zásuvky"
+ },
+ "100635": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zasuvka-7-pol-12v-plast-kulata-b-o-p5952/",
+  "name": "Zásuvka 7 pól 12V plast kulatá B.O.",
+  "price": 76,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zasuvky-c570/",
+  "vapp_category_name": "Zásuvky"
+ },
+ "100676": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-was-w44-217z-12-24v-s-odrazkou-na-drzaku-p33332/?vid=6342",
+  "name": "Svítilna boční obrysová LED WAS W44/217Z, 12-24V, s odrazkou, na držáku",
+  "price": 171,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100702": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-p20684/",
+  "name": "Tažná spojka AL-KO AK 7-C, 750 kg, 70 mm, V12",
+  "price": 586,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "100711": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-ww-bsch-30-1-nerozebiratelny-p986/",
+  "name": "Pant bočnic WW BSCH 30-1, nerozebiratelný",
+  "price": 145,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100715": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-gmak-g05-2-p32200/?vid=3768",
+  "name": "Svítilna boční obrysová GMAK G05/2",
+  "price": 127,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100716": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-winterhoff-ww-30-d2-3000-kg-45-mm-h12v12-p436/",
+  "name": "Tažná spojka Winterhoff WW 30-D2, 3000 kg, 45 mm, H12V12",
+  "price": 573,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "100729": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zaver-bocnic-protikus-bvg-20-b-vyhnuty-p1281/",
+  "name": "Závěr bočnic - protikus BVG 20-B vyhnutý",
+  "price": 48,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/protikusy-uzaveru-c581/",
+  "vapp_category_name": "Protikusy uzávěrů"
+ },
+ "100730": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zaver-bocnic-protikus-bvg-60-a-maly-rovny-p1282/",
+  "name": "Závěr bočnic - protikus BVG 60-A malý rovný",
+  "price": 29,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/protikusy-uzaveru-c581/",
+  "vapp_category_name": "Protikusy uzávěrů"
+ },
+ "100732": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cep-pantu-s-pruzinou-bschg-10-b-v-drzaku-p1038/",
+  "name": "Čep pantu s pružinou BSCHG/10/B v držáku",
+  "price": 109,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100736": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-ww-bsch-10-220-mm-horni-dil-p1042/",
+  "name": "Pant bočnic WW BSCH 10-220 mm - horní díl",
+  "price": 150,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100737": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-ww-bsch-10-270-mm-horni-dil-p1043/",
+  "name": "Pant bočnic WW BSCH 10-270 mm - horní díl",
+  "price": 171,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100741": {
+  "avail": "Skladem > 10 ks",
+  "href": "/hacek-plastovy-ke-gumolanu-rozebiratelny-p1402/?cid=584",
+  "name": "Háček plastový ke gumolanu rozebiratelný",
+  "price": 59,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "100743": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cep-pantu-bschg-10-b-s-pruzinovou-pojistkou-p2577/",
+  "name": "Čep pantu BSCHG/10/B s pružinovou pojistkou",
+  "price": 99,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100748": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-cepu-samostatny-bschg-10-b-p3184/",
+  "name": "Držák čepu samostatný BSCHG/10/B",
+  "price": 28,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100751": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bschg-50-8-a-cep-s-plochym-uchytem-p4166/",
+  "name": "Pant BSCHG 50-8-A - čep s plochým úchytem",
+  "price": 42,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100752": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bsch-50-8-1-pouzdro-s-plochym-uchytem-p4167/",
+  "name": "Pant BSCH 50-8-1 - pouzdro s plochým úchytem",
+  "price": 38,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100753": {
+  "avail": "Skladem > 10 ks",
+  "href": "/uzaver-prezka-se-zavlackou-p4264/",
+  "name": "Uzávěr - přezka se závlačkou",
+  "price": 185,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/prezky-c582/",
+  "vapp_category_name": "Přezky"
+ },
+ "100754": {
+  "avail": "Skladem > 10 ks",
+  "href": "/protikus-k-uzaveru-rovny-58x25mm-p4265/",
+  "name": "Protikus k uzávěru, rovný, 58x25mm",
+  "price": 28,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/protikusy-uzaveru-c581/",
+  "vapp_category_name": "Protikusy uzávěrů"
+ },
+ "100760": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-ww-bsch-10-17-170-mm-horni-dil-p6340/",
+  "name": "Pant bočnic WW BSCH 10-17-170 mm - horní díl",
+  "price": 134,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100761": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-ww-bsch-30-3-nerozebiratelny-p6352/",
+  "name": "Pant bočnic WW BSCH 30-3, nerozebiratelný",
+  "price": 150,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100770": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-led-was-w64-12-24v-elipticka-na-drzaku-qs150-p6523/",
+  "name": "Svítilna přední obrysová LED WAS W64, 12-24V, eliptická na držáku, QS150",
+  "price": 247,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100842": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kabel-propojovaci-0-5m-zakonceni-qs150-tesat-p8426/",
+  "name": "Kabel propojovací 0,5m, zakončení QS150 Tesat",
+  "price": 80,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "100852": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-ww-bsch-10-12-90-mm-horni-dil-p16277/",
+  "name": "Pant bočnic WW BSCH 10-12-90 mm - horní díl",
+  "price": 48,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100854": {
+  "avail": "Skladem > 10 ks",
+  "href": "/prezka-litinova-sin-stavitelny-trmen-jemny-zavit-bez-protikusu-p8539/",
+  "name": "Přezka litinová SIN stavitelný třmen jemný závit (bez protikusu)",
+  "price": 620,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/prezky-c582/",
+  "vapp_category_name": "Přezky"
+ },
+ "100877": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zaver-bocnic-protikus-uzaveru-exzv-10-1-hacek-vareny-na-pasovine-p8767/",
+  "name": "Závěr bočnic - protikus uzávěru EXZV 10-1 (háček vařený na pásovině)",
+  "price": 177,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/protikusy-uzaveru-c581/",
+  "vapp_category_name": "Protikusy uzávěrů"
+ },
+ "100925": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zasuvka-7-pol-12v-plastova-podlozka-bocni-vyvod-pravy-p9417/",
+  "name": "Zásuvka 7 pól 12V plastová + podložka, boční vývod pravý",
+  "price": 296,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zasuvky-c570/",
+  "vapp_category_name": "Zásuvky"
+ },
+ "100932": {
+  "avail": "Skladem > 10 ks",
+  "href": "/al-ko-uk-46-klin-zakladaci-pozink-p1448/",
+  "name": "AL-KO UK 46 klín zakládací, pozink",
+  "price": 502,
+  "shop_categories": [
+   {
+    "id": "15040",
+    "path": "Náhradní díly > Klíny a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zakladaci-kliny-c607/",
+  "vapp_category_name": "Zakládací klíny"
+ },
+ "100941": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zaver-bocnic-knott-prezka-bez-protikusu-plochy-trmen-sestihran-p9755/",
+  "name": "Závěr bočnic KNOTT - přezka bez protikusu, plochý třmen šestihran",
+  "price": 167,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/prezky-c582/",
+  "vapp_category_name": "Přezky"
+ },
+ "100951": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-knott-zw-01-320-324-mm-horni-dil-p9764/",
+  "name": "Pant bočnic KNOTT ZW-01.320 - 324 mm - horní díl",
+  "price": 236,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100959": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kabel-spiralovy-7-zilovy-3-2-m-p10044/",
+  "name": "Kabel spirálový 7 žilový 3,2 m",
+  "price": 552,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "100964": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cep-pantu-bschg-10-14-e-k-navareni-p16278/",
+  "name": "Čep pantu BSCHG 10-14-E (k navaření)",
+  "price": 57,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "100972": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pojistka-uzaveru-podsypu-karhaku-tristranneho-sklapece-prava-p10663/",
+  "name": "Pojistka uzávěru podsypu (karháku) třístranného sklápěče - PRAVÁ",
+  "price": 180,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/karhaky-c580/",
+  "vapp_category_name": "Karháky"
+ },
+ "100995": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kabel-spiralovy-8-zilovy-3-2-m-p11280/",
+  "name": "Kabel spirálový 8 žilový, 3,2 m",
+  "price": 543,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "101013": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zaver-bocnic-protikus-39x28-mm-p11332/",
+  "name": "Závěr bočnic - protikus 39x28 mm",
+  "price": 69,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/protikusy-uzaveru-c581/",
+  "vapp_category_name": "Protikusy uzávěrů"
+ },
+ "101086": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-doplnkova-obrysova-led-fristom-ft-009-c-12-36v-leva-prava-133-mm-qs150-p17289/",
+  "name": "Svítilna doplňková obrysová LED Fristom FT-009 C, 12-36V, levá/pravá 133 mm, QS150",
+  "price": 290,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "101142": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kabel-propojovaci-0-5m-zakonceni-qs75-p12598/",
+  "name": "Kabel propojovací 0,5m, zakončení QS75",
+  "price": 71,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "101166": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-bocni-obrysova-led-was-w198-12-24v-elipticka-neon-efekt-na-drzaku-p13023/",
+  "name": "Svítilna boční obrysová LED WAS W198, 12-24V, eliptická, neon efekt, na držáku",
+  "price": 214,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "101191": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kolecko-operne-al-ko-premium-230x80-300-180-kg-s-ukazatelem-zatizeni-p14205/",
+  "name": "Kolečko opěrné AL-KO Premium 230x80 300/180 kg s ukazatelem zatížení",
+  "price": 669,
+  "shop_categories": [
+   {
+    "id": "14875",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm"
+   },
+   {
+    "id": "14878",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou"
+   },
+   {
+    "id": "14881",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/operna-kolecka-c611/",
+  "vapp_category_name": "Opěrná kolečka"
+ },
+ "101246": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-fristom-ft-222-sdruzena-led-12v-l-p-bl-br-ko-baj5-p15640/",
+  "name": "Svítilna Fristom FT-222 sdružená LED 12V, L/P-BL/BR/KO, baj5",
+  "price": 449,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "101250": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-winterhoff-ww-30-d3-3000-kg-50-mm-p29843/?vid=15775",
+  "name": "Tažná spojka Winterhoff WW 30-D3, 3000 kg, 50 mm, H12V12",
+  "price": 574,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "101258": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-180-10-5-np-poc-p16000/",
+  "name": "Pant bočnic 180/10,5 NP-POČ",
+  "price": 90,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "101291": {
+  "avail": "Skladem > 10 ks",
+  "href": "/trmen-s-okem-rt-1500-kg-p19459/",
+  "name": "Třmen s okem RT 1500 kg",
+  "price": 120,
+  "shop_categories": [
+   {
+    "id": "14914",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/upinaci-oka-a-misky-c684/",
+  "vapp_category_name": "Upínací oka a misky"
+ },
+ "101345": {
+  "avail": "Skladem > 10 ks",
+  "href": "/ulozeni-pantu-bocnic-na-sklopne-privesy-p3s-p1s-pvs-p12217/",
+  "name": "Uložení pantu bočnic na sklopné přívěsy P3S, P1S, PVS",
+  "price": 123,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "101350": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pouzdro-pantu-bocnic-tirex-nerez-p20324/",
+  "name": "Pouzdro pantu bočnic TIRex nerez",
+  "price": 131,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "101351": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cep-pantu-bocnic-tirex-nerez-p20326/",
+  "name": "Čep pantu bočnic TIRex nerez",
+  "price": 156,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "101500": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-aspock-multipoint-v-sdruzena-l-bl-br-ko-ml-rz-baj5-p11800/",
+  "name": "Svítilna Aspöck Multipoint V sdružená, L-BL/BR/KO/ML/RZ, baj5",
+  "price": 540,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "101659": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-fristom-ft-222-t-sdruzena-led-12v-l-p-bl-br-ko-rz-baj5-p15641/",
+  "name": "Svítilna Fristom FT-222 T sdružená LED 12V, L/P-BL/BR/KO/RZ, baj5",
+  "price": 461,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "101668": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-doplnkova-obrysova-led-jokon-spl-2025-9-32-v-176-mm-kabel-qs150-p32149/?vid=31562",
+  "name": "Svítilna doplňková obrysová LED Jokon SPL 2025 (9-32 V), 176 mm, pravá",
+  "price": 575,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "101728": {
+  "avail": "Skladem > 10 ks",
+  "href": "/vapp-alr-050-30-najezd-hlinikovy-3000-300-mm-1100-kg-na-par-p32901/",
+  "name": "VAPP ALR 050-30 Nájezd hliníkový 3000/300 mm (1100 kg na pár)",
+  "price": 737,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101729": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-plast-15-240-mm-autoflex-cerny-p30333/",
+  "name": "Blatník plast 15&#39;/240 mm Autoflex černý",
+  "price": 963,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "101744": {
+  "avail": "Skladem > 10 ks",
+  "href": "/vapp-alr-075-20-najezd-hlinikovy-2000-300-mm-4450-kg-na-par-p32922/",
+  "name": "VAPP ALR 075-20 Nájezd hliníkový 2000/300 mm (4450 kg na pár)",
+  "price": 197,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101748": {
+  "avail": "Skladem > 10 ks",
+  "href": "/vapp-alr-087-24-najezd-hlinikovy-2400-350-mm-3380-kg-na-par-p32926/",
+  "name": "VAPP ALR 087-24 Nájezd hliníkový 2400/350 mm (3380 kg na pár)",
+  "price": 161,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101749": {
+  "avail": "Skladem > 10 ks",
+  "href": "/vapp-alr-100-25-najezd-hlinikovy-2500-350-mm-2950-kg-na-par-p32928/",
+  "name": "VAPP ALR 100-25 Nájezd hliníkový 2500/350 mm (2950 kg na pár)",
+  "price": 820,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101787": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lucidity-26251-svitilna-obrysova-led-qs150-p33233/?vid=33167",
+  "name": "Lucidity 26251 svítilna přední obrysová LED, QS150",
+  "price": 154,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "101856": {
+  "avail": "Skladem > 10 ks",
+  "href": "/disk-6jx15-h2-et30-112x5-p33690/",
+  "name": "Disk 6Jx15 H2 ET30 (112x5)",
+  "price": 263,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "101887": {
+  "avail": "Skladem > 10 ks",
+  "href": "/karox-sp-klip-na-upinaci-popruh-p34876/?vid=33809",
+  "name": "Karox SP50L klip prodloužený na upínací popruh 50",
+  "price": 65,
+  "shop_categories": [
+   {
+    "id": "14911",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/univerzalni-upinaci-soupravy-c791/",
+  "vapp_category_name": "Univerzální upínací soupravy"
+ },
+ "101888": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-was-w199-12-24v-neon-efekt-p33339/?vid=16149",
+  "name": "Svítilna boční obrysová LED WAS W199, 12-24V, na držáku, neon efekt",
+  "price": 224,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "101890": {
+  "avail": "Skladem > 10 ks",
+  "href": "/karox-sp-klip-na-upinaci-popruh-p34876/?vid=33810",
+  "name": "Karox SP50 klip na upínací popruh 50 mm",
+  "price": 54,
+  "shop_categories": [
+   {
+    "id": "14911",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/univerzalni-upinaci-soupravy-c791/",
+  "vapp_category_name": "Univerzální upínací soupravy"
+ },
+ "101902": {
+  "avail": "Skladem > 10 ks",
+  "href": "/karox-sp-klip-na-upinaci-popruh-p34876/?vid=33914",
+  "name": "Karox SP35 klip na upínací popruh 35 mm",
+  "price": 41,
+  "shop_categories": [
+   {
+    "id": "14911",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/univerzalni-upinaci-soupravy-c791/",
+  "vapp_category_name": "Univerzální upínací soupravy"
+ },
+ "101907": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-aspock-flexipoint-i-s-odrazkou-na-drzaku-p33980/",
+  "name": "Svítilna přední obrysová Aspöck Flexipoint I, s odrazkou na držáku",
+  "price": 177,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "101947": {
+  "avail": "Skladem > 10 ks",
+  "href": "/stema-kryt-na-plechove-disky-p34422/?cid=695&vid=34420",
+  "name": "STEMA kryt na plechové disky 100x4",
+  "price": 303,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "101963": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-led-jokon-plr-230-12v-s-odrazkou-na-drzaku-l-p-p15214/",
+  "name": "Svítilna přední obrysová LED Jokon PLR 230, 12V, s odrazkou, na držáku, L/P",
+  "price": 247,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "101967": {
+  "avail": "Skladem > 10 ks",
+  "href": "/stema-kryt-na-plechove-disky-p34422/?cid=695&vid=34421",
+  "name": "STEMA kryt na plechové disky 112x5",
+  "price": 303,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "101980": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-skladaci-vapp-mrp-01-hlinikovy-2130-230-mm-680-kg-na-par-p34567/",
+  "name": "Nájezd skládací VAPP MRP-01 hliníkový, 2130/230 mm (680 kg na pár)",
+  "price": 490,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101981": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-skladaci-vapp-mrp-03-hlinikovy-2130-230-mm-680-kg-na-par-p34568/",
+  "name": "Nájezd skládací VAPP MRP-03 hliníkový, 2130/230 mm (680 kg na pár)",
+  "price": 490,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101987": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-komplet-na-sklopne-privesy-p3s-p1s-pvs-p12218/",
+  "name": "Pant komplet na sklopné přívěsy P3S, P1S, PVS",
+  "price": 296,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "101990": {
+  "avail": "Skladem > 10 ks",
+  "href": "/disk-alu-5-5jx14-h2-et30-112x5-black-diamond-p34673/",
+  "name": "Disk Alu 5,5Jx14 H2 ET30 (112x5) Black Diamond",
+  "price": 491,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "102001": {
+  "avail": "Skladem > 10 ks",
+  "href": "/karox-sp-klip-na-upinaci-popruh-p34876/?vid=34789",
+  "name": "Karox SP25 klip na upínací popruh 25 mm",
+  "price": 19,
+  "shop_categories": [
+   {
+    "id": "14911",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/univerzalni-upinaci-soupravy-c791/",
+  "vapp_category_name": "Univerzální upínací soupravy"
+ },
+ "102026": {
+  "avail": "Skladem > 10 ks",
+  "href": "/sroub-kolovy-m12x1-5x28-kulovy-10-9-k-alu-diskum-p35191/?cid=695",
+  "name": "Šroub kolový M12x1,5x28 kulový 10.9 k ALU diskům",
+  "price": 64,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "102037": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kolecko-operne-automat-dtr-60-200x60-500-kg-p35207/",
+  "name": "Kolečko opěrné automat DTR 60 200x60 500 kg",
+  "price": 906,
+  "shop_categories": [
+   {
+    "id": "14875",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm"
+   },
+   {
+    "id": "14878",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou"
+   },
+   {
+    "id": "14881",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/operna-kolecka-c611/",
+  "vapp_category_name": "Opěrná kolečka"
+ },
+ "102070": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-hlinikovy-vapp-rada-nh-rovny-p37499/?vid=35170",
+  "name": "Nájezd hliníkový VAPP NH-415, rovný 1500 mm (400 kg na pár)",
+  "price": 269,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "102072": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-hlinikovy-vapp-rada-nh-rovny-p37499/?vid=35172",
+  "name": "Nájezd hliníkový VAPP NH-420, rovný 2000 mm (400 kg na pár)",
+  "price": 641,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "102073": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-hlinikovy-vapp-rada-nhp-prohnuty-p37496/?vid=35173",
+  "name": "Nájezd hliníkový VAPP NHP-420, prohnutý 2000 mm (400 kg na pár)",
+  "price": 632,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "102074": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-hlinikovy-vapp-rada-nh-rovny-p37499/?vid=35175",
+  "name": "Nájezd hliníkový VAPP NH-1020, rovný 2000 mm  (1000 kg na pár)",
+  "price": 134,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "102075": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-hlinikovy-vapp-rada-nhp-prohnuty-p37496/?vid=35176",
+  "name": "Nájezd hliníkový VAPP NHP-1020, prohnutý 2000 mm (1000 kg na pár)",
+  "price": 963,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "102076": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-hlinikovy-vapp-rada-nh-rovny-p37499/?vid=35177",
+  "name": "Nájezd hliníkový VAPP NH-1025, rovný 2500 mm  (1000 kg na pár)",
+  "price": 544,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "102089": {
+  "avail": "Skladem > 10 m",
+  "href": "/buzirka-smrstovaci-wapro-3-1-19-1-6mm-metraz-p5334/",
+  "name": "Bužírka smršťovací WAPRO 3:1 (19,1/ 6mm), metráž",
+  "price": 163,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "102092": {
+  "avail": "Skladem > 10 ks",
+  "href": "/retizek-s-karabinou-k-prezce-bv-40-1-p36014/",
+  "name": "Řetízek s karabinou k přezce BV 40-1",
+  "price": 30,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/prezky-c582/",
+  "vapp_category_name": "Přezky"
+ },
+ "102134": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-knott-k7-5-h-750-kg-50x50-p35926/",
+  "name": "Tažná spojka KNOTT K7,5-H, 750 kg, 50x50",
+  "price": 386,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "102151": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zaver-bocnic-protikus-spp-z-11-p35943/",
+  "name": "Závěr bočnic - protikus SPP Z-11",
+  "price": 24,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/protikusy-uzaveru-c581/",
+  "vapp_category_name": "Protikusy uzávěrů"
+ },
+ "102161": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cep-pantu-spp-uz-02a-s-pruzinou-v-drzaku-p36194/",
+  "name": "Čep pantu SPP UZ-02A s pružinou v držáku",
+  "price": 116,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "102162": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pant-bocnic-spp-zw-07-98a-p36196/",
+  "name": "Pant bočnic SPP ZW-07.98A",
+  "price": 133,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "102163": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cep-pantu-spp-sw-02-kpl-s-pruzinovou-pojistkou-p36197/",
+  "name": "Čep pantu SPP SW-02 KPL s pružinovou pojistkou",
+  "price": 85,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "102189": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lozisko-kuzel-fbj-30206-62x30-h17-25-p37489/",
+  "name": "Ložisko kužel. FBJ 30206 (62x30/h17,25)",
+  "price": 195,
+  "shop_categories": [
+   {
+    "id": "15004",
+    "path": "Náhradní díly > Díly pro nápravy > Ložiska"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/loziska-c649/",
+  "vapp_category_name": "Ložiska"
+ },
+ "102191": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-aspock-midipoint-ii-sdruzena-l-p-bl-br-ko-ml-rz-baj5-p37459/",
+  "name": "Svítilna Aspöck Midipoint II sdružená, L/P-BL/BR/KO/ML/RZ, baj5",
+  "price": 443,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "102210": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zasuvka-13-polu-12v-kovova-karox-zks-1312-p37325/",
+  "name": "Zásuvka 13 pólů 12V kovová, Karox ZKS-1312",
+  "price": 180,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zasuvky-c570/",
+  "vapp_category_name": "Zásuvky"
+ },
+ "102239": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-aspock-flexipoint-i-s-odrazkou-p38063/",
+  "name": "Svítilna přední obrysová Aspöck Flexipoint I, s odrazkou",
+  "price": 92,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "102258": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kolo-185-r14-c-104-102n-900-kg-kenda-mastertrail-3g-m-s-5-5j-et30-112x5-p35855/",
+  "name": "Kolo 185 R14 C 104/102N (900 kg) Kenda MasterTrail 3G M+S, 5,5J, ET30, 112x5",
+  "price": 695,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "102561": {
+  "avail": "Skladem > 10 ks",
+  "href": "/uzaver-bocnic-klever-c-350-mm-h-profil-pravy-p39520/",
+  "name": "Uzávěr bočnic KLEVER C 350 mm, &quot;h&quot; profil pravý",
+  "price": 669,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/uzavery-alu-bocnic-c8377/",
+  "vapp_category_name": "Uzávěry ALU bočnic"
+ },
+ "102565": {
+  "avail": "Skladem > 10 ks",
+  "href": "/uzaver-bocnic-klever-c-350-mm-h-profil-levy-p39521/",
+  "name": "Uzávěr bočnic KLEVER C 350 mm, &quot;h&quot; profil levý",
+  "price": 669,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/uzavery-alu-bocnic-c8377/",
+  "vapp_category_name": "Uzávěry ALU bočnic"
+ },
+ "102651": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-plast-13-180-mm-autoflex-cerny-p38236/",
+  "name": "Blatník plast 13&quot;/180 mm Autoflex, černý",
+  "price": 373,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "102657": {
+  "avail": "Skladem > 10 ks",
+  "href": "/podlozka-trmenu-s-okem-k-privesum-basic-praktik-p40336/",
+  "name": "Podložka třmenu s okem k přívěsům BASIC, PRAKTIK",
+  "price": 36,
+  "shop_categories": [
+   {
+    "id": "14914",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/upinaci-oka-a-misky-c684/",
+  "vapp_category_name": "Upínací oka a misky"
+ },
+ "102685": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezdova-rampa-karox-nr-1030-3000x970-mm-1000-kg-p40481/",
+  "name": "Nájezdová rampa Karox NR-1030, 3000x970 mm (1000 kg)",
+  "price": 398,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "102751": {
+  "avail": "Skladem > 10 ks",
+  "href": "/disk-6-00-ix10-h2-et-4-112x5-kenda-p40966/",
+  "name": "Disk 6,00 Ix10 H2 ET-4 (112x5) Kenda",
+  "price": 198,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "102761": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pneu-195-r14-c-108-106n-1170-kg-tr603-security-m-s-p41035/",
+  "name": "Pneu 195 R14 C 108/106N (1170 kg) TR603 Security, M+S",
+  "price": 505,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "102762": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kolecko-operne-automat-vapp-ak60-500-automat-60-500-kg-200x60-p41023/",
+  "name": "Kolečko opěrné automat VAPP AK60-500, automat 60, 500 kg, 200x60",
+  "price": 552,
+  "shop_categories": [
+   {
+    "id": "14875",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm"
+   },
+   {
+    "id": "14878",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou"
+   },
+   {
+    "id": "14881",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/operna-kolecka-c611/",
+  "vapp_category_name": "Opěrná kolečka"
+ },
+ "102770": {
+  "avail": "Skladem > 10 ks",
+  "href": "/rucni-hever-sklapeni-mechanicky-universal-p41056/",
+  "name": "Ruční hever sklápění (mechanický) universal",
+  "price": 840,
+  "shop_categories": [
+   {
+    "id": "14875",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm"
+   },
+   {
+    "id": "14878",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou"
+   },
+   {
+    "id": "14881",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/operna-kolecka-c611/",
+  "vapp_category_name": "Opěrná kolečka"
+ },
+ "102817": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-p41298/",
+  "name": "Pneu 165 R13 C 96/94N Security TR603 (710 kg) M+S",
+  "price": 97,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "102919": {
+  "avail": "Skladem > 10 m",
+  "href": "/trubka-ohebna-krkavice-k-mechanicke-ochrane-kabelu-cerna-p2920/",
+  "name": "Trubka ohebná (krkavice) k mechanické ochraně kabelů černá",
+  "price": 125,
+  "shop_categories": [
+   {
+    "id": "14989",
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "110016": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-operneho-kolecka-48-mm-sklopna-klicka-al-ko-p630/",
+  "name": "Držák opěrného kolečka 48 mm sklopná klička AL-KO",
+  "price": 659,
+  "shop_categories": [
+   {
+    "id": "14890",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 48mm"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/drzaky-pro-pr-48-mm-c706/",
+  "vapp_category_name": "Držáky pro pr. 48 mm"
+ },
+ "110017": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-operneho-kolecka-60-mm-sklopna-klicka-al-ko-p631/",
+  "name": "Držák opěrného kolečka 60 mm sklopná klička AL-KO",
+  "price": 721,
+  "shop_categories": [
+   {
+    "id": "14893",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 60mm"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/drzaky-pro-pr-60-mm-c707/",
+  "vapp_category_name": "Držáky pro pr. 60 mm"
+ },
+ "110053": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kotevni-miska-tt1500-145x100-mm-zapustna-800-dan-p762/",
+  "name": "Kotevní miska TT1500 - 145x100 mm (zápustná, 800 daN)",
+  "price": 173,
+  "shop_categories": [
+   {
+    "id": "14914",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/upinaci-oka-a-misky-c684/",
+  "vapp_category_name": "Upínací oka a misky"
+ },
+ "110068": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kotevni-miska-kulata-pr-97-mm-nezapustna-250-dan-p1425/",
+  "name": "Kotevní miska kulatá pr. 97 mm (nezápustná, 250 daN)",
+  "price": 165,
+  "shop_categories": [
+   {
+    "id": "14914",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/upinaci-oka-a-misky-c684/",
+  "vapp_category_name": "Upínací oka a misky"
+ },
+ "110074": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zajistovaci-gumotah-najezdu-vapp-36-cm-pr-8-mm-p1417/?cid=584",
+  "name": "Zajišťovací gumotah nájezdů VAPP 36 cm, pr. 8 mm",
+  "price": 123,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "110081": {
+  "avail": "Skladem > 10 ks",
+  "href": "/sroub-m10x47-s-plastovou-ruzici-p21111/?cid=584",
+  "name": "Šroub M10x47 s plastovou růžicí",
+  "price": 79,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "110084": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kolecko-operne-automat-al-ko-60-230x80-500-300-kg-p3626/",
+  "name": "Kolečko opěrné  automat AL-KO 60 230x80 500/300 kg",
+  "price": 388,
+  "shop_categories": [
+   {
+    "id": "14875",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm"
+   },
+   {
+    "id": "14878",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou"
+   },
+   {
+    "id": "14881",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/operna-kolecka-c611/",
+  "vapp_category_name": "Opěrná kolečka"
+ },
+ "110123": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-plast-13-190-mm-vapp-cerny-p55/",
+  "name": "Blatník plast 13&#39;&#39;/190 mm VAPP černý",
+  "price": 472,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "110133": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-gumovy-k-zajisteni-najezdu-adam-p2521/?cid=584",
+  "name": "Držák gumový k zajištění nájezdu Adam",
+  "price": 62,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "110134": {
+  "avail": "Skladem > 10 ks",
+  "href": "/desticka-pantu-bocnic-tirex-pozink-1ks-p18160/",
+  "name": "Destička pantu bočnic TIRex pozink, 1ks",
+  "price": 19,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "110195": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-plast-14-220-mm-autoflex-cerny-p3066/",
+  "name": "Blatník plast 14&#39;&#39;/220 mm Autoflex černý",
+  "price": 394,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "110196": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-tandemovy-plast-s240-v400-d1550-mm-autoflex-cerny-p3067/",
+  "name": "Blatník tandemový plast š240/v400/d1550 mm Autoflex černý",
+  "price": 127,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "110275": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-plast-14-220-mm-al-ko-compact-cerny-p3985/",
+  "name": "Blatník plast 14&#39;&#39;/220 mm AL-KO COMPACT černý",
+  "price": 339,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "110333": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-tandemovy-plast-s220-v350-d1500-mm-domar-cerny-p5232/",
+  "name": "Blatník tandemový plast š220/v350/d1500 mm DOMAR černý",
+  "price": 766,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "110334": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-tandemovy-plast-s240-v350-d1500-mm-domar-cerny-p5233/",
+  "name": "Blatník tandemový plast š240/v350/d1500 mm DOMAR černý",
+  "price": 835,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "110338": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zajistovaci-gumotah-najezdu-vapp-46-cm-pr-8-mm-p5358/?cid=584",
+  "name": "Zajišťovací gumotah nájezdů VAPP 46 cm, pr. 8 mm",
+  "price": 126,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "110344": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-plast-14-220-mm-al-ko-bks-ea-220-cerny-p6297/",
+  "name": "Blatník plast 14&quot;/220 mm AL-KO BKS EA 220 černý",
+  "price": 463,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "110345": {
+  "avail": "Skladem > 10 ks",
+  "href": "/blatnik-plast-15-240-mm-al-ko-bks-ea-240-cerny-p6298/",
+  "name": "Blatník plast 15&quot;/240 mm AL-KO BKS EA 240 černý",
+  "price": 512,
+  "shop_categories": [
+   {
+    "id": "15028",
+    "path": "Náhradní díly > Blaníky > Blatníky 13\""
+   },
+   {
+    "id": "15031",
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více"
+   },
+   {
+    "id": "15025",
+    "path": "Náhradní díly > Blaníky > Blatníky 10\""
+   },
+   {
+    "id": "15022",
+    "path": "Náhradní díly > Blaníky > Blatníky 8\""
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/blatniky-c597/",
+  "vapp_category_name": "Blatníky"
+ },
+ "110362": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-gumovy-s-protikusem-k-zajisteni-najezdu-adam-p8241/?cid=584",
+  "name": "Držák gumový s protikusem k zajištění nájezdu Adam",
+  "price": 146,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "110365": {
+  "avail": "Skladem > 10 ks",
+  "href": "/karox-klin-zakladaci-plastovy-p64/",
+  "name": "Karox klín zakládací, plastový",
+  "price": 91,
+  "shop_categories": [
+   {
+    "id": "15040",
+    "path": "Náhradní díly > Klíny a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zakladaci-kliny-c607/",
+  "vapp_category_name": "Zakládací klíny"
+ },
+ "110370": {
+  "avail": "Skladem > 10 ks",
+  "href": "/operna-noha-ads-460v-p967/",
+  "name": "Opěrná noha ADS 460V",
+  "price": 231,
+  "shop_categories": [
+   {
+    "id": "14884",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrné nohy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/operne-nohy-c708/",
+  "vapp_category_name": "Opěrné nohy"
+ },
+ "110409": {
+  "avail": "Skladem > 10 ks",
+  "href": "/trmen-s-okem-250-dan-p9783/",
+  "name": "Třmen s okem 250 daN",
+  "price": 65,
+  "shop_categories": [
+   {
+    "id": "14914",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/upinaci-oka-a-misky-c684/",
+  "vapp_category_name": "Upínací oka a misky"
+ },
+ "110424": {
+  "avail": "Skladem > 10 ks",
+  "href": "/uzaver-bocnic-euroclip-350-mm-h-profil-levy-p6074/",
+  "name": "Uzávěr bočnic EUROCLIP 350 mm, &quot;h&quot; profil levý",
+  "price": 801,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/uzavery-alu-bocnic-c8377/",
+  "vapp_category_name": "Uzávěry ALU bočnic"
+ },
+ "110425": {
+  "avail": "Skladem > 10 ks",
+  "href": "/uzaver-bocnic-euroclip-350-mm-h-profil-pravy-p6075/",
+  "name": "Uzávěr bočnic EUROCLIP 350 mm, &quot;h&quot;profil pravý",
+  "price": 801,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/uzavery-alu-bocnic-c8377/",
+  "vapp_category_name": "Uzávěry ALU bočnic"
+ },
+ "110428": {
+  "avail": "Skladem > 10 ks",
+  "href": "/sroub-m10x67-s-plastovou-ruzici-p21112/?cid=584",
+  "name": "Šroub M10x67 s plastovou růžicí",
+  "price": 79,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "110441": {
+  "avail": "Skladem > 10 ks",
+  "href": "/trmen-s-okem-k-privesum-basic-praktik-vc-sroubu-a-podlozky-p12674/",
+  "name": "Třmen s okem k přívěsům BASIC, PRAKTIK (vč. šroubů a podložky)",
+  "price": 85,
+  "shop_categories": [
+   {
+    "id": "14914",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/upinaci-oka-a-misky-c684/",
+  "vapp_category_name": "Upínací oka a misky"
+ },
+ "110493": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pouzdro-pantu-bocnic-tir-bschg-40-p14377/",
+  "name": "Pouzdro pantu bočnic TIR BSCHG 40",
+  "price": 93,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "110542": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kolecko-operne-winterhoff-st-48-200-v-plastovy-disk-150-kg-p537/",
+  "name": "Kolečko opěrné Winterhoff ST 48-200 V (plastový disk) 150 kg",
+  "price": 702,
+  "shop_categories": [
+   {
+    "id": "14875",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm"
+   },
+   {
+    "id": "14878",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou"
+   },
+   {
+    "id": "14881",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/operna-kolecka-c611/",
+  "vapp_category_name": "Opěrná kolečka"
+ },
+ "110731": {
+  "avail": "Skladem > 10 ks",
+  "href": "/desticka-pantu-bocnic-tir-bschg-40-p14378/",
+  "name": "Destička pantu bočnic TIR BSCHG 40",
+  "price": 28,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "110858": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cep-pantu-bocnic-tir-bschg-40-litina-p14376/",
+  "name": "Čep pantu bočnic TIR BSCHG 40, litina",
+  "price": 105,
+  "shop_categories": [
+   {
+    "id": "14920",
+    "path": "Náhradní díly > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
+ "130102": {
+  "avail": "Skladem > 10 ks",
+  "href": "/upinaci-souprava-35-mm-6-m-0-3-5-7m-2-t-dvojite-haky-p11611/",
+  "name": "Upínací souprava 35 mm/6 m (0,3+5,7m) /2 t, dvojité háky",
+  "price": 411,
+  "shop_categories": [
+   {
+    "id": "14911",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/univerzalni-upinaci-soupravy-c791/",
+  "vapp_category_name": "Univerzální upínací soupravy"
+ },
+ "130114": {
+  "avail": "Skladem > 10 ks",
+  "href": "/upinaci-souprava-50-mm-10-m-5-t-dvojite-haky-ergo-racna-p9313/",
+  "name": "Upínací souprava 50 mm/10 m/5 t, dvojité háky,  ERGO ráčna",
+  "price": 580,
+  "shop_categories": [
+   {
+    "id": "14911",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/univerzalni-upinaci-soupravy-c791/",
+  "vapp_category_name": "Univerzální upínací soupravy"
+ },
+ "150158": {
+  "avail": "Skladem > 10 ks",
+  "href": "/sroub-kolovy-m12x1-5x24-kulovy-8-8-p38110/?cid=695",
+  "name": "Šroub kolový M12x1,5x24 kulový 8.8",
+  "price": 35,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "150159": {
+  "avail": "Skladem > 10 ks",
+  "href": "/sroub-kolovy-m12x1-5x24-kuzelovy-8-8-p38111/?cid=695",
+  "name": "Šroub kolový M12x1,5x24 kuželový 8.8",
+  "price": 35,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "160700": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-fristom-ft-076-12-36v-kabel-qs75-p33335/?vid=12950",
+  "name": "Svítilna přední obrysová LED Fristom FT-076, 12-36V, kabel QS75",
+  "price": 139,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "160701": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-fristom-ft-076-12-36v-kabel-qs75-p33335/?vid=12951",
+  "name": "Svítilna boční obrysová LED Fristom FT-076, 12-36V, kabel QS75",
+  "price": 139,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "262792": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-led-lucidity-bone-26279-12-24v-s-odrazkou-qs150-p17185/",
+  "name": "Svítilna přední obrysová LED Lucidity BONE 26279, 12-24V, s odrazkou, QS150",
+  "price": 332,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "262870": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-led-lucidity-26287c-12v-na-drzaku-qs150-p14407/",
+  "name": "Svítilna přední obrysová LED Lucidity 26287C, 12V, na držáku, QS150",
+  "price": 204,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "30043": {
+  "avail": "Skladem > 10 ks",
+  "href": "/klin-sroubovaci-vapp-pa-pav-pal-palv-p70/?cid=608",
+  "name": "Klín šroubovací VAPP PA/PAV/PAL/PALV",
+  "price": 662,
+  "shop_categories": [
+   {
+    "id": "15040",
+    "path": "Náhradní díly > Klíny a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/kliny-na-loznou-plochu-c608/",
+  "vapp_category_name": "Klíny na ložnou plochu"
+ },
+ "30120": {
+  "avail": "Skladem > 10 ks",
+  "href": "/zaveseni-najezdu-vapp-sroubovaci-410-mm-p35/?cid=584",
+  "name": "Zavěšení nájezdů VAPP šroubovací 410 mm",
+  "price": 247,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "30407": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-vapp-1850-285-mm-pravy-p773/",
+  "name": "Nájezd VAPP 1850/285 mm pravý",
+  "price": 934,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "30409": {
+  "avail": "Skladem > 10 ks",
+  "href": "/najezd-vapp-1850-285-mm-levy-p772/",
+  "name": "Nájezd VAPP 1850/285 mm levý",
+  "price": 934,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "30592": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-blatniku-domar-14-pro-prives-profi-odsazeni-81-mm-p18002/",
+  "name": "Držák blatníku DOMAR 14&quot; pro přívěs PROFI (odsazení 81 mm)",
+  "price": 88,
+  "shop_categories": [
+   {
+    "id": "15037",
+    "path": "Náhradní díly > Blaníky > Držáky blatníků"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/drzaky-blatniku-c700/",
+  "vapp_category_name": "Držáky blatníků"
+ },
+ "30853": {
+  "avail": "Skladem > 10 ks",
+  "href": "/matice-kridlova-m-12-vapp-k-najezdum-p720/?cid=584",
+  "name": "Matice křídlová M 12 VAPP k nájezdům",
+  "price": 128,
+  "shop_categories": [
+   {
+    "id": "14926",
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "id": "14929",
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "40055": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pneu-195-50-r13-c-104n-900-kg-kenda-mastertrail-3g-m-s-p16127/",
+  "name": "Pneu 195/50 R13 C 104N (900 kg) Kenda MasterTrail 3G M+S",
+  "price": 764,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50040": {
+  "avail": "Skladem > 10 ks",
+  "href": "/duse-vzdusnice-3-50-4-00-8-tr13-p3780/?cid=695",
+  "name": "Duše (vzdušnice) 3.50/4.00-8 TR13",
+  "price": 133,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50046": {
+  "avail": "Skladem > 10 ks",
+  "href": "/ventilek-bezdusovy-gumovy-tr413-p4000/?cid=695",
+  "name": "Ventilek bezdušový gumový TR413",
+  "price": 47,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50050": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pneu-185-65-r14-93n-650-kg-aw414-security-m-s-p4093/",
+  "name": "Pneu 185/65 R14 93N (650 kg) AW414 Security, M+S",
+  "price": 849,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50059": {
+  "avail": "Skladem > 10 ks",
+  "href": "/ventilek-bezdusovy-kovovy-tr-413-high-pressure-p4268/?cid=695",
+  "name": "Ventilek bezdušový kovový TR 413 (High Pressure)",
+  "price": 62,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50060": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cepicka-ventilku-gp3a-plast-p30216/?cid=695&vid=4269",
+  "name": "Čepička ventilku GP3a-05 plast. zelená",
+  "price": 42,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50061": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cepicka-ventilku-gp3a-plast-p30216/?cid=695&vid=4275",
+  "name": "Čepička ventilku GP3a-06 plast. modrá",
+  "price": 42,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50062": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cepicka-ventilku-gp3a-plast-p30216/?cid=695&vid=4280",
+  "name": "Čepička ventilku GP3a-04 plast. červená",
+  "price": 42,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50065": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cepicka-ventilku-gp3a-plast-p30216/?cid=695&vid=4287",
+  "name": "Čepička ventilku GP3a-03 (V-53) plast. černá",
+  "price": 42,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50066": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cepicka-ventilku-n2-dusik-p4288/?cid=695",
+  "name": "Čepička ventilku N2 (dusík)",
+  "price": 26,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50068": {
+  "avail": "Skladem > 10 ks",
+  "href": "/ventilek-bezdusovy-gumovy-tr414-p4454/?cid=695",
+  "name": "Ventilek bezdušový gumový TR414",
+  "price": 68,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50103": {
+  "avail": "Skladem > 10 ks",
+  "href": "/sada-opravna-brtk-40-pro-osobni-bezdusove-pneu-p5361/?cid=695",
+  "name": "Sada opravná BRTK-40 pro osobní bezdušové pneu",
+  "price": 173,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50105": {
+  "avail": "Skladem > 10 ks",
+  "href": "/ventilek-bezdusovy-kovovy-tr-525-ms-p5499/?cid=695",
+  "name": "Ventilek bezdušový kovový TR 525 MS",
+  "price": 62,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50106": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cepicka-ventilku-mosazna-gp3-04-v-51-p5503/?cid=695",
+  "name": "Čepička ventilku mosazná GP3-04 (V-51)",
+  "price": 5,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50137": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pneu-155-80-r13-84n-kenda-kargotrail-3g-m-s-p9099/",
+  "name": "Pneu 155/80 R13 84N KENDA Kargotrail 3G M+S",
+  "price": 180,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50249": {
+  "avail": "Skladem > 10 ks",
+  "href": "/sada-opravna-pro-osobni-bezdusove-pneu-p8265/?cid=695",
+  "name": "Sada opravná pro osobní bezdušové pneu",
+  "price": 142,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50254": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kolo-165-r13-c-96n-kenda-m-s-4-5j-et30-112x5-p18770/",
+  "name": "Kolo 165 R13 C 96N Kenda M+S, 4,5J, ET30, 112x5",
+  "price": 299,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50555": {
+  "avail": "Skladem > 10 ks",
+  "href": "/sroub-kolovy-m12x1-5x28-kuzelovy-10-9-k-alu-diskum-p16755/?cid=695",
+  "name": "Šroub kolový M12x1,5x28 kuželový 10.9 k ALU diskům",
+  "price": 64,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "600050": {
+  "avail": "Skladem > 10 ks",
+  "href": "/disk-6jx13-et30-112x5-950-kg-p19912/",
+  "name": "Disk 6Jx13 ET30 (112x5) 950 kg",
+  "price": 941,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "600425": {
+  "avail": "Skladem > 10 ks",
+  "href": "/krouzek-serizovaci-pro-tlumic-s-pruzinou-pro-napravu-sportjacht-p32245/",
+  "name": "Kroužek seřizovací pro tlumič s pružinou pro nápravu SPORTJACHT",
+  "price": 44,
+  "shop_categories": [
+   {
+    "id": "15013",
+    "path": "Náhradní díly > Díly pro nápravy > Tlumiče pro nápravy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tlumice-naprav-a-drzaky-c671/",
+  "vapp_category_name": "Tlumiče náprav a držáky"
+ },
+ "60302": {
+  "avail": "Skladem > 10 ks",
+  "href": "/nahradni-zamek-k-boxu-blackit-p10129/",
+  "name": "Náhradní zámek k boxu BLACKIT",
+  "price": 523,
+  "shop_categories": [
+   {
+    "id": "14917",
+    "path": "Náhradní díly > Boxy a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/nahradni-dily-boxu-c2292/",
+  "vapp_category_name": "Náhradní díly boxů"
+ },
+ "70068": {
+  "avail": "Skladem > 10 ks",
+  "href": "/buben-brzdovy-knott-pro-10-kola-200x50-112x5-vcetne-loziska-p1524/",
+  "name": "Buben brzdový KNOTT pro 10&#39;&#39; kola 200x50 (112x5) včetně ložiska",
+  "price": 943,
+  "shop_categories": [
+   {
+    "id": "14995",
+    "path": "Náhradní díly > Díly pro nápravy > Brzdové bubny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/brzdove-bubny-c694/",
+  "vapp_category_name": "Brzdové bubny"
+ },
+ "70073": {
+  "avail": "Skladem > 10 ks",
+  "href": "/buben-brzdovy-al-ko-plus-compact-2051ab-112x5-cep-39-mm-750kg-p581/",
+  "name": "Buben brzdový AL-KO PLUS/COMPACT 2051Ab (112x5, čep 39 mm) 750kg",
+  "price": 780,
+  "shop_categories": [
+   {
+    "id": "14995",
+    "path": "Náhradní díly > Díly pro nápravy > Brzdové bubny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/brzdove-bubny-c694/",
+  "vapp_category_name": "Brzdové bubny"
+ },
+ "70074": {
+  "avail": "Skladem > 10 ks",
+  "href": "/buben-brzdovy-al-ko-compact-2051-ausf-a-cep-34-mm-650-750-kg-p30217/?vid=576",
+  "name": "Buben brzdový AL-KO COMPACT 2051 ausf.A (100x4, čep 34 mm) 650/750kg",
+  "price": 9,
+  "shop_categories": [
+   {
+    "id": "14995",
+    "path": "Náhradní díly > Díly pro nápravy > Brzdové bubny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/brzdove-bubny-c694/",
+  "vapp_category_name": "Brzdové bubny"
+ },
+ "70075": {
+  "avail": "Skladem > 10 ks",
+  "href": "/buben-brzdovy-al-ko-compact-2051-ausf-a-cep-34-mm-650-750-kg-p30217/?vid=577",
+  "name": "Buben brzdový AL-KO COMPACT 2051 ausf.A (112x5, čep 34 mm) 650/750 kg",
+  "price": 892,
+  "shop_categories": [
+   {
+    "id": "14995",
+    "path": "Náhradní díly > Díly pro nápravy > Brzdové bubny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/brzdove-bubny-c694/",
+  "vapp_category_name": "Brzdové bubny"
+ },
+ "70095": {
+  "avail": "Skladem > 10 ks",
+  "href": "/upinaci-trmen-zbf-10-ag-m10-obly-p2696/",
+  "name": "Upínací třmen ZBF 10-AG, M10 oblý",
+  "price": 63,
+  "shop_categories": [
+   {
+    "id": "14914",
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/upinaci-oka-a-misky-c684/",
+  "vapp_category_name": "Upínací oka a misky"
+ },
+ "70191": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-boxu-just-horizontalni-336mm-sada-pro-1-box-p10179/",
+  "name": "Držák boxu JUST horizontální 336mm (sada pro 1 box)",
+  "price": 865,
+  "shop_categories": [
+   {
+    "id": "14917",
+    "path": "Náhradní díly > Boxy a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/drzaky-boxu-c2291/",
+  "vapp_category_name": "Držáky boxů"
+ },
+ "70192": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-boxu-just-horizontalni-414mm-sada-pro-1-box-p10181/",
+  "name": "Držák boxu JUST horizontální 414mm (sada pro 1 box)",
+  "price": 85,
+  "shop_categories": [
+   {
+    "id": "14917",
+    "path": "Náhradní díly > Boxy a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/drzaky-boxu-c2291/",
+  "vapp_category_name": "Držáky boxů"
+ },
+ "70193": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-boxu-blackit-na-jeklovou-oj-sada-pro-1-box-p10184/",
+  "name": "Držák boxu BLACKIT na jeklovou oj (sada pro 1 box)",
+  "price": 569,
+  "shop_categories": [
+   {
+    "id": "14917",
+    "path": "Náhradní díly > Boxy a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/drzaky-boxu-c2291/",
+  "vapp_category_name": "Držáky boxů"
+ },
+ "70195": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-boxu-blackit-horizontalni-273mm-sada-pro-1-box-p10186/",
+  "name": "Držák boxu BLACKIT horizontální 273mm (sada pro 1 box)",
+  "price": 964,
+  "shop_categories": [
+   {
+    "id": "14917",
+    "path": "Náhradní díly > Boxy a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/drzaky-boxu-c2291/",
+  "vapp_category_name": "Držáky boxů"
+ },
+ "80007": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-p424/",
+  "name": "Tažná spojka Winterhoff WW 220 R-A, 2200 kg, 45 mm, H12V12",
+  "price": 107,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "80026": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-al-ko-profi-ak-351-3500-kg-60-mm-h16-bez-prislusenstvi-p1406/",
+  "name": "Tažná spojka AL-KO Profi AK 351, 3500 kg, 60 mm, H16 bez příslušenství",
+  "price": 888,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "80034": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-winterhoff-ww-8-d-800-kg-40x40-mm-v10-p2629/",
+  "name": "Tažná spojka Winterhoff WW 8-D, 800 kg, 40x40 mm, V10",
+  "price": 518,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "80078": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-knott-k35-c-3500-kg-60-mm-h14-p11287/",
+  "name": "Tažná spojka KNOTT K35-C, 3500 kg, 60 mm, H14",
+  "price": 234,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "80110": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-aj-ba-rl80-sdruzena-l-bl-br-ko-ml-rz-baj5a-p16203/",
+  "name": "Svítilna AJ.BA RL80 sdružená,L-BL/BR/KO/ML/RZ, baj5A",
+  "price": 398,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "80120": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-aj-ba-rl80-sdruzena-p-bl-br-ko-rz-baj5a-p16204/",
+  "name": "Svítilna AJ.BA RL80 sdružená,P-BL/BR/KO/RZ, baj5A",
+  "price": 379,
+  "shop_categories": [
+   {
+    "id": "14959",
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "80323": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-knott-k35-a-3500-kg-50-mm-h14v14-p15858/",
+  "name": "Tažná spojka KNOTT K35-A, 3500 kg, 50 mm, H14V14",
+  "price": 87,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "80718": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-knott-kk14-b-1400-kg-45-mm-h12v12-p15820/",
+  "name": "Tažná spojka KNOTT KK14-B, 1400 kg, 45 mm, H12V12",
+  "price": 853,
+  "shop_categories": [
+   {
+    "id": "14953",
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "id": "14950",
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "809010": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-aj-ba-fa09-p16213/",
+  "name": "Svítilna přední obrysová AJ.BA FA09",
+  "price": 127,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "89701": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-led-aj-ba-fa-89-701-12-24-v-p16214/",
+  "name": "Svítilna přední obrysová LED AJ.BA FA 89.701 12-24 V",
+  "price": 327,
+  "shop_categories": [
+   {
+    "id": "14983",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "id": "14980",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "id": "14977",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "id": "14986",
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "90002": {
+  "avail": "Skladem > 10 ks",
+  "href": "/buben-brzdovy-knott-200x50-vcetne-loziska-p30222/?vid=573",
+  "name": "Buben brzdový KNOTT 200x50 (112x5) včetně ložiska",
+  "price": 59,
+  "shop_categories": [
+   {
+    "id": "14995",
+    "path": "Náhradní díly > Díly pro nápravy > Brzdové bubny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/brzdove-bubny-c694/",
+  "vapp_category_name": "Brzdové bubny"
+ },
+ "90004": {
+  "avail": "Skladem > 10 ks",
+  "href": "/buben-brzdovy-knott-250x40-112x5-vcetne-loziska-p575/",
+  "name": "Buben brzdový KNOTT 250x40 (112x5) včetně ložiska",
+  "price": 576,
+  "shop_categories": [
+   {
+    "id": "14995",
+    "path": "Náhradní díly > Díly pro nápravy > Brzdové bubny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/brzdove-bubny-c694/",
+  "vapp_category_name": "Brzdové bubny"
+ },
+ "90027": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lanko-pojistne-knott-s-krouzkem-p30229/?vid=693",
+  "name": "Lanko pojistné KNOTT 1055 mm s kroužkem",
+  "price": 197,
+  "shop_categories": [
+   {
+    "id": "15016",
+    "path": "Náhradní díly > Pojistná lanka"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/lanka-pojistna-c728/",
+  "vapp_category_name": "Lanka pojistná"
+ },
+ "90039": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lanovod-brzdovy-knott-nerez-zavit-m8-p30184/?vid=209",
+  "name": "Lanovod brzdový KNOTT nerez 1530/1740 mm, závit M8",
+  "price": 501,
+  "shop_categories": [
+   {
+    "id": "15001",
+    "path": "Náhradní díly > Díly pro nápravy > Lanovody"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/lanovody-c632/",
+  "vapp_category_name": "Lanovody"
+ },
+ "90101": {
+  "avail": "Skladem > 10 ks",
+  "href": "/drzak-tlumice-naprav-knott-a8-5-mm-sroubovaci-p1048/",
+  "name": "Držák tlumiče náprav KNOTT A8,5 mm šroubovací",
+  "price": 151,
+  "shop_categories": [
+   {
+    "id": "15013",
+    "path": "Náhradní díly > Díly pro nápravy > Tlumiče pro nápravy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tlumice-naprav-a-drzaky-c671/",
+  "vapp_category_name": "Tlumiče náprav a držáky"
+ },
+ "90158": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tlumic-k-naprave-knott-typ-990020-do-1800-kg-1-kolo-montaz-za-kolo-p3836/",
+  "name": "Tlumič k nápravě KNOTT typ 990020 (do 1800 kg/1 kolo) montáž za kolo",
+  "price": 241,
+  "shop_categories": [
+   {
+    "id": "15013",
+    "path": "Náhradní díly > Díly pro nápravy > Tlumiče pro nápravy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tlumice-naprav-a-drzaky-c671/",
+  "vapp_category_name": "Tlumiče náprav a držáky"
+ },
+ "90162": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lozisko-kuzel-sportjacht-30206-62x30-h17-25-p3903/",
+  "name": "Ložisko kužel. SPORTJACHT 30206 (62x30/h17,25)",
+  "price": 140,
+  "shop_categories": [
+   {
+    "id": "15004",
+    "path": "Náhradní díly > Díly pro nápravy > Ložiska"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/loziska-c649/",
+  "vapp_category_name": "Ložiska"
+ },
+ "90163": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lozisko-kuzel-sportjacht-30204-47x20-h15-25-p3904/",
+  "name": "Ložisko kužel. SPORTJACHT 30204 (47x20/h15,25)",
+  "price": 133,
+  "shop_categories": [
+   {
+    "id": "15004",
+    "path": "Náhradní díly > Díly pro nápravy > Ložiska"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/loziska-c649/",
+  "vapp_category_name": "Ložiska"
+ },
+ "90173": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lanovod-brzdovy-knott-rychlomont-s-cockou-p30188/?vid=4148",
+  "name": "Lanovod brzdový KNOTT  930/1120 mm rychlomont. (s čočkou)",
+  "price": 371,
+  "shop_categories": [
+   {
+    "id": "15001",
+    "path": "Náhradní díly > Díly pro nápravy > Lanovody"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/lanovody-c632/",
+  "vapp_category_name": "Lanovody"
+ },
+ "90267": {
+  "avail": "Skladem > 10 ks",
+  "href": "/matice-kolova-kulova-bpw-m12x1-5-r12-sw17-p6917/?cid=695",
+  "name": "Matice kolová kulová BPW M12x1,5 R12/SW17",
+  "price": 80,
+  "shop_categories": [
+   {
+    "id": "14905",
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu"
+   },
+   {
+    "id": "14902",
+    "path": "Náhradní díly > Pneu, disky, kola > Kola"
+   },
+   {
+    "id": "14899",
+    "path": "Náhradní díly > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "90268": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lanovod-brzdovy-knott-zavit-m8-kompatibilni-s-bpw-p30183/?vid=6918",
+  "name": "Lanovod brzdový KNOTT 1100/1400 mm, závit M8 (kompatibilní s BPW)",
+  "price": 672,
+  "shop_categories": [
+   {
+    "id": "15001",
+    "path": "Náhradní díly > Díly pro nápravy > Lanovody"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/lanovody-c632/",
+  "vapp_category_name": "Lanovody"
+ },
+ "90334": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lanovod-brzdovy-knott-nerez-rychlomont-s-cockou-p30189/?vid=11627",
+  "name": "Lanovod brzdový KNOTT nerez 1630/1820 mm, rychlomont. (s čočkou)",
+  "price": 536,
+  "shop_categories": [
+   {
+    "id": "15001",
+    "path": "Náhradní díly > Díly pro nápravy > Lanovody"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/lanovody-c632/",
+  "vapp_category_name": "Lanovody"
+ },
+ "90800": {
+  "avail": "Skladem > 10 ks",
+  "href": "/operna-noha-trubkova-karox-tl-48-700-p11467/",
+  "name": "Opěrná noha trubková Karox TL 48/700",
+  "price": 264,
+  "shop_categories": [
+   {
+    "id": "14884",
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrné nohy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/operne-nohy-c708/",
+  "vapp_category_name": "Opěrné nohy"
+ }
+}
