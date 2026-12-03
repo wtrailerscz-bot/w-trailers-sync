@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SHOP>
+  <SHOPITEM>
+    <NAME>AL-KO UK 46 klín zakládací, pozink</NAME>
+    <DESCRIPTION><![CDATA[<h3>Robustní ocelový klín pro těžší přívěsy</h3><p>Zakládací klín AL-KO UK 46 spolehlivě zajistí odstavený přívěs i automobil proti samovolnému rozjetí. Je dimenzovaný na <strong>zatížení kola až 5000 kg</strong> a hodí se pro kola o poloměru do 460 mm.</p><ul><li>celý klín je galvanicky pozinkovaný, takže dobře odolává povětrnosti</li><li>ocelová protiskluzová hrana drží klín pevně na místě</li><li>rozměry základny 370 × 160 mm, výška 206 mm</li><li>lze používat samostatně, nebo s držákem AL-KO UK 46 pro uchycení na rám (držák se prodává zvlášť)</li></ul><p>Zakládací klíny patří k povinné výbavě brzděných přívěsů.</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY id="15040">Náhradní díly &gt; Klíny a držáky</CATEGORY>
+      <DEFAULT_CATEGORY id="15040">Náhradní díly &gt; Klíny a držáky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="AL-KO UK 46 klín zakládací, pozink 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100932/al-ko-uk-46-klin-zakladaci-pozink-1.jpg</IMAGE>
+      <IMAGE description="AL-KO UK 46 klín zakládací, pozink 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100932/al-ko-uk-46-klin-zakladaci-pozink-2.jpg</IMAGE>
+      <IMAGE description="AL-KO UK 46 klín zakládací, pozink 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100932/al-ko-uk-46-klin-zakladaci-pozink-3.jpg</IMAGE>
+      <IMAGE description="AL-KO UK 46 klín zakládací, pozink 4">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100932/al-ko-uk-46-klin-zakladaci-pozink-rozmery.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>AL-KO</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>244374</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Typ</NAME><VALUE>zakládací klín</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>ocel, pozink</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. poloměr kola</NAME><VALUE>460 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (d × š × v)</NAME><VALUE>370 × 160 × 206 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Ocelová protiskluzová hrana</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. zatížení kola</NAME><VALUE>5000 kg</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>100932</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>502</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>244374</EXTERNAL_CODE>
+  </SHOPITEM>
+</SHOP>

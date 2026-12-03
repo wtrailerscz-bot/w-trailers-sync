@@ -2,271 +2,436 @@
  "https://www.vapp.cz/drzaky-motocyklu-c818/": {
   "vapp_name": "Držáky motocyklů",
   "shop_categories": [
-   "Náhradní díly > Držáky pro motocykly"
+   {
+    "path": "Náhradní díly > Držáky pro motocykly",
+    "id": "15043"
+   }
   ]
  },
  "https://www.vapp.cz/zakladaci-kliny-c607/": {
   "vapp_name": "Zakládací klíny",
   "shop_categories": [
-   "Náhradní díly > Klíny a držáky"
+   {
+    "path": "Náhradní díly > Klíny a držáky",
+    "id": "15040"
+   }
   ]
  },
  "https://www.vapp.cz/drzaky-zakladacich-klinu-c819/": {
   "vapp_name": "Držáky zakládacích klínů",
   "shop_categories": [
-   "Náhradní díly > Klíny a držáky"
+   {
+    "path": "Náhradní díly > Klíny a držáky",
+    "id": "15040"
+   }
   ]
  },
  "https://www.vapp.cz/kliny-na-loznou-plochu-c608/": {
   "vapp_name": "Klíny na ložnou plochu",
   "shop_categories": [
-   "Náhradní díly > Klíny a držáky"
+   {
+    "path": "Náhradní díly > Klíny a držáky",
+    "id": "15040"
+   }
   ]
  },
  "https://www.vapp.cz/drzaky-blatniku-c700/": {
   "vapp_name": "Držáky blatníků",
   "shop_categories": [
-   "Náhradní díly > Blaníky > Držáky blatníků"
+   {
+    "path": "Náhradní díly > Blaníky > Držáky blatníků",
+    "id": "15037"
+   }
   ]
  },
  "https://www.vapp.cz/zasterky-a-prislusenstvi-c666/": {
   "vapp_name": "Zástěrky a příslušenství",
   "shop_categories": [
-   "Náhradní díly > Blaníky > Zástěrky blatníků"
+   {
+    "path": "Náhradní díly > Blaníky > Zástěrky blatníků",
+    "id": "15034"
+   }
   ]
  },
  "https://www.vapp.cz/blatniky-c597/": {
   "vapp_name": "Blatníky",
   "shop_categories": [
-   "Náhradní díly > Blaníky > Blatníky 13\"",
-   "Náhradní díly > Blaníky > Blatníky 14\" a více",
-   "Náhradní díly > Blaníky > Blatníky 10\"",
-   "Náhradní díly > Blaníky > Blatníky 8\""
+   {
+    "path": "Náhradní díly > Blaníky > Blatníky 13\"",
+    "id": "15028"
+   },
+   {
+    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více",
+    "id": "15031"
+   },
+   {
+    "path": "Náhradní díly > Blaníky > Blatníky 10\"",
+    "id": "15025"
+   },
+   {
+    "path": "Náhradní díly > Blaníky > Blatníky 8\"",
+    "id": "15022"
+   }
   ]
  },
  "https://www.vapp.cz/lanka-pojistna-c728/": {
   "vapp_name": "Lanka pojistná",
   "shop_categories": [
-   "Náhradní díly > Pojistná lanka"
+   {
+    "path": "Náhradní díly > Pojistná lanka",
+    "id": "15016"
+   }
   ]
  },
  "https://www.vapp.cz/tlumice-naprav-a-drzaky-c671/": {
   "vapp_name": "Tlumiče náprav a držáky",
   "shop_categories": [
-   "Náhradní díly > Díly pro nápravy > Tlumiče pro nápravy"
+   {
+    "path": "Náhradní díly > Díly pro nápravy > Tlumiče pro nápravy",
+    "id": "15013"
+   }
   ]
  },
  "https://www.vapp.cz/nebrzdene-naboje-c784/": {
   "vapp_name": "Nebrzděné náboje",
   "shop_categories": [
-   "Náhradní díly > Díly pro nápravy > Nebržděné náboje"
+   {
+    "path": "Náhradní díly > Díly pro nápravy > Nebržděné náboje",
+    "id": "15010"
+   }
   ]
  },
  "https://www.vapp.cz/krytky-naboje-c726/": {
   "vapp_name": "Krytky náboje",
   "shop_categories": [
-   "Náhradní díly > Díly pro nápravy > Krytky náboje"
+   {
+    "path": "Náhradní díly > Díly pro nápravy > Krytky náboje",
+    "id": "15007"
+   }
   ]
  },
  "https://www.vapp.cz/jednotliva-loziska-c1102/": {
   "vapp_name": "Jednotlivá ložiska",
   "shop_categories": [
-   "Náhradní díly > Díly pro nápravy > Ložiska"
+   {
+    "path": "Náhradní díly > Díly pro nápravy > Ložiska",
+    "id": "15004"
+   }
   ]
  },
  "https://www.vapp.cz/loziska-c649/": {
   "vapp_name": "Ložiska",
   "shop_categories": [
-   "Náhradní díly > Díly pro nápravy > Ložiska"
+   {
+    "path": "Náhradní díly > Díly pro nápravy > Ložiska",
+    "id": "15004"
+   }
   ]
  },
  "https://www.vapp.cz/lanovody-c632/": {
   "vapp_name": "Lanovody",
   "shop_categories": [
-   "Náhradní díly > Díly pro nápravy > Lanovody"
+   {
+    "path": "Náhradní díly > Díly pro nápravy > Lanovody",
+    "id": "15001"
+   }
   ]
  },
  "https://www.vapp.cz/brzdove-celisti-c564/": {
   "vapp_name": "Brzdové čelisti",
   "shop_categories": [
-   "Náhradní díly > Díly pro nápravy > Brzdové čelisti"
+   {
+    "path": "Náhradní díly > Díly pro nápravy > Brzdové čelisti",
+    "id": "14998"
+   }
   ]
  },
  "https://www.vapp.cz/brzdove-bubny-c694/": {
   "vapp_name": "Brzdové bubny",
   "shop_categories": [
-   "Náhradní díly > Díly pro nápravy > Brzdové bubny"
+   {
+    "path": "Náhradní díly > Díly pro nápravy > Brzdové bubny",
+    "id": "14995"
+   }
   ]
  },
  "https://www.vapp.cz/zastrcky-c668/": {
   "vapp_name": "Zástrčky",
   "shop_categories": [
-   "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+    "id": "14989"
+   }
   ]
  },
  "https://www.vapp.cz/zateze-kontrolboxy-c834/": {
   "vapp_name": "Zátěže, kontrolboxy",
   "shop_categories": [
-   "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+    "id": "14989"
+   }
   ]
  },
  "https://www.vapp.cz/zasuvky-c570/": {
   "vapp_name": "Zásuvky",
   "shop_categories": [
-   "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+    "id": "14989"
+   }
   ]
  },
  "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/": {
   "vapp_name": "Propojovací kabely a příslušenství",
   "shop_categories": [
-   "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+    "id": "14989"
+   }
   ]
  },
  "https://www.vapp.cz/redukce-c625/": {
   "vapp_name": "Redukce",
   "shop_categories": [
-   "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky"
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+    "id": "14989"
+   }
   ]
  },
  "https://www.vapp.cz/obrysove-svitilny-c656/": {
   "vapp_name": "Obrysové svítilny",
   "shop_categories": [
-   "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
-   "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
-   "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
-   "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+    "id": "14983"
+   },
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+    "id": "14980"
+   },
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+    "id": "14977"
+   },
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny",
+    "id": "14986"
+   }
   ]
  },
  "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/": {
   "vapp_name": "Sdružené zadní svítilny",
   "shop_categories": [
-   "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny"
+   {
+    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+    "id": "14959"
+   }
   ]
  },
  "https://www.vapp.cz/lana-a-popruhy-c734/": {
   "vapp_name": "Lana a popruhy",
   "shop_categories": [
-   "Náhradní díly > Navijáky > Lanka a popruhy"
+   {
+    "path": "Náhradní díly > Navijáky > Lanka a popruhy",
+    "id": "14947"
+   }
   ]
  },
  "https://www.vapp.cz/navijaky-c755/": {
   "vapp_name": "Ruční navijáky",
   "shop_categories": [
-   "Náhradní díly > Navijáky"
+   {
+    "path": "Náhradní díly > Navijáky",
+    "id": "14944"
+   }
   ]
  },
  "https://www.vapp.cz/tazne-kulove-spojky-c615/": {
   "vapp_name": "Tažné kulové spojky",
   "shop_categories": [
-   "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy",
-   "Náhradní díly > Tažné spojky > Pro bržděné přívěsy"
+   {
+    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy",
+    "id": "14953"
+   },
+   {
+    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy",
+    "id": "14950"
+   }
   ]
  },
  "https://www.vapp.cz/najezdy-c584/": {
   "vapp_name": "Nájezdy a rampy",
   "shop_categories": [
-   "Náhradní díly > Nájezdy > Hliníkové nájezdy",
-   "Náhradní díly > Nájezdy > Ocelové nájezdy"
+   {
+    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+    "id": "14926"
+   },
+   {
+    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy",
+    "id": "14929"
+   }
   ]
  },
  "https://www.vapp.cz/protikusy-uzaveru-c581/": {
   "vapp_name": "Protikusy uzávěrů",
   "shop_categories": [
-   "Náhradní díly > Uzávěry a panty"
+   {
+    "path": "Náhradní díly > Uzávěry a panty",
+    "id": "14920"
+   }
   ]
  },
  "https://www.vapp.cz/prezky-c582/": {
   "vapp_name": "Přezky",
   "shop_categories": [
-   "Náhradní díly > Uzávěry a panty"
+   {
+    "path": "Náhradní díly > Uzávěry a panty",
+    "id": "14920"
+   }
   ]
  },
  "https://www.vapp.cz/karhaky-c580/": {
   "vapp_name": "Karháky",
   "shop_categories": [
-   "Náhradní díly > Uzávěry a panty"
+   {
+    "path": "Náhradní díly > Uzávěry a panty",
+    "id": "14920"
+   }
   ]
  },
  "https://www.vapp.cz/uzamykatelne-zavery-a-prezky-c874/": {
   "vapp_name": "Uzamykatelné uzávěry",
   "shop_categories": [
-   "Náhradní díly > Uzávěry a panty"
+   {
+    "path": "Náhradní díly > Uzávěry a panty",
+    "id": "14920"
+   }
   ]
  },
  "https://www.vapp.cz/uzavery-alu-bocnic-c8377/": {
   "vapp_name": "Uzávěry ALU bočnic",
   "shop_categories": [
-   "Náhradní díly > Uzávěry a panty"
+   {
+    "path": "Náhradní díly > Uzávěry a panty",
+    "id": "14920"
+   }
   ]
  },
  "https://www.vapp.cz/panty-bocnic-c766/": {
   "vapp_name": "Panty bočnic",
   "shop_categories": [
-   "Náhradní díly > Uzávěry a panty"
+   {
+    "path": "Náhradní díly > Uzávěry a panty",
+    "id": "14920"
+   }
   ]
  },
  "https://www.vapp.cz/nahradni-dily-boxu-c2292/": {
   "vapp_name": "Náhradní díly boxů",
   "shop_categories": [
-   "Náhradní díly > Boxy a držáky"
+   {
+    "path": "Náhradní díly > Boxy a držáky",
+    "id": "14917"
+   }
   ]
  },
  "https://www.vapp.cz/boxy-na-naradi-c2290/": {
   "vapp_name": "Boxy na nářadí",
   "shop_categories": [
-   "Náhradní díly > Boxy a držáky"
+   {
+    "path": "Náhradní díly > Boxy a držáky",
+    "id": "14917"
+   }
   ]
  },
  "https://www.vapp.cz/drzaky-boxu-c2291/": {
   "vapp_name": "Držáky boxů",
   "shop_categories": [
-   "Náhradní díly > Boxy a držáky"
+   {
+    "path": "Náhradní díly > Boxy a držáky",
+    "id": "14917"
+   }
   ]
  },
  "https://www.vapp.cz/upinaci-oka-a-misky-c684/": {
   "vapp_name": "Upínací oka a misky",
   "shop_categories": [
-   "Náhradní díly > Zabezpečení nákladu > Upínací oka"
+   {
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
+    "id": "14914"
+   }
   ]
  },
  "https://www.vapp.cz/univerzalni-upinaci-soupravy-c791/": {
   "vapp_name": "Univerzální upínací soupravy",
   "shop_categories": [
-   "Náhradní díly > Zabezpečení nákladu > Upínací systémy"
+   {
+    "path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy",
+    "id": "14911"
+   }
   ]
  },
  "https://www.vapp.cz/pneu-kola-disky-c695/": {
   "vapp_name": "Pneu, kola, disky",
   "shop_categories": [
-   "Náhradní díly > Pneu, disky, kola > Pneu",
-   "Náhradní díly > Pneu, disky, kola > Kola",
-   "Náhradní díly > Pneu, disky, kola > Disky"
+   {
+    "path": "Náhradní díly > Pneu, disky, kola > Pneu",
+    "id": "14905"
+   },
+   {
+    "path": "Náhradní díly > Pneu, disky, kola > Kola",
+    "id": "14902"
+   },
+   {
+    "path": "Náhradní díly > Pneu, disky, kola > Disky",
+    "id": "14899"
+   }
   ]
  },
  "https://www.vapp.cz/drzaky-pro-pr-60-mm-c707/": {
   "vapp_name": "Držáky pro pr. 60 mm",
   "shop_categories": [
-   "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 60mm"
+   {
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 60mm",
+    "id": "14893"
+   }
   ]
  },
  "https://www.vapp.cz/drzaky-pro-pr-48-mm-c706/": {
   "vapp_name": "Držáky pro pr. 48 mm",
   "shop_categories": [
-   "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 48mm"
+   {
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 48mm",
+    "id": "14890"
+   }
   ]
  },
  "https://www.vapp.cz/operne-nohy-c708/": {
   "vapp_name": "Opěrné nohy",
   "shop_categories": [
-   "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrné nohy"
+   {
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrné nohy",
+    "id": "14884"
+   }
   ]
  },
  "https://www.vapp.cz/operna-kolecka-c611/": {
   "vapp_name": "Opěrná kolečka",
   "shop_categories": [
-   "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm",
-   "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou",
-   "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm"
+   {
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm",
+    "id": "14875"
+   },
+   {
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou",
+    "id": "14878"
+   },
+   {
+    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm",
+    "id": "14881"
+   }
   ]
  }
 }

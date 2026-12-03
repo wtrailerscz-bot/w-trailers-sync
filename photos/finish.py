@@ -11,7 +11,7 @@ from PIL import Image, ImageEnhance, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = Image.open(os.path.join(HERE, 'logo.png')).convert('RGBA')
 SIZE = 1500          # výsledný čtverec
-MARGIN = 0.08        # okraj kolem produktu
+MARGIN = 0.09        # okraj kolem produktu
 LOGO_OPACITY = 0.12
 
 
@@ -20,7 +20,12 @@ def background_mask(rgb):
     a = np.asarray(rgb.convert('RGB')).astype(np.int16)
     g = a.mean(2)
     sat = a.max(2) - a.min(2)
-    light = ((g > 222) & (sat < 18)).astype(np.uint8)
+    h0, w0 = g.shape
+    bw = max(3, min(h0, w0) // 50)
+    border_px = np.concatenate([g[:bw].ravel(), g[-bw:].ravel(), g[:, :bw].ravel(), g[:, -bw:].ravel()])
+    level = float(np.percentile(border_px, 60))          # jas podkladu
+    thr = min(max(level - 9, 215), 246)
+    light = ((g > thr) & (sat < 12)).astype(np.uint8)
     n, lab, stats, _ = cv2.connectedComponentsWithStats(light, connectivity=4)
     h, w = light.shape
     border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
@@ -49,23 +54,47 @@ def bbox(rgb):
     return img, (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1), mask
 
 
-def finish(img_bgr, seed, drawing=False):
+def is_drawing(img_bgr):
+    """Technický výkres/schéma: skoro jen bílá a tmavé čáry, bez barev a polotónů."""
+    a = img_bgr.astype(np.int16)
+    g = a.mean(2)
+    sat = a.max(2) - a.min(2)
+    nonwhite = g < 235
+    if nonwhite.mean() < 0.005:
+        return False
+    mid = ((g > 90) & (g < 215))[nonwhite].mean()
+    return bool((sat > 25).mean() < 0.002 and mid < 0.35)
+
+
+def finish(img_bgr, seed, drawing=None):
+    if drawing is None:
+        drawing = is_drawing(img_bgr)
     rng = np.random.default_rng(seed)
     im = Image.fromarray(cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB))
     if not drawing:
-        im = ImageEnhance.Brightness(im).enhance(1 + rng.uniform(-0.04, 0.05))
-        im = ImageEnhance.Contrast(im).enhance(1 + rng.uniform(0.0, 0.06))
-        # teplota barev: jemný posun R/B
-        t = rng.uniform(-0.03, 0.03)
-        a = np.asarray(im).astype(np.float32)
+        a = np.asarray(im).astype(np.float32) / 255.0
+        a = a ** rng.uniform(0.92, 1.08)                                 # gamma
+        a = (a - 0.5) * rng.uniform(1.03, 1.08) + 0.5                     # kontrast
+        t = rng.choice([-1, 1]) * rng.uniform(0.025, 0.045)              # barevná teplota
         a[..., 0] *= 1 + t
         a[..., 2] *= 1 - t
-        im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+        im = Image.fromarray(np.clip(a * 255, 0, 255).astype(np.uint8))
     im, (x0, y0, x1, y1), mask = bbox(im)
+    if not drawing:
+        # směrové světlo jen na produktu (gradient pod náhodným úhlem)
+        h, w = mask.shape
+        ang = rng.uniform(0, 2 * np.pi)
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        grad = ((xx / w - 0.5) * np.cos(ang) + (yy / h - 0.5) * np.sin(ang)) * 2
+        amp = rng.uniform(0.10, 0.16) / 2
+        a = np.asarray(im).astype(np.float32)
+        m = cv2.GaussianBlur(mask.astype(np.float32), (0, 0), 3)[..., None]
+        a = a * (1 + amp * grad[..., None] * m)
+        im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
     prod = im.crop((x0, y0, x1, y1))
     pmask = Image.fromarray((mask[y0:y1, x0:x1] * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))
     # mírné pootočení (jen fotky, ne výkresy)
-    angle = 0 if drawing else rng.uniform(-2.5, 2.5)
+    angle = 0 if drawing else rng.choice([-1, 1]) * rng.uniform(2.5, 4.5)
     if angle:
         prod = prod.rotate(angle, resample=Image.BICUBIC, expand=True, fillcolor=(255, 255, 255))
         pmask = pmask.rotate(angle, resample=Image.BICUBIC, expand=True, fillcolor=0)
@@ -94,7 +123,13 @@ def finish(img_bgr, seed, drawing=False):
     lw = int(SIZE * 0.55)
     logo = LOGO.resize((lw, int(LOGO.height * lw / LOGO.width)), Image.LANCZOS)
     alpha = logo.split()[3].point(lambda v: int(v * LOGO_OPACITY))
-    logo.putalpha(alpha)
+    lx, ly = (SIZE - logo.width) // 2, (SIZE - logo.height) // 2
+    under = np.asarray(canvas.crop((lx, ly, lx + logo.width, ly + logo.height)).convert('L')).astype(np.float32)
+    la = np.asarray(alpha).astype(np.float32) > 0
+    if la.any() and under[la].mean() < 110:          # tmavý produkt pod logem → světlé logo
+        logo = Image.merge('RGBA', [Image.new('L', logo.size, 255)] * 3 + [alpha])
+    else:
+        logo.putalpha(alpha)
     canvas = canvas.convert('RGBA')
     canvas.alpha_composite(logo, ((SIZE - logo.width) // 2, (SIZE - logo.height) // 2))
     return canvas.convert('RGB')

@@ -35,9 +35,9 @@ def main():
                 price = v['price']
         avail = new_av.get(c, s['avail'] or 'Skladem')
         vis = 'hidden' if c in removed else 'visible'
-        items.append(f'  <SHOPITEM>\n    <CODE>{escape(c)}</CODE>\n    <PRICE_VAT>{price}</PRICE_VAT>\n'
-                     f'    <AVAILABILITY_IN_STOCK>{escape(avail)}</AVAILABILITY_IN_STOCK>\n'
-                     f'    <VISIBILITY>{vis}</VISIBILITY>\n  </SHOPITEM>\n')
+        items.append(f'  <SHOPITEM>\n    <NAME>{escape(s["name"])}</NAME>\n    <VISIBILITY>{vis}</VISIBILITY>\n'
+                     f'    <CODE>{escape(c)}</CODE>\n    <PRICE_VAT>{price}</PRICE_VAT>\n'
+                     f'    <AVAILABILITY_IN_STOCK>{escape(avail)}</AVAILABILITY_IN_STOCK>\n  </SHOPITEM>\n')
     os.makedirs(os.path.join(ROOT, 'feed'), exist_ok=True)
     with open(os.path.join(ROOT, 'feed', 'stock.xml'), 'w', encoding='utf-8') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<SHOP>\n' + ''.join(items) + '</SHOP>\n')

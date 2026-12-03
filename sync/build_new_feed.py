@@ -1,0 +1,64 @@
+"""Sestaví feed/new.xml z hotových produktů v content/<kód>.json (import „jen nové produkty“).
+
+Produkt zůstává ve feedu 14 dní od přípravy (Shoptet je založí při prvním importu, další importy
+je díky volbě „jen nové“ ignorují). Pak se z feedu vypustí.
+"""
+import datetime, glob, json, os
+from xml.sax.saxutils import escape
+from common import ROOT, load
+
+RAW = 'https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/'
+KEEP_DAYS = 14
+
+
+def item(p):
+    """Pořadí prvků odpovídá exportu Shoptetu (validátor ho kontroluje)."""
+    x = ['  <SHOPITEM>', f'    <NAME>{escape(p["name"])}</NAME>',
+         f'    <DESCRIPTION><![CDATA[{p["description_html"]}]]></DESCRIPTION>',
+         f'    <MANUFACTURER>{escape(p.get("brand") or "W trailers")}</MANUFACTURER>',
+         '    <SUPPLIER>W trailers</SUPPLIER>',
+         '    <CATEGORIES>',
+         f'      <CATEGORY id="{p["category_id"]}">{escape(p["category_path"])}</CATEGORY>',
+         f'      <DEFAULT_CATEGORY id="{p["category_id"]}">{escape(p["category_path"])}</DEFAULT_CATEGORY>',
+         '    </CATEGORIES>', '    <IMAGES>']
+    for i, f in enumerate(p['images'], 1):
+        x.append(f'      <IMAGE description="{escape(p["name"])} {i}">{RAW}{f}</IMAGE>')
+    x.append('    </IMAGES>')
+    if p.get('params'):
+        x.append('    <TEXT_PROPERTIES>')
+        for k, v in p['params']:
+            x.append(f'      <TEXT_PROPERTY><NAME>{escape(k)}</NAME><VALUE>{escape(str(v))}</VALUE></TEXT_PROPERTY>')
+        x.append('    </TEXT_PROPERTIES>')
+    x += ['    <VISIBILITY>visible</VISIBILITY>', '    <UNIT>ks</UNIT>', f'    <CODE>{escape(p["code"])}</CODE>']
+    if p.get('ean'):
+        x.append(f'    <EAN>{p["ean"]}</EAN>')
+    if p.get('weight_kg'):
+        x.append(f'    <LOGISTIC><WEIGHT>{p["weight_kg"]}</WEIGHT></LOGISTIC>')
+    x += ['    <CURRENCY>CZK</CURRENCY>', '    <VAT>21</VAT>', f'    <PRICE_VAT>{int(p["price"])}</PRICE_VAT>',
+          '    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>']
+    if p.get('manufacturer_code'):
+        x.append(f'    <EXTERNAL_CODE>{escape(p["manufacturer_code"])}</EXTERNAL_CODE>')
+    x.append('  </SHOPITEM>')
+    return '\n'.join(x) + '\n'
+
+
+def main():
+    today = datetime.date.today()
+    shop = load('shop.json', {})
+    items, n = [], 0
+    for f in sorted(glob.glob(os.path.join(ROOT, 'content', '*.json'))):
+        p = json.load(open(f, encoding='utf-8'))
+        if p.get('status') != 'ready':
+            continue
+        age = (today - datetime.date.fromisoformat(p.get('prepared', today.isoformat()))).days
+        if p['code'] in shop or age > KEEP_DAYS:
+            continue
+        items.append(item(p))
+        n += 1
+    with open(os.path.join(ROOT, 'feed', 'new.xml'), 'w', encoding='utf-8') as fo:
+        fo.write('<?xml version="1.0" encoding="UTF-8"?>\n<SHOP>\n' + ''.join(items) + '</SHOP>\n')
+    print('feed/new.xml:', n, 'nových produktů')
+
+
+if __name__ == '__main__':
+    main()

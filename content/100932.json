@@ -1,0 +1,31 @@
+{
+ "code": "100932",
+ "status": "ready",
+ "prepared": "2026-12-03",
+ "name": "AL-KO UK 46 klín zakládací, pozink",
+ "brand": "W trailers",
+ "category_id": "15040",
+ "category_path": "Náhradní díly > Klíny a držáky",
+ "price": 502,
+ "ean": "",
+ "manufacturer_code": "244374",
+ "weight_kg": "",
+ "images": [
+  "images/100932/al-ko-uk-46-klin-zakladaci-pozink-1.jpg",
+  "images/100932/al-ko-uk-46-klin-zakladaci-pozink-2.jpg",
+  "images/100932/al-ko-uk-46-klin-zakladaci-pozink-3.jpg",
+  "images/100932/al-ko-uk-46-klin-zakladaci-pozink-rozmery.jpg"
+ ],
+ "description_html": "<h3>Robustní ocelový klín pro těžší přívěsy</h3><p>Zakládací klín AL-KO UK 46 spolehlivě zajistí odstavený přívěs i automobil proti samovolnému rozjetí. Je dimenzovaný na <strong>zatížení kola až 5000 kg</strong> a hodí se pro kola o poloměru do 460 mm.</p><ul><li>celý klín je galvanicky pozinkovaný, takže dobře odolává povětrnosti</li><li>ocelová protiskluzová hrana drží klín pevně na místě</li><li>rozměry základny 370 × 160 mm, výška 206 mm</li><li>lze používat samostatně, nebo s držákem AL-KO UK 46 pro uchycení na rám (držák se prodává zvlášť)</li></ul><p>Zakládací klíny patří k povinné výbavě brzděných přívěsů.</p>",
+ "params": [
+  ["Výrobce", "AL-KO"],
+  ["Kód výrobce", "244374"],
+  ["Typ", "zakládací klín"],
+  ["Materiál", "ocel, pozink"],
+  ["Max. poloměr kola", "460 mm"],
+  ["Rozměry (d × š × v)", "370 × 160 × 206 mm"],
+  ["Ocelová protiskluzová hrana", "ano"],
+  ["Max. zatížení kola", "5000 kg"]
+ ],
+ "notes": ""
+}

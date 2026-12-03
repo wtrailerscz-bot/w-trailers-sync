@@ -82,16 +82,21 @@ def main():
         if i % 50 == 0:
             log('VAPP', i, '/', len(codes))
     save('vapp_map.json', vmap)
+    save('vapp.json', vapp)
 
     # kategorie VAPP -> kandidáti na nové produkty
     known = set(shop) | set(vmap['aliases'].values())
     rejected = set(load('rejected.json', []))
     candidates = {}
     for cu, info in cat_map.items():
-        f = 0
-        while True:
+        f, seen = 0, set()
+        while f < 2000:
             page = fetch(cu + ('' if f == 0 else f'?f={f}'))
             items, total = vapp_listing(page or '')
+            fresh = [o for o in items if o not in seen]
+            if not fresh:          # za koncem výpisu vrací VAPP znovu první stránku
+                break
+            seen.update(fresh)
             for obj, it in items.items():
                 if obj in known or obj in rejected:
                     continue
