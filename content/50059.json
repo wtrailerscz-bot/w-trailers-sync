@@ -1,0 +1,44 @@
+{
+ "code": "50059",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Ventilek bezdušový kovový TR413 HP (vysokotlaký)",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 62,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/50059/ventilek-bezdusovy-kovovy-tr-413-high-pressure-1.jpg"
+ ],
+ "description_html": "<p>Celokovový ventilek <strong>TR413 HP</strong> pro bezdušová kola s vyšším provozním tlakem – snese až <strong>1400 kPa (14 bar)</strong>. Kovové tělo je ve spodní části pogumované, součástí je vložka a černá plastová čepička.</p><p>Celková délka bez čepičky 41 mm, délka k drážce pro disk 32 mm.</p>",
+ "params": [
+  [
+   "Typ",
+   "vysokotlaký ventilek pro bezdušová kola, TR413 HP"
+  ],
+  [
+   "Materiál",
+   "kov, pogumovaná pata"
+  ],
+  [
+   "Celková délka",
+   "41 mm (bez čepičky)"
+  ],
+  [
+   "Délka k drážce",
+   "32 mm"
+  ],
+  [
+   "Max. tlak",
+   "1400 kPa (14 bar)"
+  ],
+  [
+   "Obsah balení",
+   "ventilek, vložka, čepička"
+  ]
+ ],
+ "notes": "Kategorie: Disky (příslušenství). Popis dodavatele uvádí „TR431 HP“ – překlep, použito TR413 podle názvu. Kód „112.02“ nepoužit (není kód výrobce)."
+}

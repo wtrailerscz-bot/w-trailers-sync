@@ -1,0 +1,44 @@
+{
+ "code": "50046",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Ventilek bezdušový gumový TR413",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 8,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/50046/ventilek-bezdusovy-gumovy-tr413-rozmery.jpg"
+ ],
+ "description_html": "<p>Klasický gumový ventilek <strong>TR413</strong> pro bezdušová kola. Dodává se včetně vložky a čepičky.</p><ul><li>celková délka 42 mm (bez čepičky)</li><li>délka k drážce pro disk 32 mm</li><li>maximální doporučený tlak 450 kPa (4,5 bar)</li></ul>",
+ "params": [
+  [
+   "Typ",
+   "ventilek pro bezdušová kola, TR413"
+  ],
+  [
+   "Materiál",
+   "pryž"
+  ],
+  [
+   "Celková délka",
+   "42 mm (bez čepičky)"
+  ],
+  [
+   "Délka k drážce",
+   "32 mm"
+  ],
+  [
+   "Max. tlak",
+   "450 kPa (4,5 bar)"
+  ],
+  [
+   "Obsah balení",
+   "ventilek, vložka, čepička"
+  ]
+ ],
+ "notes": "Kategorie: Disky (příslušenství). Popis dodavatele uvádí délku 42,5 mm i 42 mm – použito 42 mm. Kód „11.97“ nepoužit (není kód výrobce). Fotka označená „-rozmery“ je fotka produktu."
+}

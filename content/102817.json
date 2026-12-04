@@ -1,0 +1,74 @@
+{
+ "code": "102817",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Pneu 165 R13 C 96/94N Security TR603, M+S",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 2097,
+ "ean": "4260496396698",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/102817/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-1.jpg",
+  "images/102817/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-3.jpg",
+  "images/102817/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-rozmery.jpg"
+ ],
+ "description_html": "<p>Zátěžová pneumatika <strong>Security TR603 165 R13 C</strong> s celoročním označením M+S. Plný profil a konstrukce C (8PR) z ní dělají spolehlivou volbu pro přívěsy s 13\" koly.</p><p>Index nosnosti 96 odpovídá <strong>710 kg</strong> na pneumatiku, index rychlosti N povoluje 140 km/h. Maximální huštění je 450 kPa. Podle EU štítku má pneumatika třídu palivové účinnosti D, přilnavost za mokra C a vnější hluk 72 dB (třída B).</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
+ "params": [
+  [
+   "Výrobce pneumatiky",
+   "Security"
+  ],
+  [
+   "Dezén",
+   "TR603"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "165 R13 C"
+  ],
+  [
+   "Šířka pneu",
+   "165 mm"
+  ],
+  [
+   "Profilové číslo",
+   "plný profil"
+  ],
+  [
+   "Průměr ráfku",
+   "13\""
+  ],
+  [
+   "Index nosnosti",
+   "96 (710 kg)"
+  ],
+  [
+   "Index rychlosti",
+   "N (140 km/h)"
+  ],
+  [
+   "Max. povolené huštění",
+   "450 kPa"
+  ],
+  [
+   "Sezóna",
+   "celoroční M+S"
+  ],
+  [
+   "Třída palivové účinnosti",
+   "D"
+  ],
+  [
+   "Třída přilnavosti za mokra",
+   "C"
+  ],
+  [
+   "Vnější hluk odvalování",
+   "72 dB (B)"
+  ]
+ ],
+ "notes": "Fotka „-rozmery“ je ve skutečnosti pohled na pneumatiku zepředu (ne výkres). Třetí fotka je EU štítek (s logem)."
+}

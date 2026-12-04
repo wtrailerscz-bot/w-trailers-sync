@@ -1,0 +1,65 @@
+{
+ "code": "150158",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Šroub kolový M12×1,5×24, kulový, 8.8",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 35,
+ "ean": "",
+ "manufacturer_code": "46465.01",
+ "weight_kg": "",
+ "images": [
+  "images/150158/sroub-kolovy-m12x1-5x24-kulovy-8-8-1.jpg",
+  "images/150158/sroub-kolovy-m12x1-5x24-kulovy-8-8-rozmery.jpg"
+ ],
+ "description_html": "<h3>Kolový šroub s kulovou dosedací plochou</h3><p>Pozinkovaný šroub <strong>M12×1,5</strong> s délkou závitu 24 mm a šestihrannou hlavou na klíč 19 mm slouží k připevnění disku k náboji. Hodí se například pro nápravy AL-KO a KNOTT do nosnosti 1800 kg.</p><ul><li>třída pevnosti 8.8, galvanický pozink</li><li>kulová dosedací plocha R12 – pouze pro disky s kulovým sedlem</li><li>délka závitu vhodná pro plechové disky; u hliníkových disků bývá potřeba delší šroub dle doporučení výrobce disku</li><li>doporučený utahovací moment 90 Nm (pokud výrobce vozidla neurčí jinak), utahovat postupně křížem</li></ul><p><strong>Pozor:</strong> šroub s nesprávnou dosedací plochou (např. kuželový do disku s kulovým sedlem) poškodí disk a kolo se může za jízdy uvolnit.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "46465.01"
+  ],
+  [
+   "Typ",
+   "kolový šroub"
+  ],
+  [
+   "Závit",
+   "M12×1,5"
+  ],
+  [
+   "Délka závitu",
+   "24 mm"
+  ],
+  [
+   "Celková délka",
+   "44 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová (R12)"
+  ],
+  [
+   "Velikost klíče",
+   "19 mm"
+  ],
+  [
+   "Třída pevnosti",
+   "8.8"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ],
+  [
+   "Utahovací moment",
+   "90 Nm"
+  ]
+ ],
+ "notes": "Kategorie: Disky (příslušenství, jiná vhodná není). Kód výrobce u dodavatele „46465.01 (372138)“ – použit 46465.01. EAN 1501580000002 vynechán (obj. č. + nuly)."
+}

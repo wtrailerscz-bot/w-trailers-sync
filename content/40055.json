@@ -1,0 +1,72 @@
+{
+ "code": "40055",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Pneu 195/50 R13 C 104N Kenda MasterTrail 3G, M+S",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 1764,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/40055/pneu-195-50-r13-c-104n-900-kg-kenda-mastertrail-3g-m-s-1.jpg"
+ ],
+ "description_html": "<p><strong>Kenda MasterTrail 3G</strong> je nízkoprofilová zátěžová pneumatika určená přímo pro přívěsy. Rozměr 195/50 R13 C s indexem nosnosti 104 unese <strong>900 kg</strong> na kolo při rychlosti až 140 km/h (N).</p><ul><li>celoroční provedení M+S</li><li>max. huštění 650 kPa</li><li>palivová účinnost B, přilnavost za mokra C, hluk 72 dB (třída B)</li></ul><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
+ "params": [
+  [
+   "Výrobce pneumatiky",
+   "Kenda"
+  ],
+  [
+   "Dezén",
+   "MasterTrail 3G"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "195/50 R13 C"
+  ],
+  [
+   "Šířka pneu",
+   "195 mm"
+  ],
+  [
+   "Profilové číslo",
+   "50"
+  ],
+  [
+   "Průměr ráfku",
+   "13\""
+  ],
+  [
+   "Index nosnosti",
+   "104 (900 kg)"
+  ],
+  [
+   "Index rychlosti",
+   "N (140 km/h)"
+  ],
+  [
+   "Max. povolené huštění",
+   "650 kPa"
+  ],
+  [
+   "Sezóna",
+   "celoroční M+S"
+  ],
+  [
+   "Třída palivové účinnosti",
+   "B"
+  ],
+  [
+   "Třída přilnavosti za mokra",
+   "C"
+  ],
+  [
+   "Vnější hluk odvalování",
+   "72 dB (B)"
+  ]
+ ],
+ "notes": "Jediná fotka je EU štítek (navíc s logem) – chybí fotka pneumatiky. Kód výrobce „674599 (170299)“ nepoužit (nejasné). EU štítek uvádí 104/102 N."
+}

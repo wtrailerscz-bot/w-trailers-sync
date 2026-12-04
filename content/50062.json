@@ -1,0 +1,36 @@
+{
+ "code": "50062",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Čepička ventilku GP3a-04, plastová, červená",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 2,
+ "ean": "",
+ "manufacturer_code": "11.16",
+ "weight_kg": "",
+ "images": [
+  "images/50062/cepicka-ventilku-gp3a-04-plast-cervena-2.jpg"
+ ],
+ "description_html": "<h3>Červená čepička na ventilek</h3><p>Šroubovací krytka GP3a-04 z plastu sedí na všechny standardní autoventilky. Sytě červená barva oživí kolo a zároveň může sloužit k označení pneumatik hustěných dusíkem.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "11.16"
+  ],
+  [
+   "Typ",
+   "čepička ventilku GP3a-04"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Barva",
+   "červená"
+  ]
+ ],
+ "notes": "Fotka -1 ukazuje zelenou čepičku (společná fotka řady), vynechána."
+}

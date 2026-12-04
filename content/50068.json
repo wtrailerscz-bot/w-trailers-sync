@@ -1,0 +1,32 @@
+{
+ "code": "50068",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Ventilek bezdušový gumový TR414",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 10,
+ "ean": "",
+ "manufacturer_code": "11.88",
+ "weight_kg": "",
+ "images": [
+  "images/50068/ventilek-bezdusovy-gumovy-tr414-rozmery.jpg"
+ ],
+ "description_html": "<p>Gumový zalisovací ventilek TR414 pro <strong>bezdušové pneumatiky</strong>. Jde o nejběžnější typ ventilku pro ocelové i hliníkové disky osobních aut a lehkých přívěsů – při přezouvání nebo výměně pneumatiky je dobré ho vyměnit za nový.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "11.88"
+  ],
+  [
+   "Typ",
+   "bezdušový ventilek TR414"
+  ],
+  [
+   "Materiál",
+   "pryž"
+  ]
+ ],
+ "notes": "Jediná fotka je označena „-rozmery“, ale jde o běžnou fotku produktu."
+}

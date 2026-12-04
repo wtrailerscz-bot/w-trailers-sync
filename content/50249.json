@@ -1,0 +1,41 @@
+{
+ "code": "50249",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Opravná sada pro osobní bezdušové pneumatiky",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 142,
+ "ean": "8591686094190",
+ "manufacturer_code": "09 419",
+ "weight_kg": "",
+ "images": [
+  "images/50249/sada-opravna-pro-osobni-bezdusove-pneu-1.jpg",
+  "images/50249/sada-opravna-pro-osobni-bezdusove-pneu-2.jpg"
+ ],
+ "description_html": "<h3>Rychlá oprava defektu bez demontáže kola</h3><p>Kompaktní sada Compass na opravu průpichu bezdušové pneumatiky osobního auta nebo přívěsu. Knot se vloží do otvoru zvenku, takže u řady vozidel není nutné kolo sundávat.</p><p>Postup: sejměte z knotu fólii, průtažníkem vyčistěte otvor, knot navlékněte do vidlice a natřete roztokem, protlačte ho defektem, vidlici vytáhněte a přečnívající konce odřízněte.</p><ul><li>průtažník s madlem</li><li>protahovací vidlice s madlem</li><li>3 opravné knoty ve fólii</li><li>vulkanizační roztok 12 g</li><li>návod s obrázky</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Compass"
+  ],
+  [
+   "Kód výrobce",
+   "09 419"
+  ],
+  [
+   "Typ",
+   "opravná sada"
+  ],
+  [
+   "Určeno pro",
+   "bezdušové pneumatiky osobních vozidel"
+  ],
+  [
+   "Obsah balení",
+   "průtažník, vidlice, 3× knot, vulkanizační roztok 12 g, návod"
+  ]
+ ],
+ "notes": ""
+}

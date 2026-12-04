@@ -1,0 +1,40 @@
+{
+ "code": "102026",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kolový šroub M12x1,5x28, kulová dosedací plocha, 10.9, pro alu disky",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 64,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/102026/sroub-kolovy-m12x1-5x28-kulovy-10-9-k-alu-diskum-1.jpg"
+ ],
+ "description_html": "<p>Kolový šroub se závitem <strong>M12 × 1,5</strong> a délkou závitu 28 mm, určený k montáži hliníkových disků s <strong>kulovou dosedací plochou</strong>. Pevnostní třída 10.9.</p>",
+ "params": [
+  [
+   "Typ",
+   "kolový šroub pro alu disky"
+  ],
+  [
+   "Závit",
+   "M12 × 1,5"
+  ],
+  [
+   "Délka závitu",
+   "28 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová"
+  ],
+  [
+   "Pevnostní třída",
+   "10.9"
+  ]
+ ],
+ "notes": "Kód výrobce byl jen popisný text („Šroub kolový KULOVÝ chrom k ALU diskům“) a EAN falešný (obj.č.+1234562) – nevyplněno. Text uvádí „chrom“, fotka ukazuje pozinkovaný šroub – úprava povrchu do popisu nedána."
+}

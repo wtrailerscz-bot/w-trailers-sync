@@ -1,0 +1,44 @@
+{
+ "code": "100959",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Spirálový kabel 7žilový 3,2 m",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 552,
+ "ean": "",
+ "manufacturer_code": "PS7/6X0,75+1/3,5",
+ "weight_kg": "",
+ "images": [
+  "images/100959/kabel-spiralovy-7-zilovy-3-2-m-1.jpg"
+ ],
+ "description_html": "<p>Pružný spirálový kabel se <strong>sedmi barevně rozlišenými žilami</strong>, ze kterého si sestavíte vlastní prodlužovací nebo propojovací kabel pro osvětlení přívěsu.</p><ul><li>délka v plně nataženém stavu přibližně 3 m</li><li>stažená spirála měří 27 cm, na každé straně navíc rovný vývod 15 cm</li><li>konce vodičů jsou odizolované a opatřené mosaznými dutinkami, které se dobře drží pod šroubky zástrčky či zásuvky</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "PS7/6X0,75+1/3,5"
+  ],
+  [
+   "Typ",
+   "spirálový kabel"
+  ],
+  [
+   "Počet pólů",
+   "7"
+  ],
+  [
+   "Průřez vodičů",
+   "7 × 0,75 mm²"
+  ],
+  [
+   "Délka v natažení",
+   "cca 3 m"
+  ],
+  [
+   "Provedení",
+   "konce vodičů s mosaznými dutinkami"
+  ]
+ ],
+ "notes": "Nesoulad: název uvádí 3,2 m, popis „přibližně 3 m“. Popis uvádí 7 × 0,75 mm², kód výrobce (PS7/6X0,75+1) naznačuje 6 × 0,75 + 1 × 1 mm² – ověřit."
+}

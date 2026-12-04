@@ -1,0 +1,40 @@
+{
+ "code": "110858",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Čep pantu bočnic TIR BSCHG 40, litina",
+ "brand": "VAPP",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 105,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/110858/cep-pantu-bocnic-tir-bschg-40-litina-1.jpg"
+ ],
+ "description_html": "<p>Litinový čep pantu <strong>TIR BSCHG 40</strong> pro sklopné bočnice přívěsů. Upevňuje se do profilu bočnice dvěma šrouby M8 (s šestihrannou nebo imbusovou hlavou podle profilu), pod které se vkládá destička se závity.</p><p>Protikusem čepu je pouzdro pantu TIR BSCHG 40. Pouzdro i destičku nabízíme samostatně, k dispozici je také kompletní sada pantu.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Typ",
+   "čep pantu"
+  ],
+  [
+   "Materiál",
+   "litina"
+  ],
+  [
+   "Montáž čepu",
+   "2× šroub M8 do profilu bočnice"
+  ],
+  [
+   "Protikus",
+   "pouzdro pantu TIR BSCHG 40"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP, bez EAN). Kód 1860101 nepoužit. Jen jedna fotka."
+}

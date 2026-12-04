@@ -1,0 +1,44 @@
+{
+ "code": "100995",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Spirálový kabel 8žilový 3,2 m",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 543,
+ "ean": "",
+ "manufacturer_code": "PS8/7X0,75+1/3,5",
+ "weight_kg": "",
+ "images": [
+  "images/100995/kabel-spiralovy-8-zilovy-3-2-m-1.jpg"
+ ],
+ "description_html": "<h3>Osmižilový spirálový kabel</h3><p>Ohebná spirála pro výrobu prodlužovacích kabelů osvětlení, typicky pro 13pólové soustavy nebo rozšířená zapojení. Obsahuje <strong>osm barevně odlišených žil</strong> – sedm o průřezu 0,75 mm² a jednu silnější 1 mm².</p><ul><li>stažená spirála 22 cm</li><li>na obou koncích rovný vývod cca 10 cm</li><li>vodiče jsou odizolované a zakončené mosaznými dutinkami pro pevné uchycení pod šroubky konektoru</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "PS8/7X0,75+1/3,5"
+  ],
+  [
+   "Typ",
+   "spirálový kabel"
+  ],
+  [
+   "Počet pólů",
+   "8"
+  ],
+  [
+   "Průřez vodičů",
+   "7 × 0,75 mm² + 1 × 1 mm²"
+  ],
+  [
+   "Délka v natažení",
+   "cca 3,2 m"
+  ],
+  [
+   "Provedení",
+   "konce vodičů s mosaznými dutinkami"
+  ]
+ ],
+ "notes": "Nesoulad: název uvádí 3,2 m, popis dodavatele „přibližně 2 m“ v nataženém stavu (spirála 22 cm + 2 × 10 cm). Délka v parametrech dle názvu – ověřit."
+}

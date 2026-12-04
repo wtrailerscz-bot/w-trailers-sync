@@ -1,0 +1,64 @@
+{
+ "code": "600050",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Disk 6Jx13 ET30 5×112, nosnost 950 kg",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 941,
+ "ean": "4260639827171",
+ "manufacturer_code": "",
+ "weight_kg": "8",
+ "images": [
+  "images/600050/disk-6jx13-et30-112x5-950-kg-1.jpg"
+ ],
+ "description_html": "<p>Zesílený ocelový disk Kenda pro <strong>těžší nákladní přívěsy, autopřepravníky a karavany</strong>. Pevná konstrukce s nosností až 950 kg při 140 km/h zvládne i plně naložený přívěs.</p><ul><li>rozměr 6Jx13 – pro širší přívěsové pneumatiky</li><li>rozteč 5×112 mm, středový otvor 67 mm</li><li>zális ET30</li><li>kulová dosedací plocha šroubů</li><li>dvojitý bezpečnostní prolis H2 – brání sesmeknutí pneumatiky do žlábku při bočním zatížení</li></ul><p>Hmotnost disku je 8 kg.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Kenda"
+  ],
+  [
+   "Typ",
+   "ocelový disk"
+  ],
+  [
+   "Šířka ráfku",
+   "6\""
+  ],
+  [
+   "Průměr disku",
+   "13\""
+  ],
+  [
+   "Zális",
+   "ET 30"
+  ],
+  [
+   "Počet otvorů pro šrouby",
+   "5"
+  ],
+  [
+   "Rozteč šroubů",
+   "112 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová"
+  ],
+  [
+   "Průměr středového otvoru",
+   "67 mm"
+  ],
+  [
+   "Maximální zatížení",
+   "950 kg při 140 km/h"
+  ],
+  [
+   "Hmotnost",
+   "8 kg"
+  ]
+ ],
+ "notes": "Ve zdroji rozteč 0 mm – opraveno podle názvu na 112 mm. Fotka -2 je useknutá nahoře a dole, vynechána. Na disku je vyražena značka SRW."
+}

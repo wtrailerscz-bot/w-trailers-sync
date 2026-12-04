@@ -1,0 +1,47 @@
+{
+ "code": "101947",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kryt na plechové disky STEMA, rozteč 100x4",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 303,
+ "ean": "",
+ "manufacturer_code": "T4500004",
+ "weight_kg": "",
+ "images": [
+  "images/101947/stema-kryt-na-plechove-disky-100x4-1.jpg",
+  "images/101947/stema-kryt-na-plechove-disky-100x4-2.jpg",
+  "images/101947/stema-kryt-na-plechove-disky-100x4-3.jpg",
+  "images/101947/stema-kryt-na-plechove-disky-100x4-4.jpg"
+ ],
+ "description_html": "<p>Ozdobná plastová krytka STEMA, která zakryje střed plechového disku a dodá kolu přívěsu úhlednější vzhled. Určena pro disky s roztečí <strong>100x4 (4 × 100 mm)</strong>.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "STEMA"
+  ],
+  [
+   "Kód výrobce",
+   "T4500004"
+  ],
+  [
+   "Typ",
+   "ozdobný kryt plechového disku"
+  ],
+  [
+   "Počet otvorů pro šrouby",
+   "4"
+  ],
+  [
+   "Rozteč šroubů",
+   "100 mm"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ]
+ ],
+ "notes": ""
+}

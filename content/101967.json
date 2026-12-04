@@ -1,0 +1,47 @@
+{
+ "code": "101967",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kryt na plechové disky STEMA, rozteč 112x5",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 303,
+ "ean": "",
+ "manufacturer_code": "T4500005",
+ "weight_kg": "",
+ "images": [
+  "images/101967/stema-kryt-na-plechove-disky-112x5-1.jpg",
+  "images/101967/stema-kryt-na-plechove-disky-112x5-2.jpg",
+  "images/101967/stema-kryt-na-plechove-disky-112x5-3.jpg",
+  "images/101967/stema-kryt-na-plechove-disky-112x5-4.jpg"
+ ],
+ "description_html": "<ul><li><strong>Ozdobný kryt</strong> na střed plechového disku s logem STEMA</li><li>pro disky s roztečí 112x5 (5 × 112 mm)</li><li>lehký plastový materiál, jednoduché nasazení</li></ul><p>Praktický doplněk, kterým kolo přívěsu opticky vylepšíte.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "STEMA"
+  ],
+  [
+   "Kód výrobce",
+   "T4500005"
+  ],
+  [
+   "Typ",
+   "ozdobný kryt plechového disku"
+  ],
+  [
+   "Počet otvorů pro šrouby",
+   "5"
+  ],
+  [
+   "Rozteč šroubů",
+   "112 mm"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ]
+ ],
+ "notes": ""
+}

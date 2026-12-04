@@ -1,0 +1,45 @@
+{
+ "code": "110731",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Destička pantu bočnic TIR BSCHG 40",
+ "brand": "VAPP",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 28,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/110731/desticka-pantu-bocnic-tir-bschg-40-1.jpg",
+  "images/110731/desticka-pantu-bocnic-tir-bschg-40-rozmery.jpg"
+ ],
+ "description_html": "<p>Destička se dvěma závity <strong>M8</strong> pro uchycení čepu pantu TIR BSCHG 40 v profilu bočnice.</p><ul><li>rozměr 90 × 18 mm, tloušťka 6 mm</li><li>rozteč závitů 70 mm</li><li>k sestavě pantu patří ještě čep a pouzdro, prodávané samostatně nebo v kompletní sadě</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Typ",
+   "destička pro čep pantu"
+  ],
+  [
+   "Závit",
+   "2× M8"
+  ],
+  [
+   "Rozteč otvorů",
+   "70 mm"
+  ],
+  [
+   "Rozměry",
+   "90 × 18 × 6 mm"
+  ],
+  [
+   "Pro závěry",
+   "čep pantu TIR BSCHG 40"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP, bez EAN). Kód 1860103 nepoužit. Popis dodavatele uvádí „z litiny“ – zjevně zkopírováno z pouzdra (na fotce plochá ocelová destička), materiál neuveden. Rozměry z výkresu."
+}

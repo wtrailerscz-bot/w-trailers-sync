@@ -1,0 +1,49 @@
+{
+ "code": "110134",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Destička pantu bočnic TIRex, pozink, 1 ks",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 19,
+ "ean": "",
+ "manufacturer_code": "6270018040",
+ "weight_kg": "",
+ "images": [
+  "images/110134/desticka-pantu-bocnic-tirex-pozink-1ks-1.jpg",
+  "images/110134/desticka-pantu-bocnic-tirex-pozink-1ks-rozmery.jpg"
+ ],
+ "description_html": "<p>Vložná destička se závitem <strong>M8</strong> pro montáž čepu pantu TIRex do profilu bočnice. Na jeden čep jsou potřeba <strong>dvě destičky</strong> – každá pro jeden šroub.</p><ul><li>rozměr 40 × 18 mm, tloušťka 4 mm</li><li>cena je uvedena za 1 kus</li><li>čep pantu i kompletní sadu pantu TIRex nabízíme samostatně</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "6270018040"
+  ],
+  [
+   "Typ",
+   "destička se závitem pro čep pantu"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Závit",
+   "M8"
+  ],
+  [
+   "Rozměry",
+   "40 × 18 × 4 mm"
+  ],
+  [
+   "Pro závěry",
+   "čep pantu TIRex"
+  ],
+  [
+   "Balení",
+   "1 ks"
+  ]
+ ],
+ "notes": "Nesoulad materiálu: název „pozink“, popis dodavatele „nerez“ – použito podle názvu (pozink), materiál neuveden. EAN 6270018040006 vynechán (jen kód výrobce + „006“, podezřelý)."
+}

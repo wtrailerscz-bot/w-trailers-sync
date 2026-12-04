@@ -1,0 +1,76 @@
+{
+ "code": "50050",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Pneu 185/65 R14 93N XL Security AW414, M+S",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 1849,
+ "ean": "4260639826419",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/50050/pneu-185-65-r14-93n-650-kg-aw414-security-m-s-1.jpg"
+ ],
+ "description_html": "<h3>Security AW414 185/65 R14</h3><p>Celoroční pneumatika s označením M+S a zesílenou konstrukcí XL pro přívěsy se 14\" koly.</p><ul><li>index nosnosti 93 – <strong>650 kg</strong> na pneumatiku</li><li>index rychlosti N – do 140 km/h</li><li>maximální huštění 340 kPa</li><li>EU štítek: palivová účinnost D, přilnavost za mokra C, hluk 70 dB (třída B)</li></ul><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
+ "params": [
+  [
+   "Výrobce pneumatiky",
+   "Security"
+  ],
+  [
+   "Dezén",
+   "AW414"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "185/65 R14"
+  ],
+  [
+   "Šířka pneu",
+   "185 mm"
+  ],
+  [
+   "Profilové číslo",
+   "65"
+  ],
+  [
+   "Průměr ráfku",
+   "14\""
+  ],
+  [
+   "Index nosnosti",
+   "93 (650 kg)"
+  ],
+  [
+   "Index rychlosti",
+   "N (140 km/h)"
+  ],
+  [
+   "Max. povolené huštění",
+   "340 kPa"
+  ],
+  [
+   "Sezóna",
+   "celoroční M+S"
+  ],
+  [
+   "Provedení",
+   "XL"
+  ],
+  [
+   "Třída palivové účinnosti",
+   "D"
+  ],
+  [
+   "Třída přilnavosti za mokra",
+   "C"
+  ],
+  [
+   "Vnější hluk odvalování",
+   "70 dB (B)"
+  ]
+ ],
+ "notes": "Jediná fotka je EU štítek (navíc s logem) – chybí fotka pneumatiky. Provedení XL podle EU štítku."
+}

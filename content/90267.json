@@ -1,0 +1,44 @@
+{
+ "code": "90267",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Matice kolová kulová BPW M12×1,5 R12, klíč 17",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 80,
+ "ean": "",
+ "manufacturer_code": "02.5214.06.82",
+ "weight_kg": "",
+ "images": [
+  "images/90267/matice-kolova-kulova-bpw-m12x1-5-r12-sw17-1.jpg"
+ ],
+ "description_html": "<p>Originální kolová matice <strong>BPW</strong> s kulovou dosedací plochou R12. Závit M12×1,5, velikost klíče 17 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "BPW"
+  ],
+  [
+   "Kód výrobce",
+   "02.5214.06.82"
+  ],
+  [
+   "Typ",
+   "kolová matice"
+  ],
+  [
+   "Závit",
+   "M12×1,5"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová R12"
+  ],
+  [
+   "Velikost klíče",
+   "17 mm"
+  ]
+ ],
+ "notes": ""
+}

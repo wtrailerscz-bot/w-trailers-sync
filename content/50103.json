@@ -1,0 +1,40 @@
+{
+ "code": "50103",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Opravná sada BRTK-40 pro osobní bezdušové pneumatiky",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 173,
+ "ean": "8594003998270",
+ "manufacturer_code": "8.27",
+ "weight_kg": "",
+ "images": [
+  "images/50103/sada-opravna-brtk-40-pro-osobni-bezdusove-pneu-1.jpg"
+ ],
+ "description_html": "<p>Sada <strong>Ferdus BRTK-40</strong> slouží k rychlé opravě průpichu bezdušové pneumatiky přímo na cestě. U mnoha vozidel ani není nutné sundávat kolo z nápravy.</p><h3>Jak se oprava provádí</h3><ul><li>z knotu sejměte ochrannou fólii</li><li>místo defektu vyčistěte přiloženým průtažníkem</li><li>knot provlékněte vidlicí a natřete vulkanizačním roztokem</li><li>vidlicí ho protlačte otvorem, vidlici opatrně vytáhněte</li><li>přečnívající konce knotu odřízněte</li></ul><p><strong>V balení:</strong> průtažník s madlem, protahovací vidlice s madlem, 5 opravných knotů ve fólii, tuba vulkanizačního roztoku 12 ml a obrázkový návod.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Ferdus"
+  ],
+  [
+   "Kód výrobce",
+   "8.27"
+  ],
+  [
+   "Typ",
+   "opravná sada BRTK-40"
+  ],
+  [
+   "Určeno pro",
+   "bezdušové pneumatiky osobních vozidel"
+  ],
+  [
+   "Obsah balení",
+   "průtažník, vidlice, 5× knot, vulkanizační roztok 12 ml, návod"
+  ]
+ ],
+ "notes": ""
+}

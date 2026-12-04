@@ -1,0 +1,65 @@
+{
+ "code": "101856",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Disk 6Jx15 H2 ET30 112x5 (2. jakost)",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 1263,
+ "ean": "4260639829502",
+ "manufacturer_code": "",
+ "weight_kg": "7.5",
+ "images": [
+  "images/101856/disk-6jx15-h2-et30-112x5-1.jpg",
+  "images/101856/disk-6jx15-h2-et30-112x5-2.jpg"
+ ],
+ "description_html": "<p>Robustní ocelový disk 6Jx15 pro nákladní přívěsy, vleky a lehká užitková vozidla. Profil ráfku <strong>H2 s dvojitým bezpečnostním výstupkem</strong> zabraňuje sesmeknutí pneumatiky při velkém bočním zatížení. Hodí se pro pneumatiky šířky 185 nebo 195 mm.</p><p><strong>Upozornění – zboží 2. jakosti:</strong> disky jsou nové a nepoužité, výrobce ručí za jejich funkčnost i odolnost, mohou však mít odřeniny, oprýskanou nebo méně kvalitně zpracovanou vrchní vrstvu barvy.</p><ul><li>rozteč 5 × 112 mm, středový otvor 67 mm</li><li>zális ET 30, kulová dosedací plocha šroubů</li><li>nosnost 1000 kg při 130 km/h</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Trailer Top"
+  ],
+  [
+   "Typ",
+   "plechový disk, 2. jakost"
+  ],
+  [
+   "Šířka ráfku",
+   "6\""
+  ],
+  [
+   "Průměr disku",
+   "15\""
+  ],
+  [
+   "Zális",
+   "ET 30"
+  ],
+  [
+   "Počet otvorů pro šrouby",
+   "5"
+  ],
+  [
+   "Rozteč šroubů",
+   "112 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová"
+  ],
+  [
+   "Průměr středového otvoru",
+   "67 mm"
+  ],
+  [
+   "Maximální zatížení",
+   "1000 kg při 130 km/h"
+  ],
+  [
+   "Hmotnost",
+   "7,5 kg"
+  ]
+ ],
+ "notes": "Tabulka dodavatele uvádí rozteč 0 mm – opraveno podle názvu na 112 (5 × 112)."
+}

@@ -1,0 +1,40 @@
+{
+ "code": "50066",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Čepička ventilku N2 (dusík), kovová",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 7,
+ "ean": "",
+ "manufacturer_code": "11.23",
+ "weight_kg": "",
+ "images": [
+  "images/50066/cepicka-ventilku-n2-dusik-1.jpg"
+ ],
+ "description_html": "<p>Celokovová čepička ventilku určená pro <strong>kola plněná dusíkem</strong>. Na víčku je symbol N2 zalitý pod průhlednou, lehce vypouklou pryskyřicí, takže je na první pohled jasné, čím je kolo nahuštěné.</p><ul><li>uvnitř pružný těsnicí kroužek</li><li>horní část má tvar šestihranu – v případě potřeby ji povolíte klíčem 10 mm</li><li>pasuje na standardní autoventilky</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "11.23"
+  ],
+  [
+   "Typ",
+   "čepička ventilku N2"
+  ],
+  [
+   "Materiál",
+   "kov"
+  ],
+  [
+   "Šestihran",
+   "10 mm"
+  ],
+  [
+   "Těsnění",
+   "pryžový kroužek"
+  ]
+ ],
+ "notes": ""
+}

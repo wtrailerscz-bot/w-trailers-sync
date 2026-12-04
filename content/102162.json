@@ -1,0 +1,57 @@
+{
+ "code": "102162",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Pant bočnic SPP ZW-07.98A, pozink",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 133,
+ "ean": "",
+ "manufacturer_code": "ZW-07.98A",
+ "weight_kg": "",
+ "images": [
+  "images/102162/pant-bocnic-spp-zw-07-98a-1.jpg",
+  "images/102162/pant-bocnic-spp-zw-07-98a-rozmery.jpg"
+ ],
+ "description_html": "<p>Ocelový pant, který pevně spojuje bočnici přívěsu s rámem a umožňuje ji při nakládání a vykládání sklopit. Prolisovaný tvar zajišťuje <strong>odsazení osy pantu od roviny bočnice</strong>, proto se hodí tam, kde je tento odstup potřeba. Použít ho lze na bočnice i jiné výklopné části přívěsu.</p><ul><li>galvanicky pozinkovaná ocel – dlouhá životnost bez koroze</li><li>délka 113 mm, šířka 45 mm, výška 31 mm</li><li>2 montážní otvory ø 8 mm, otvor pro čep ø 8,5 mm</li><li>běžná montáž pomocí šroubů</li></ul>",
+ "params": [
+  [
+   "Typ",
+   "pant bočnice"
+  ],
+  [
+   "Výrobce",
+   "SPP"
+  ],
+  [
+   "Kód výrobce",
+   "ZW-07.98A"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ],
+  [
+   "Rozměry",
+   "113 × 45 × 31 mm"
+  ],
+  [
+   "Otvory pro šrouby",
+   "2 × ø 8 mm"
+  ],
+  [
+   "Průměr čepu",
+   "8,5 mm (otvor)"
+  ],
+  [
+   "Montáž",
+   "šrouby"
+  ]
+ ],
+ "notes": "Vynechány fotky -3 a -4 (pant na přívěsu s viditelným logem VAPP). EAN falešný (obj.č.+1234567) – nevyplněn. Rozměry odečteny z výkresu."
+}

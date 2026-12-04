@@ -1,0 +1,57 @@
+{
+ "code": "100608",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Prodlužovací spirálový kabel 3,2 m, zástrčka + zásuvka 7pól 12 V",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 680,
+ "ean": "",
+ "manufacturer_code": "PSP12/7/WG-T/3,5",
+ "weight_kg": "",
+ "images": [
+  "images/100608/prodluzovaci-kabel-o-delce-3-2-m-spiralovy-1x-zastrcka-1x-zasuvka-kabelova-7-pol-1.jpg",
+  "images/100608/prodluzovaci-kabel-o-delce-3-2-m-spiralovy-1x-zastrcka-1x-zasuvka-kabelova-7-pol-2.jpg"
+ ],
+ "description_html": "<h3>Spirálový prodlužovák pro 7pólové osvětlení</h3><p>Hotový propojovací kabel se sedmipólovou zástrčkou typu 12N (ISO 1724) na jedné straně a kabelovou 7pólovou zásuvkou na straně druhé. Spirála se při pohybu soupravy natahuje a zase stahuje, takže kabel nevisí a nedře o zem.</p><ul><li>délka v plně nataženém stavu cca <strong>3,2 m</strong></li><li>stažená spirála cca 20 cm, na obou koncích rovný vývod cca 15 cm včetně konektorů</li><li>7 barevně odlišených žil: 6 × 0,75 mm² + 1 × 1 mm² (bílá – kostra)</li><li>zapojení 1:1 – pin 1 (L), 2 (54g), 3 (31), 4 (R), 5 (58R), 6 (54), 7 (58L) vede vždy na stejný pin protějšího konektoru</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "PSP12/7/WG-T/3,5"
+  ],
+  [
+   "Typ",
+   "spirálový prodlužovací kabel"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Počet pólů",
+   "7"
+  ],
+  [
+   "Norma",
+   "ISO 1724 (12N)"
+  ],
+  [
+   "Konektory",
+   "zástrčka 7pól + kabelová zásuvka 7pól"
+  ],
+  [
+   "Délka v natažení",
+   "cca 3,2 m"
+  ],
+  [
+   "Průřez vodičů",
+   "6 × 0,75 mm² + 1 × 1 mm²"
+  ],
+  [
+   "Zapojení",
+   "1:1 (L, 54g, 31, R, 58R, 54, 58L)"
+  ]
+ ],
+ "notes": ""
+}

@@ -1,0 +1,93 @@
+{
+ "code": "50254",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kolo 165 R13 C 96N Kenda M+S, disk 4,5Jx13 ET30 5×112",
+ "brand": "W trailers",
+ "category_id": "14902",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Kola",
+ "price": 2299,
+ "ean": "",
+ "manufacturer_code": "699073",
+ "weight_kg": "",
+ "images": [
+  "images/50254/kolo-165-r13-c-96n-kenda-m-s-4-5j-et30-112x5-1.jpg",
+  "images/50254/kolo-165-r13-c-96n-kenda-m-s-4-5j-et30-112x5-2.jpg"
+ ],
+ "description_html": "<p>Kompletní kolo připravené k okamžité montáži – <strong>pneumatika, disk i ventilek</strong>, obuté a nahuštěné.</p><p>Celoroční zátěžová pneumatika Kenda 165 R13 C s označením M+S unese až 710 kg (index 96) a je určena pro rychlost do 140 km/h. Ocelový disk 4,5Jx13 má rozteč 5×112 mm, zális ET30, středový otvor 67 mm a kulovou dosedací plochu šroubů.</p><ul><li>max. tlak huštění 450 kPa</li><li>EU štítek: palivová účinnost B, přilnavost za mokra C, hluk 72 dB</li></ul><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
+ "params": [
+  [
+   "Výrobce pneumatiky",
+   "Kenda"
+  ],
+  [
+   "Kód výrobce",
+   "699073"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "165 R13 C"
+  ],
+  [
+   "Šířka pneu",
+   "165 mm"
+  ],
+  [
+   "Profilové číslo",
+   "plný profil"
+  ],
+  [
+   "Průměr disku",
+   "13\""
+  ],
+  [
+   "Šířka ráfku",
+   "4,5\""
+  ],
+  [
+   "Zális",
+   "ET 30"
+  ],
+  [
+   "Rozteč šroubů",
+   "5 × 112 mm"
+  ],
+  [
+   "Průměr středového otvoru",
+   "67 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová"
+  ],
+  [
+   "Index nosnosti",
+   "96 (710 kg)"
+  ],
+  [
+   "Index rychlosti",
+   "N (140 km/h)"
+  ],
+  [
+   "Max. povolené huštění",
+   "450 kPa"
+  ],
+  [
+   "Sezóna",
+   "celoroční M+S"
+  ],
+  [
+   "Třída palivové účinnosti",
+   "B"
+  ],
+  [
+   "Třída přilnavosti za mokra",
+   "C"
+  ],
+  [
+   "Vnější hluk odvalování",
+   "72 dB"
+  ]
+ ],
+ "notes": "Fotka -2 je EU štítek – má logo a variaci, ideálně nahradit originálem z EPREL bez úprav."
+}

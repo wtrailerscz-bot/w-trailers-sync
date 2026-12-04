@@ -1,0 +1,32 @@
+{
+ "code": "50106",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Čepička ventilku mosazná GP3-04 (V-51)",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 6,
+ "ean": "",
+ "manufacturer_code": "111.02",
+ "weight_kg": "",
+ "images": [
+  "images/50106/cepicka-ventilku-mosazna-gp3-04-v-51-1.jpg"
+ ],
+ "description_html": "<p>Celokovová mosazná krytka pro klasické ventilky pneumatik. Chrání ventil před prachem, nečistotami a vlhkostí a vydrží mnohem víc než plastové čepičky.</p><ul><li>provedení GP3-04 (V-51)</li><li>materiál: mosaz</li><li>nasazuje se na běžné ventilky</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "111.02"
+  ],
+  [
+   "Typ",
+   "čepička ventilku GP3-04 (V-51)"
+  ],
+  [
+   "Materiál",
+   "mosaz"
+  ]
+ ],
+ "notes": ""
+}

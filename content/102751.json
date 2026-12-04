@@ -1,0 +1,71 @@
+{
+ "code": "102751",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Disk 6,00Ix10 H2 ET-4, 5×112, Kenda",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 1198,
+ "ean": "",
+ "manufacturer_code": "166681",
+ "weight_kg": "4.46",
+ "images": [
+  "images/102751/disk-6-00-ix10-h2-et-4-112x5-kenda-1.jpg",
+  "images/102751/disk-6-00-ix10-h2-et-4-112x5-kenda-2.jpg",
+  "images/102751/disk-6-00-ix10-h2-et-4-112x5-kenda-3.jpg",
+  "images/102751/disk-6-00-ix10-h2-et-4-112x5-kenda-4.jpg"
+ ],
+ "description_html": "<p>Plechový disk <strong>Kenda 6,00Ix10 H2</strong> s roztečí 5×112 mm a zálisem ET -4 je určený pro přívěsy s 10\" koly. Nosnost jednoho kola činí <strong>750 kg při rychlosti do 140 km/h</strong>, a to u jednonápravových i dvounápravových přívěsů.</p><ul><li>středový otvor 67 mm</li><li>dosedací plochy pro kolové šrouby s kulovou hlavou</li><li>hmotnost disku 4,46 kg</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Kenda"
+  ],
+  [
+   "Kód výrobce",
+   "166681"
+  ],
+  [
+   "Typ",
+   "plechový disk"
+  ],
+  [
+   "Šířka ráfku",
+   "6\""
+  ],
+  [
+   "Průměr disku",
+   "10\""
+  ],
+  [
+   "Zális",
+   "ET -4"
+  ],
+  [
+   "Počet otvorů pro šrouby",
+   "5"
+  ],
+  [
+   "Rozteč šroubů",
+   "112 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová"
+  ],
+  [
+   "Průměr středového otvoru",
+   "67 mm"
+  ],
+  [
+   "Maximální zatížení",
+   "750 kg při 140 km/h"
+  ],
+  [
+   "Hmotnost",
+   "4,46 kg"
+  ]
+ ],
+ "notes": ""
+}

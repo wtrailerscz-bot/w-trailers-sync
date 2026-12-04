@@ -1,0 +1,61 @@
+{
+ "code": "101990",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Alu disk 5,5Jx14 H2 ET30 112x5 Black Diamond",
+ "brand": "W trailers",
+ "category_id": "14899",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Disky",
+ "price": 3491,
+ "ean": "",
+ "manufacturer_code": "FL10564",
+ "weight_kg": "",
+ "images": [
+  "images/101990/disk-alu-5-5jx14-h2-et30-112x5-black-diamond-1.jpg",
+  "images/101990/disk-alu-5-5jx14-h2-et30-112x5-black-diamond-2.jpg"
+ ],
+ "description_html": "<h3>Černý leštěný alu disk pro přívěs</h3><p>Hliníkový disk 5,5Jx14 v designu <strong>Black Diamond</strong> – černý lak s leštěnými čely paprsků. Nosnost 950 kg při rychlosti 140 km/h.</p><p>V dodávce najdete i <strong>kolové šrouby a středovou krytku</strong>.</p><ul><li>rozteč 5 × 112 mm, středový otvor 67,1 mm</li><li>zális ET 30, profil ráfku H2</li><li>kulová dosedací plocha šroubů</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "FL10564"
+  ],
+  [
+   "Typ",
+   "alu disk"
+  ],
+  [
+   "Šířka ráfku",
+   "5,5\""
+  ],
+  [
+   "Průměr disku",
+   "14\""
+  ],
+  [
+   "Zális",
+   "ET 30"
+  ],
+  [
+   "Počet otvorů pro šrouby",
+   "5"
+  ],
+  [
+   "Rozteč šroubů",
+   "112 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová"
+  ],
+  [
+   "Průměr středového otvoru",
+   "67,1 mm"
+  ],
+  [
+   "Maximální zatížení",
+   "950 kg při 140 km/h"
+  ]
+ ],
+ "notes": "Kód výrobce uveden jako „FL10564 BLACK DIAMOND“ – použito jen FL10564 (Black Diamond je název designu); ověřit, zda je to skutečný kód výrobce. Výrobce neuveden."
+}

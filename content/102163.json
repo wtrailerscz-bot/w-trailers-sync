@@ -1,0 +1,50 @@
+{
+ "code": "102163",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Čep pantu SPP SW-02 KPL s pružinovou pojistkou, ø 12 mm",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 85,
+ "ean": "",
+ "manufacturer_code": "SW-02 KPL",
+ "weight_kg": "",
+ "images": [
+  "images/102163/cep-pantu-spp-sw-02-kpl-s-pruzinovou-pojistkou-1.jpg",
+  "images/102163/cep-pantu-spp-sw-02-kpl-s-pruzinovou-pojistkou-2.jpg",
+  "images/102163/cep-pantu-spp-sw-02-kpl-s-pruzinovou-pojistkou-3.jpg"
+ ],
+ "description_html": "<p>Náhradní čep pro boční panty <strong>Winterhoff BSCH 30-2 a BSCH 30-5</strong>. Čep o průměru 12 mm je zajištěný drátěnou pružinovou pojistkou, takže se nevysune a zároveň jde rychle vyjmout bez nářadí.</p>",
+ "params": [
+  [
+   "Typ",
+   "čep pantu"
+  ],
+  [
+   "Výrobce",
+   "SPP"
+  ],
+  [
+   "Kód výrobce",
+   "SW-02 KPL"
+  ],
+  [
+   "Průměr čepu",
+   "12 mm"
+  ],
+  [
+   "Délka",
+   "71 mm"
+  ],
+  [
+   "Pojistka čepu",
+   "pružinová"
+  ],
+  [
+   "Určení",
+   "panty Winterhoff BSCH 30-2, BSCH 30-5"
+  ]
+ ],
+ "notes": "EAN falešný (obj.č.+1234564) – nevyplněn. Délka 71 mm odečtena z výkresu."
+}

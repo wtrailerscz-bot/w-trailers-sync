@@ -1,0 +1,46 @@
+{
+ "code": "100842",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Propojovací kabel 0,5 m s konektorem QS150 (Snap-In), Tesat",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 80,
+ "ean": "",
+ "manufacturer_code": "ZAPINKA QS150-05",
+ "weight_kg": "",
+ "images": [
+  "images/100842/kabel-propojovaci-0-5m-zakonceni-qs150-tesat-rozmery.jpg",
+  "images/100842/kabel-propojovaci-0-5m-zakonceni-qs150-tesat-2.jpg",
+  "images/100842/kabel-propojovaci-0-5m-zakonceni-qs150-tesat-3.jpg"
+ ],
+ "description_html": "<p>Půlmetrový kabel pro napojení obrysových a jiných svítilen, které nemají vlastní konektor Snap-In, na plochý kabel <strong>2 × 1,5 mm² (Quick Snap 150)</strong>. Svítilnu tak připojíte v libovolném místě vedení.</p><p><strong>Jak se montuje:</strong> konektor se přiloží na plochý kabel a nacvaknutím protikusu se hroty kontaktů prořežou do jeho žil. Protikus má západky z obou stran – pro spolehlivý spoj je nutné zacvaknout obě. Kontakty doporučujeme před montáží ošetřit kontaktní vazelínou a hotový spoj utěsnit samovulkanizační páskou, vydrží pak výrazně déle.</p><p>Protikus konektoru je součástí balení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Tesat"
+  ],
+  [
+   "Kód výrobce",
+   "ZAPINKA QS150-05"
+  ],
+  [
+   "Typ",
+   "propojovací kabel Snap-In"
+  ],
+  [
+   "Délka",
+   "0,5 m"
+  ],
+  [
+   "Konektory",
+   "Snap-In pro plochý kabel QS150 (2 × 1,5 mm²)"
+  ],
+  [
+   "Příslušenství",
+   "protikus konektoru"
+  ]
+ ],
+ "notes": "Fotka s příponou -rozmery je ve skutečnosti hlavní fotka produktu (ne výkres) – dána na první místo."
+}

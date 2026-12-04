@@ -1,0 +1,40 @@
+{
+ "code": "50040",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Duše 3.50/4.00-8, ventil TR13",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 133,
+ "ean": "",
+ "manufacturer_code": "159577",
+ "weight_kg": "",
+ "images": [
+  "images/50040/duse-vzdusnice-3-50-4-00-8-tr13-rozmery.jpg"
+ ],
+ "description_html": "<p>Pryžová duše (vzdušnice) pro pneumatiky rozměru <strong>3.50-8 a 4.00-8</strong>, tedy pro malá 8\" kola. Je osazená rovným ventilkem <strong>TR13</strong>.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "STARCO"
+  ],
+  [
+   "Kód výrobce",
+   "159577"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "3.50-8 / 4.00-8"
+  ],
+  [
+   "Průměr ráfku",
+   "8\""
+  ],
+  [
+   "Ventil",
+   "TR13"
+  ]
+ ],
+ "notes": "Kategorie Pneu (duše). Fotka je označená „-rozmery“, ale jde o fotku produktu. Nové parametry v kategorii Pneu: Výrobce, Kód výrobce, Ventil."
+}
