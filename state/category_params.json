@@ -34,7 +34,10 @@
   "Určeno pro nakládání do výšky",
   "Hmotnost",
   "Provedení",
-  "Materiál"
+  "Materiál",
+  "Průměr lana",
+  "Určení",
+  "Závit"
  ],
  "Náhradní díly > Blaníky > Blatníky 13\"": [
   "Výrobce",
@@ -47,7 +50,8 @@
   "Tvar",
   "Jakost",
   "Nášlapy",
-  "Max. průměr kola"
+  "Max. průměr kola",
+  "Tloušťka stěny"
  ],
  "Náhradní díly > Blaníky > Blatníky 10\"": [
   "Výrobce",
@@ -70,7 +74,8 @@
   "Provedení",
   "Materiál",
   "Vrtání",
-  "Jakost"
+  "Jakost",
+  "Tloušťka stěny"
  ],
  "Náhradní díly > Blaníky > Blatníky 8\"": [
   "Výrobce",
@@ -108,7 +113,8 @@
   "Rozteč otvorů",
   "Typ montáže",
   "Tloušťka materiálu",
-  "Vnitřní rozměry (š × v × h)"
+  "Vnitřní rozměry (š × v × h)",
+  "Délka držáku"
  ],
  "Náhradní díly > Díly pro nápravy > Brzdové bubny": [
   "Výrobce",
@@ -120,7 +126,8 @@
   "Ložisko",
   "Vnitřní průměr ložiska",
   "Vhodné pro nápravy",
-  "Utahovací moment středové matice"
+  "Utahovací moment středové matice",
+  "Kód výrobce"
  ],
  "Náhradní díly > Díly pro nápravy > Brzdové čelisti": [
   "Výrobce",
@@ -144,7 +151,20 @@
   "Typ",
   "Výrobce",
   "Maximální zatížení",
-  "Hmotnost"
+  "Hmotnost",
+  "Kód výrobce",
+  "Materiál",
+  "Závit",
+  "Délka závitu",
+  "Pevnostní třída",
+  "Celková délka",
+  "Velikost klíče",
+  "Povrchová úprava",
+  "Utahovací moment",
+  "Délka k drážce",
+  "Max. tlak",
+  "Obsah balení",
+  "Určeno pro"
  ],
  "Náhradní díly > Blaníky > Držáky blatníků": [
   "Výrobce",
@@ -182,7 +202,8 @@
   "Klička",
   "Materiál",
   "Materiál základny",
-  "Povrchová úprava"
+  "Povrchová úprava",
+  "Max. statické zatížení"
  ],
  "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 60mm": [
   "Kód výrobce",
@@ -191,7 +212,8 @@
   "Montáž",
   "Provedení",
   "Materiál",
-  "Klička"
+  "Klička",
+  "Max. statické zatížení"
  ],
  "Náhradní díly > Díly pro nápravy > Tlumiče pro nápravy": [
   "Výrobce",
@@ -233,7 +255,10 @@
   "Spotřeba",
   "Neon efekt",
   "Provozní teplota",
-  "ADR"
+  "ADR",
+  "Žárovka",
+  "Délka kabelu",
+  "Součást balení"
  ],
  "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny": [
   "Výrobce",
@@ -253,7 +278,9 @@
   "Krytí",
   "Žárovka v balení",
   "Barva tělesa",
-  "Žárovka"
+  "Žárovka",
+  "Rozteč montážních otvorů",
+  "Neon efekt"
  ],
  "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm": [
   "Výrobce",
@@ -271,7 +298,8 @@
   "Uložení kolečka",
   "Typ kola",
   "Celková délka (bez kličky)",
-  "Brzda na kolečku"
+  "Brzda na kolečku",
+  "Ukazatel zatížení"
  ],
  "Náhradní díly": [
   "Výrobce",
@@ -324,7 +352,8 @@
   "Třída přilnavosti za mokra",
   "Vnější hluk odvalování",
   "Stav",
-  "Konstrukce pneumatiky"
+  "Konstrukce pneumatiky",
+  "Kód výrobce"
  ],
  "Náhradní díly > Díly pro nápravy > Nebržděné náboje": [
   "Výrobce",
@@ -370,7 +399,15 @@
   "Průměr kabelu",
   "Kontakty",
   "Příslušenství",
-  "Jakost"
+  "Jakost",
+  "Délka",
+  "Poměr smrštění",
+  "Průměr před / po smrštění",
+  "Barva",
+  "Balení",
+  "Vnitřní průměr",
+  "Vnější průměr",
+  "Krytí"
  ],
  "Náhradní díly > Zabezpečení nákladu > Upínací oka": [
   "Materiál",
@@ -400,7 +437,8 @@
   "Povrchová úprava",
   "Vnější průměr",
   "Zápustný průměr",
-  "Hloubka misky"
+  "Hloubka misky",
+  "Obsah balení"
  ],
  "Náhradní díly > Díly pro nápravy > Krytky náboje": [
   "Průměr",
@@ -476,7 +514,13 @@
   "Nosnost na pár",
   "Nosnost na kus",
   "Určeno pro nakládání do výšky",
-  "Tloušťka plechu"
+  "Tloušťka plechu",
+  "Kód výrobce",
+  "Typ",
+  "Závit",
+  "Délka závitu",
+  "Průměr růžice",
+  "Délka"
  ],
  "Náhradní díly > Navijáky": [
   "Výrobce",
@@ -542,7 +586,9 @@
   "Výška (bez kličky)",
   "Délka vytočení",
   "Hmotnost",
-  "Kód výrobce"
+  "Kód výrobce",
+  "Povrchová úprava",
+  "Max. zatížení při pojezdu"
  ],
  "Náhradní díly > Uzávěry a panty": [
   "Typ",
@@ -581,7 +627,13 @@
   "Pásovina",
   "Šířka",
   "Rozměry",
-  "Zámek"
+  "Zámek",
+  "Výška",
+  "Síla háku",
+  "Průměr drátu háčku",
+  "Průměr otvoru pro čep",
+  "Homologace",
+  "Závit"
  ],
  "Náhradní díly > Pneu, disky, kola > Pneu": [
   "Výrobce pneumatiky",
@@ -599,7 +651,19 @@
   "Třída přilnavosti za mokra",
   "Vnější hluk odvalování",
   "Provedení",
-  "Plátnovost"
+  "Plátnovost",
+  "Výrobce",
+  "Kód výrobce",
+  "Ventil",
+  "Typ",
+  "Materiál",
+  "Barva",
+  "Šestihran",
+  "Těsnění",
+  "Určeno pro",
+  "Obsah balení",
+  "Délka",
+  "Průměr"
  ],
  "Náhradní díly > Blaníky > Zástěrky blatníků": [
   "Výrobce",
@@ -632,7 +696,10 @@
   "Krytí",
   "Materiál",
   "Integrovaný kontrolbox",
-  "Součást balení"
+  "Součást balení",
+  "Neon efekt",
+  "Spotřeba",
+  "Provozní teplota"
  ],
  "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny": [
   "Výrobce",
@@ -652,7 +719,9 @@
   "Krytí",
   "Žárovka v balení",
   "Žárovka",
-  "Neon efekt"
+  "Neon efekt",
+  "Rozteč montážních otvorů",
+  "Délka kabelu"
  ],
  "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny": [
   "Výrobce",
@@ -687,6 +756,47 @@
   "Kód výrobce",
   "Výrobce",
   "Atest",
-  "Hmotnost"
+  "Hmotnost",
+  "Provedení",
+  "Barva"
+ ],
+ "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy": [
+  "Výrobce",
+  "Kód výrobce",
+  "Pro přívěsy",
+  "Max. hmotnost přívěsu",
+  "Max. svislé zatížení",
+  "Hodnota D/Dc",
+  "Průměr koule",
+  "Profil",
+  "Montáž na",
+  "Rozteč otvorů",
+  "Horizontální šrouby",
+  "Vertikální šrouby",
+  "Otvory pro uchycení",
+  "Utahovací moment",
+  "Materiál",
+  "Homologace",
+  "Zámek součástí",
+  "Povrchová úprava"
+ ],
+ "Náhradní díly > Tažné spojky > Pro bržděné přívěsy": [
+  "Výrobce",
+  "Kód výrobce",
+  "Pro přívěsy",
+  "Max. hmotnost přívěsu",
+  "Max. svislé zatížení",
+  "Hodnota D/Dc",
+  "Průměr koule",
+  "Profil",
+  "Montáž na",
+  "Rozteč otvorů",
+  "Horizontální šrouby",
+  "Vertikální šrouby",
+  "Otvory pro uchycení",
+  "Materiál",
+  "Homologace",
+  "Zámek součástí",
+  "Utahovací moment"
  ]
 }

@@ -47,10 +47,18 @@ def main():
     figs = [(len(shop), 'produktů v Náhradních dílech'), (len(price), f'změn cen ({up}× dráž)'),
             (len(av), 'změn dostupnosti'), (sum(1 for p in new if p.get('status') == 'ready'), 'nových produktů'),
             (len(guarded), 'cen čeká na schválení'), (len(removed), 'stažených z VAPP')]
+    pilot = load('pilot.json', {'enabled': False, 'codes': []})
+    if pilot.get('enabled'):
+        finding += f' (pilotní režim: do feedu jde jen {", ".join(pilot.get("codes", []))}, ostatní hotové čekají)'
     cards = ''
     for p in new:
         imgs = ''.join(f'<img src="{thumb(i)}" alt="">' for i in p.get('images', [])[:4])
-        badge = '<span class="badge warn">ke kontrole</span>' if p.get('status') == 'review' else '<span class="badge">založí se</span>'
+        if p.get('status') == 'review':
+            badge = '<span class="badge warn">ke kontrole</span>'
+        elif pilot.get('enabled') and p['code'] not in pilot.get('codes', []):
+            badge = '<span class="badge">čeká – pilotní režim</span>'
+        else:
+            badge = '<span class="badge">založí se</span>'
         cards += (f'<article class="card"><div class="imgs">{imgs}</div><h3>{E(p["name"])}</h3>'
                   f'<p class="meta">{E(p["code"])} · {E(p["category_path"].replace("Náhradní díly > ", ""))} · <b>{E(p["price"])} Kč</b></p>'
                   f'{badge}{"<p class=note>" + E(p.get("notes")) + "</p>" if p.get("notes") else ""}</article>')

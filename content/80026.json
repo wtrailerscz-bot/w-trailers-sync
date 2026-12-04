@@ -1,0 +1,91 @@
+{
+ "code": "80026",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Tažná spojka AL-KO Profi AK 351, 3500 kg, 60 mm, H16, bez příslušenství",
+ "brand": "W trailers",
+ "category_id": "14950",
+ "category_path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy",
+ "price": 2888,
+ "ean": "",
+ "manufacturer_code": "1222636",
+ "weight_kg": "",
+ "images": [
+  "images/80026/tazna-spojka-al-ko-profi-ak-351-3500-kg-60-mm-h16-bez-prislusenstvi-1.jpg",
+  "images/80026/tazna-spojka-al-ko-profi-ak-351-3500-kg-60-mm-h16-bez-prislusenstvi-2.jpg",
+  "images/80026/tazna-spojka-al-ko-profi-ak-351-3500-kg-60-mm-h16-bez-prislusenstvi-3.jpg",
+  "images/80026/tazna-spojka-al-ko-profi-ak-351-3500-kg-60-mm-h16-bez-prislusenstvi-4.jpg"
+ ],
+ "description_html": "<h3>Litinová spojka řady AL-KO Premium Profi</h3><p>AK 351 je nástupcem již nevyráběné spojky AK 350. Robustní tělo z litinového odlitku má přípravu pro integrovaný zámek, vylepšený uzávěr a madlo se stiskací pojistkou. Je určená pro <strong>bržděné přívěsy do 3500 kg</strong> a montáž na trubku nájezdové brzdy Ø 60 mm (např. AL-KO 2,8VB, Profi V 3500).</p><ul><li>uchycení dvěma šrouby M16 horizontálně v rozteči 54 mm – sedí na nájezdové brzdy AL-KO i jiné se stejným úchytem</li><li>max. svislé zatížení 350 kg, hodnota D 31 kN, utahovací moment 86 Nm</li><li>přední indikátor správného nasazení na kouli a ukazatel opotřebení kulového spoje</li><li>výřezy v okraji pro pryžový chránič Soft Dock</li><li>šachta pro integrovaný zámek krytá plastovou záslepkou – <strong>zámek není součástí dodávky</strong></li></ul><h3>Ukazatel opotřebení</h3><p>Ukazatel hodnotí celý kulový spoj, ne jen samotnou spojku. Když ryska míří do červeného pole „−“, je opotřebená spojka, tažná koule, nebo obojí – kouli zkontrolujte měrkou či posuvným měřítkem a vyměňte opotřebený díl (případně oba; výměna jen jednoho dílu není bezpečná, i když ukazatel pak ukáže zelenou). Příčinou může být i špatně uzavřený nebo poškozený mechanismus uzávěru, často kvůli nedostatečnému mazání – v tom případě doporučujeme servis.</p><p>Kouli i vnitřek spojky pravidelně očistěte od nečistot a starého tuku a namažte čistou vazelínou. Provoz bez mazání nebo se znečištěným tukem výrazně zrychluje opotřebení.</p><p>Kompatibilní s ETI: 811623, 807120, 811288, 807049, 807048, 807050, 807046, 807036, 811622, 811828, 807051, 811915, 807045, 807047, 807069.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1222636"
+  ],
+  [
+   "Pro přívěsy",
+   "brzděné"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "3500 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "350 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "31 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Profil",
+   "trubka"
+  ],
+  [
+   "Montáž na",
+   "trubka Ø 60 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "54 mm"
+  ],
+  [
+   "Horizontální šrouby",
+   "M16"
+  ],
+  [
+   "Vertikální šrouby",
+   "M16"
+  ],
+  [
+   "Otvory pro uchycení",
+   "2× horizontálně, do kříže (1× horizontálně + 1× vertikálně)"
+  ],
+  [
+   "Utahovací moment",
+   "86 Nm"
+  ],
+  [
+   "Materiál",
+   "litina"
+  ],
+  [
+   "Homologace",
+   "E1 55R-01 1595"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ]
+ ],
+ "notes": "Na produktových fotkách je spojka nasazená na šedém podstavci s vyřezaným nápisem VAPP – nutno retušovat nebo nahradit fotky. Nesoulad: tabulka dodavatele uvádí „zámek součástí: ano“, ale název („bez příslušenství“) i popis říkají, že zámek není součástí – nastaveno „ne“. Z popisu vynechány odkazy na sady s obj. čísly dodavatele (redukce 50 mm, Safety Kit)."
+}

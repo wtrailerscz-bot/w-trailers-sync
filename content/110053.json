@@ -1,0 +1,57 @@
+{
+ "code": "110053",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kotevní miska TT1500 zápustná, 145 × 100 mm, 800 daN",
+ "brand": "W trailers",
+ "category_id": "14914",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
+ "price": 173,
+ "ean": "",
+ "manufacturer_code": "884.463.081.000",
+ "weight_kg": "",
+ "images": [
+  "images/110053/kotevni-miska-tt1500-145x100-mm-zapustna-800-dan-1.jpg",
+  "images/110053/kotevni-miska-tt1500-145x100-mm-zapustna-800-dan-2.jpg"
+ ],
+ "description_html": "<p>Zápustná kotevní miska <strong>TT1500</strong> oválného tvaru se zabudovává do podlahy přívěsu nebo vozíku a vytváří pevný kotevní bod pro popruhy, háky a další upínací prostředky.</p><ul><li>nosnost v tahu přibližně <strong>800 daN</strong></li><li>rozměr 145 × 100 mm</li><li>ocel s pozinkovanou úpravou odolnou proti korozi</li><li>do podlahy se zapouští vyfrézováním a připevňuje šrouby</li><li>sklopné oko v misce nepřekáží na ložné ploše</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "884.463.081.000"
+  ],
+  [
+   "Typové označení",
+   "TT1500"
+  ],
+  [
+   "Provedení",
+   "zápustné"
+  ],
+  [
+   "Kotvicí oko",
+   "sklopné"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Max. zatížení v tahu",
+   "800 daN"
+  ],
+  [
+   "Rozměr",
+   "145 × 100 mm"
+  ],
+  [
+   "Montáž",
+   "zafrézování do podlahy, šrouby"
+  ]
+ ],
+ "notes": "Zdroj uvádí dva kódy výrobce (884.463.081.000 a 0911 002.000) – použit první."
+}

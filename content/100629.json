@@ -1,0 +1,54 @@
+{
+ "code": "100629",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Zástrčka 7pól 12 V kovová, BEO",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 113,
+ "ean": "5901741303205",
+ "manufacturer_code": "E1264",
+ "weight_kg": "",
+ "images": [],
+ "description_html": "<p>Cenově dostupná <strong>sedmipólová zástrčka</strong> pro přívěsy v kovovém provedení, které dobře snáší nárazy a hrubší zacházení. Odpovídá standardu 12N podle ISO 1724.</p><p>Vodiče se upevňují pod šroubky, takže montáž zvládnete bez speciálního nářadí – konce vodičů doporučujeme zpevnit kabelovými dutinkami (nejsou součástí). Kabel se vyvádí šroubením s průchodkou pro jeden kabel.</p><p>Určeno pro 12V instalace; pro 24V rozvody použití nedoporučujeme.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "BEO"
+  ],
+  [
+   "Kód výrobce",
+   "E1264"
+  ],
+  [
+   "Typ",
+   "zástrčka (vidlice)"
+  ],
+  [
+   "Počet pólů",
+   "7"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Materiál",
+   "kov"
+  ],
+  [
+   "Připojení kontaktů",
+   "na šroubky"
+  ],
+  [
+   "Průchodka",
+   "šroubení pro 1 kabel"
+  ],
+  [
+   "Norma",
+   "ISO 1724 (typ N)"
+  ]
+ ],
+ "notes": "Produkt nemá žádnou fotku."
+}

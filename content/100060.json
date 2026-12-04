@@ -1,0 +1,58 @@
+{
+ "code": "100060",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Zástrčka 7pól 12 V kovová, Jokon",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 102,
+ "ean": "",
+ "manufacturer_code": "41.0001.050",
+ "weight_kg": "",
+ "images": [
+  "images/100060/zastrcka-vidlice-7-pol-12v-kovova-jokon-1.jpg",
+  "images/100060/zastrcka-vidlice-7-pol-12v-kovova-jokon-2.jpg",
+  "images/100060/zastrcka-vidlice-7-pol-12v-kovova-jokon-3.jpg"
+ ],
+ "description_html": "<p>Sedmipólová zástrčka (vidlice) od značky <strong>Jokon</strong> s kovovým tělem, které snese i hrubší zacházení a lépe odolává mechanickému poškození. Značkové konektory se od levných napodobenin liší hlavně přesností výlisků – zástrčka jde do zásuvky bez násilí a nevikla se.</p><ul><li>standardní provedení 12N podle ISO 1724</li><li>vodiče se připojují pod šroubky, bez speciálního nářadí (doporučujeme konce vodičů opatřit dutinkami – nejsou součástí balení)</li><li>kabelový vývod s gumovou převlečnou manžetou, do které se prořízne otvor podle průměru kabelu</li></ul><p>Zástrčka je určena pro 12V instalace. Pro 24V rozvody ji nedoporučujeme, aby nemohlo dojít k připojení přívěsu k vozidlu s jiným napětím.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Jokon"
+  ],
+  [
+   "Kód výrobce",
+   "41.0001.050"
+  ],
+  [
+   "Typ",
+   "zástrčka (vidlice)"
+  ],
+  [
+   "Počet pólů",
+   "7"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Materiál",
+   "kov"
+  ],
+  [
+   "Připojení kontaktů",
+   "na šroubky"
+  ],
+  [
+   "Průchodka",
+   "otvor pro 1 kabel"
+  ],
+  [
+   "Norma",
+   "ISO 1724 (typ N)"
+  ]
+ ],
+ "notes": ""
+}

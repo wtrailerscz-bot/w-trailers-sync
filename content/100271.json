@@ -1,0 +1,52 @@
+{
+ "code": "100271",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Podložka upínacího třmenu Winterhoff ZBF 20-PO, 2 otvory 12 mm, rozteč 50 mm",
+ "brand": "W trailers",
+ "category_id": "14914",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
+ "price": 22,
+ "ean": "4045541067637",
+ "manufacturer_code": "1860057",
+ "weight_kg": "",
+ "images": [
+  "images/100271/podlozka-upinaciho-trmenu-zbf-20-po-2x-pr-12-mm-rozt-50-mm-1.jpg"
+ ],
+ "description_html": "<p>Montážní podložka <strong>Winterhoff ZBF 20-PO</strong> se vkládá pod upínací třmen a zajišťuje jeho pevné a stabilní uchycení na přívěsu – ať už jde o konstrukční prvky, nebo kotvení nákladu.</p><p>Je z pozinkované oceli, takže dobře odolává korozi. Rozměr 90 × 30 mm, dva montážní otvory Ø 12 mm s roztečí 50 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860057"
+  ],
+  [
+   "Typové označení",
+   "ZBF 20-PO"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Rozměr",
+   "90 × 30 mm"
+  ],
+  [
+   "Montážní otvory",
+   "2 × Ø 12 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "50 mm"
+  ]
+ ],
+ "notes": ""
+}

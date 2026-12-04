@@ -1,0 +1,59 @@
+{
+ "code": "100635",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Zásuvka 7pól 12 V plastová kulatá, B.O.",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 76,
+ "ean": "",
+ "manufacturer_code": "E1216",
+ "weight_kg": "",
+ "images": [
+  "images/100635/zasuvka-7-pol-12v-plast-kulata-b-o-1.jpg",
+  "images/100635/zasuvka-7-pol-12v-plast-kulata-b-o-2.jpg",
+  "images/100635/zasuvka-7-pol-12v-plast-kulata-b-o-3.jpg",
+  "images/100635/zasuvka-7-pol-12v-plast-kulata-b-o-4.jpg"
+ ],
+ "description_html": "<p>Jednoduchá a lehká <strong>kulatá zásuvka</strong> z odolného plastu pro 7pólové propojení vozidla s přívěsem (12 V, ISO 1724 typ N). Vodiče se zapojují přes šroubové svorky přímo do kontaktů, kabel se vyvádí zezadu.</p><p>Zásuvka se přišroubuje na karoserii nebo na držák tažného zařízení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "B.O."
+  ],
+  [
+   "Kód výrobce",
+   "E1216"
+  ],
+  [
+   "Typ",
+   "zásuvka"
+  ],
+  [
+   "Počet pólů",
+   "7"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Připojení kontaktů",
+   "na šroubky"
+  ],
+  [
+   "Provedení",
+   "kulatá, zadní vývod"
+  ],
+  [
+   "Norma",
+   "ISO 1724 (typ N)"
+  ]
+ ],
+ "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+ "code": "102565",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Uzávěr bočnic KLEVER C 350 mm s lemem, levý",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 669,
+ "ean": "",
+ "manufacturer_code": "TA18059P35",
+ "weight_kg": "",
+ "images": [
+  "images/102565/uzaver-bocnic-klever-c-350-mm-1.jpg",
+  "images/102565/uzaver-bocnic-klever-c-350-mm-2.jpg",
+  "images/102565/uzaver-bocnic-klever-c-350-mm-3.jpg"
+ ],
+ "description_html": "<p>Levý uzávěr bočnice <strong>KLEVER C</strong> s lemem je určen pro přívěsy s bočnicemi vysokými <strong>350 mm</strong>. Udrží bočnici spolehlivě zavřenou, aby se za jízdy sama neotevřela.</p><p>Tělo tvoří hliníkový profil o délce 342 mm a šířce 92 mm, ovládací páčka je zapuštěná do profilu. Pro protější stranu je k dispozici pravé provedení.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "TA18059P35"
+  ],
+  [
+   "Typ",
+   "uzávěr bočnice s lemem"
+  ],
+  [
+   "Provedení",
+   "levý"
+  ],
+  [
+   "Určení",
+   "bočnice výšky 350 mm"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ],
+  [
+   "Rozměry",
+   "342 × 92 mm"
+  ]
+ ],
+ "notes": "Třetí fotka je rozměrový výkres (pojmenovaná -3). Chybný EAN (obj.č.+1234568) vynechán."
+}

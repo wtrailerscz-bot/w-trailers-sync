@@ -1,0 +1,50 @@
+{
+ "code": "110425",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Uzávěr bočnic EUROCLIP 350 mm s lemem, pravý",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 801,
+ "ean": "",
+ "manufacturer_code": "6612300034",
+ "weight_kg": "",
+ "images": [
+  "images/110425/uzaver-bocnic-euroclip-350-mm-1.jpg",
+  "images/110425/uzaver-bocnic-euroclip-350-mm-2.jpg",
+  "images/110425/uzaver-bocnic-euroclip-350-mm-3.jpg"
+ ],
+ "description_html": "<h3>EUROCLIP 350 mm – pravá strana</h3><p>Pravý uzávěr s lemem pro bočnice výšky 350 mm. Tělo z hliníkového profilu (délka 346 mm) skrývá ovládací páčku, která vysouvá zajišťovací čep o průměru 14 mm. Bočnice tak zůstane bezpečně zavřená i za jízdy.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "6612300034"
+  ],
+  [
+   "Typ",
+   "uzávěr bočnice s lemem"
+  ],
+  [
+   "Provedení",
+   "pravý"
+  ],
+  [
+   "Určení",
+   "bočnice výšky 350 mm"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ],
+  [
+   "Délka",
+   "346 mm"
+  ],
+  [
+   "Průměr čepu",
+   "14 mm"
+  ]
+ ],
+ "notes": "Třetí fotka je rozměrový výkres (pojmenovaná -3), shodný pro levé i pravé provedení."
+}

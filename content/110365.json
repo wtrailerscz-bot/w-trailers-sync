@@ -1,0 +1,58 @@
+{
+ "code": "110365",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Klín zakládací plastový Karox, 800 kg",
+ "brand": "W trailers",
+ "category_id": "15040",
+ "category_path": "Náhradní díly > Klíny a držáky",
+ "price": 91,
+ "ean": "",
+ "manufacturer_code": "60.2002.004",
+ "weight_kg": "",
+ "images": [
+  "images/110365/karox-klin-zakladaci-plastovy-1.jpg",
+  "images/110365/karox-klin-zakladaci-plastovy-2.jpg",
+  "images/110365/karox-klin-zakladaci-plastovy-rozmery.jpg"
+ ],
+ "description_html": "<p>Lehký plastový zakládací klín <strong>KAROX</strong> zajistí odstavený přívěs nebo auto proti rozjetí. Doporučené zatížení jištěného kola je max. <strong>800 kg</strong>, vhodný je pro kola o poloměru do 295 mm.</p><p>Díky prodloužené ploché základně na klín pneumatika částečně najede, přitlačí ho k vozovce a klín se tak nesmýkne ani nevysune zpod kola. Používat ho můžete samostatně, nebo s držákem na rám (prodává se zvlášť).</p><p>Zakládací klíny jsou povinnou výbavou brzděných přívěsů.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KAROX"
+  ],
+  [
+   "Kód výrobce",
+   "60.2002.004"
+  ],
+  [
+   "Typ",
+   "zakládací klín, pevný"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Barva",
+   "černá"
+  ],
+  [
+   "Max. poloměr kola",
+   "295 mm"
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "220 × 90 × 100 mm"
+  ],
+  [
+   "Ocelová protiskluzová hrana",
+   "ne"
+  ],
+  [
+   "Max. zatížení kola",
+   "800 kg"
+  ]
+ ],
+ "notes": "Fotka „-rozmery“ je ve skutečnosti foto spodní strany klínu, ne výkres."
+}

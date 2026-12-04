@@ -1,0 +1,42 @@
+{
+ "code": "102001",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Karox SP25 klip na upínací popruh 25 mm",
+ "brand": "W trailers",
+ "category_id": "14911",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy",
+ "price": 19,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/102001/karox-sp25-klip-na-upinaci-popruh-25-mm-2.jpg",
+  "images/102001/karox-sp25-klip-na-upinaci-popruh-25-mm-3.jpg",
+  "images/102001/karox-sp25-klip-na-upinaci-popruh-25-mm-4.jpg"
+ ],
+ "description_html": "<p>Malý klip <strong>Karox SP25</strong> udrží stočený upínací popruh šíře 25 mm, aby se v úložném boxu nebo autě nerozmotal. Nejlépe se hodí pro náviny 2–5 m, použít ho lze i pro delší.</p><p>Výstupky uvnitř klipu se zamáčknou do boku pásu, ale díky oblému tvaru ho nepoškodí. Délka 75 mm, popruh není součástí dodávky.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KAROX"
+  ],
+  [
+   "Šířka popruhu",
+   "25 mm"
+  ],
+  [
+   "Celková délka",
+   "75 mm"
+  ],
+  [
+   "Provedení",
+   "standardní"
+  ],
+  [
+   "Barva",
+   "modrá"
+  ]
+ ],
+ "notes": "Fotka č. 1 (smotek na přívěsu) vynechána – na klipu je vylisovaný nápis VAPP. Kód výrobce ze zdroje je interní (obj.č.+barva) – nevyplněn."
+}

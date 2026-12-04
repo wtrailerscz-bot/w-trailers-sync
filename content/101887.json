@@ -1,0 +1,42 @@
+{
+ "code": "101887",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Karox SP50L klip prodloužený na upínací popruh 50 mm",
+ "brand": "W trailers",
+ "category_id": "14911",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy",
+ "price": 65,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/101887/karox-sp50l-klip-prodlouzeny-na-upinaci-popruh-50-2.jpg",
+  "images/101887/karox-sp50l-klip-prodlouzeny-na-upinaci-popruh-50-3.jpg",
+  "images/101887/karox-sp50l-klip-prodlouzeny-na-upinaci-popruh-50-4.jpg"
+ ],
+ "description_html": "<p>Prodloužený klip <strong>Karox SP50L</strong> drží stočený upínací popruh šíře 50 mm pohromadě, aby se při uložení a přenášení samovolně nerozmotával. Je určen pro delší popruhy (nad 5 m) a bez potíží pojme i návin 12 m.</p><ul><li>stačí ho nasunout na smotek</li><li>oblé výstupky na vnitřních stranách se zamáčknou do boku pásu a nepoškozují vlákna</li><li>přihnutá hrana kratší strany usnadňuje nasazení</li><li>délka 160 mm</li></ul><p>Pro kratší popruhy je k dispozici standardní verze SP50. Popruh na fotkách není součástí balení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KAROX"
+  ],
+  [
+   "Šířka popruhu",
+   "50 mm"
+  ],
+  [
+   "Celková délka",
+   "160 mm"
+  ],
+  [
+   "Provedení",
+   "prodloužené"
+  ],
+  [
+   "Barva",
+   "zelená"
+  ]
+ ],
+ "notes": "Fotka č. 1 (smotek na přívěsu) vynechána – na klipu je vylisovaný nápis VAPP. Kód výrobce ze zdroje je interní (obj.č.+barva) – nevyplněn."
+}

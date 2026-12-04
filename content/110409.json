@@ -1,0 +1,49 @@
+{
+ "code": "110409",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Třmen s okem KNOTT, 250 daN",
+ "brand": "W trailers",
+ "category_id": "14914",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
+ "price": 65,
+ "ean": "4250269219514",
+ "manufacturer_code": "6S5707.001",
+ "weight_kg": "",
+ "images": [
+  "images/110409/trmen-s-okem-250-dan-1.jpg",
+  "images/110409/trmen-s-okem-250-dan-2.jpg"
+ ],
+ "description_html": "<p><strong>Kotevní třmen s okem</strong> pro upevnění nákladu v přívěsech, dodávkách i užitkových vozech. Je vyroben z pozinkované oceli a unese zatížení až <strong>250 daN</strong>, což pokryje běžné upínání popruhy, háky nebo řetězy – třeba při převozu motocyklu či techniky.</p><p>Přišroubuje se standardními šrouby do podlahy nebo do stěny.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "6S5707.001"
+  ],
+  [
+   "Kotvicí oko",
+   "sklopné"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Max. zatížení v tahu",
+   "250 daN"
+  ],
+  [
+   "Montáž",
+   "do podlahy nebo stěny, šrouby"
+  ]
+ ],
+ "notes": ""
+}

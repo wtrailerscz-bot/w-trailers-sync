@@ -1,0 +1,57 @@
+{
+ "code": "70095",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Upínací třmen Winterhoff ZBF 10-AG, M10, oblý",
+ "brand": "W trailers",
+ "category_id": "14914",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
+ "price": 63,
+ "ean": "4045541067538",
+ "manufacturer_code": "1860045",
+ "weight_kg": "",
+ "images": [
+  "images/70095/upinaci-trmen-zbf-10-ag-m10-obly-1.jpg",
+  "images/70095/upinaci-trmen-zbf-10-ag-m10-obly-2.jpg"
+ ],
+ "description_html": "<p>Oblý třmen Winterhoff ZBF 10-AG z oceli s galvanickým pozinkem. Oba konce mají <strong>naválcovaný závit M10</strong> o délce 20 mm – délka závitu je pevně daná a nelze ji dořezat.</p><p>Rozměry třmenu 70 × 30 mm (viz nákres).</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860045"
+  ],
+  [
+   "Typové označení",
+   "ZBF 10-AG"
+  ],
+  [
+   "Provedení",
+   "oblý třmen"
+  ],
+  [
+   "Závit",
+   "M10"
+  ],
+  [
+   "Délka závitu",
+   "20 mm"
+  ],
+  [
+   "Rozměr",
+   "70 × 30 mm"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ]
+ ],
+ "notes": "Fotka -3 je prakticky duplikát fotky -1, vynechána. Fotka -2 je kótovaný nákres (neoznačený jako -rozmery)."
+}

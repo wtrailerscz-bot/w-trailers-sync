@@ -1,0 +1,59 @@
+{
+ "code": "100631",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Zásuvka 7pól 12 V kovová, zadní vývod, B.O.",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 115,
+ "ean": "",
+ "manufacturer_code": "E1230",
+ "weight_kg": "",
+ "images": [
+  "images/100631/zasuvka-7-pol-12v-kovova-b-o-1.jpg",
+  "images/100631/zasuvka-7-pol-12v-kovova-b-o-2.jpg",
+  "images/100631/zasuvka-7-pol-12v-kovova-b-o-3.jpg",
+  "images/100631/zasuvka-7-pol-12v-kovova-b-o-4.jpg"
+ ],
+ "description_html": "<p>Kovová 7pólová zásuvka pro tažná vozidla s 12V instalací, se <strong>zadním vývodem</strong> kabelu. Propojí všechna světla a elektroinstalaci přívěsu podle evropského standardu ISO 1724 (typ N).</p><ul><li>kontakty se připojují šroubovými svorkami</li><li>montáž na karoserii nebo držák pomocí upevňovacích otvorů</li><li>odklopné víčko s pružinou chrání kontakty před nečistotami</li><li>napětí 12 V</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "B.O."
+  ],
+  [
+   "Kód výrobce",
+   "E1230"
+  ],
+  [
+   "Typ",
+   "zásuvka"
+  ],
+  [
+   "Počet pólů",
+   "7"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Materiál",
+   "kov"
+  ],
+  [
+   "Připojení kontaktů",
+   "na šroubky"
+  ],
+  [
+   "Provedení",
+   "zadní vývod"
+  ],
+  [
+   "Norma",
+   "ISO 1724 (typ N)"
+  ]
+ ],
+ "notes": "Ve zdrojovém popisu je zmínka o „plastovém provedení“, podle názvu, parametrů i fotek jde o kovovou zásuvku."
+}

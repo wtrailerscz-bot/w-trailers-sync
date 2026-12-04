@@ -1,0 +1,87 @@
+{
+ "code": "80007",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Tažná spojka Winterhoff WW 220 R-A, 2200 kg, 45 mm, H12V12",
+ "brand": "W trailers",
+ "category_id": "14950",
+ "category_path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy",
+ "price": 1107,
+ "ean": "",
+ "manufacturer_code": "1861584",
+ "weight_kg": "",
+ "images": [
+  "images/80007/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-1.jpg",
+  "images/80007/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-2.jpg",
+  "images/80007/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-3.jpg",
+  "images/80007/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-rozmery.jpg"
+ ],
+ "description_html": "<p>Tažná spojka Winterhoff WW 220 R-A z ocelového plechu pro <strong>bržděné přívěsy do 2200 kg</strong>. Nasazuje se na tažnou trubku nájezdové brzdy o průměru 45 mm.</p><ul><li>uchycení do kříže – jeden šroub M12 horizontálně a jeden vertikálně, rozteč otvorů 40 mm</li><li>max. svislé zatížení 100 kg, hodnota D 20,2 kN</li><li>koule Ø 50 mm, homologace E1 55R-01 0399</li></ul><p>Zámek není součástí dodávky. Spojka je kompatibilní s katalogovými čísly ETI 827097, 827088, 827095, 827100, 827089, 827086 a 827096.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1861584"
+  ],
+  [
+   "Pro přívěsy",
+   "brzděné"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "2200 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "100 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "20,2 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Profil",
+   "trubka"
+  ],
+  [
+   "Montáž na",
+   "trubka Ø 45 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "40 mm"
+  ],
+  [
+   "Horizontální šrouby",
+   "M12"
+  ],
+  [
+   "Vertikální šrouby",
+   "M12"
+  ],
+  [
+   "Otvory pro uchycení",
+   "do kříže (1× horizontálně + 1× vertikálně)"
+  ],
+  [
+   "Materiál",
+   "ocelový plech"
+  ],
+  [
+   "Homologace",
+   "E1 55R-01 0399"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ]
+ ],
+ "notes": "Na produktových fotkách je spojka nasazená na šedém podstavci s vyřezaným nápisem VAPP – nutno retušovat nebo nahradit fotky. Výkres (-rozmery) je v pořádku."
+}

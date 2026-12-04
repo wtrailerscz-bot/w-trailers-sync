@@ -1,0 +1,60 @@
+{
+ "code": "100925",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Zásuvka 7pól 12 V plastová s podložkou, boční vývod pravý, Dunaj",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 296,
+ "ean": "",
+ "manufacturer_code": "102.010",
+ "weight_kg": "",
+ "images": [
+  "images/100925/zasuvka-7-pol-12v-plastova-podlozka-bocni-vyvod-pravy-1.jpg"
+ ],
+ "description_html": "<h3>Když není místo na vývod dozadu</h3><p>Plastová 7pólová zásuvka 12 V s <strong>pravým bočním vývodem</strong> se hodí tam, kde za zásuvkou nelze vést kabel přímo. Vedení lze přizpůsobit konkrétní instalaci bez protahování kabelů zadní částí vozidla nebo přívěsu.</p><ul><li>standard ISO 1724 (typ N)</li><li>šroubové připojení kontaktů</li><li>těsnicí podložka součástí balení</li><li>montáž na karoserii nebo držák</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Dunaj"
+  ],
+  [
+   "Kód výrobce",
+   "102.010"
+  ],
+  [
+   "Typ",
+   "zásuvka"
+  ],
+  [
+   "Počet pólů",
+   "7"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Připojení kontaktů",
+   "na šroubky"
+  ],
+  [
+   "Provedení",
+   "boční vývod pravý"
+  ],
+  [
+   "Příslušenství",
+   "podložka"
+  ],
+  [
+   "Norma",
+   "ISO 1724 (typ N)"
+  ]
+ ],
+ "notes": ""
+}

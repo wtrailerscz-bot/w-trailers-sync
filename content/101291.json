@@ -1,0 +1,50 @@
+{
+ "code": "101291",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Třmen s okem RT, nosnost 1500 kg",
+ "brand": "W trailers",
+ "category_id": "14914",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
+ "price": 120,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/101291/trmen-s-okem-rt-1500-kg-1.jpg",
+  "images/101291/trmen-s-okem-rt-1500-kg-2.jpg",
+  "images/101291/trmen-s-okem-rt-1500-kg-3.jpg"
+ ],
+ "description_html": "<p>Sklopné kotvicí oko s třmenem značky RT slouží jako pevný bod pro upínací popruhy, lana nebo řetězy na přívěsu. S <strong>nosností 1500 kg</strong> poslouží na běžném hobby vozíku i při náročnější přepravě.</p><ul><li>pozinkovaná ocel</li><li>2 montážní otvory Ø 10,5 mm s roztečí 43 mm</li><li>přišroubuje se k rámu nebo podlaze přívěsu</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "RT"
+  ],
+  [
+   "Provedení",
+   "třmen se sklopným okem"
+  ],
+  [
+   "Nosnost",
+   "1500 kg"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Rozteč otvorů",
+   "43 mm"
+  ],
+  [
+   "Montážní otvory",
+   "2 × Ø 10,5 mm"
+  ]
+ ],
+ "notes": ""
+}

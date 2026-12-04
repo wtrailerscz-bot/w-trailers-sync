@@ -1,0 +1,57 @@
+{
+ "code": "100580",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Zásuvka 15pól 24 V, Tesat",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 852,
+ "ean": "",
+ "manufacturer_code": "G24-T15-20",
+ "weight_kg": "",
+ "images": [
+  "images/100580/zasuvka-15-pol-24v-tesat-1.jpg",
+  "images/100580/zasuvka-15-pol-24v-tesat-2.jpg"
+ ],
+ "description_html": "<h3>15pólová zásuvka pro 24V soupravy</h3><p>Zásuvka Tesat podle normy ISO 12098 pro nákladní vozidla a návěsy s 24V elektroinstalací.</p><ul><li>tělo z polyamidu PA 66</li><li>mosazné poniklované kontakty s letovacími kolíky</li><li>odklopné víčko s pružinou</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Tesat"
+  ],
+  [
+   "Kód výrobce",
+   "G24-T15-20"
+  ],
+  [
+   "Typ",
+   "zásuvka"
+  ],
+  [
+   "Počet pólů",
+   "15"
+  ],
+  [
+   "Napětí",
+   "24 V"
+  ],
+  [
+   "Materiál",
+   "plast (polyamid PA 66)"
+  ],
+  [
+   "Kontakty",
+   "mosaz poniklovaná"
+  ],
+  [
+   "Připojení kontaktů",
+   "letovací"
+  ],
+  [
+   "Norma",
+   "ISO 12098"
+  ]
+ ],
+ "notes": "Fotka č. 3 je duplikát fotky č. 1 – vynechána."
+}

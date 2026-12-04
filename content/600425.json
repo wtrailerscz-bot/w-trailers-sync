@@ -1,0 +1,37 @@
+{
+ "code": "600425",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Seřizovací kroužek pro tlumič s pružinou, náprava Sportjacht",
+ "brand": "W trailers",
+ "category_id": "15013",
+ "category_path": "Náhradní díly > Díly pro nápravy > Tlumiče pro nápravy",
+ "price": 44,
+ "ean": "",
+ "manufacturer_code": "472352220",
+ "weight_kg": "",
+ "images": [
+  "images/600425/krouzek-serizovaci-pro-tlumic-s-pruzinou-pro-napravu-sportjacht-1.jpg",
+  "images/600425/krouzek-serizovaci-pro-tlumic-s-pruzinou-pro-napravu-sportjacht-2.jpg"
+ ],
+ "description_html": "<p>Náhradní seřizovací kroužek pro tlumiče s pružinou, které se montují na nápravy přívěsů <strong>Sportjacht</strong>. Kroužkem se nastavuje předpětí pružiny, a tím i správná poloha pružiny a tlumiče – odpružení kol pak funguje tak, jak má.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "ZOKO"
+  ],
+  [
+   "Kód výrobce",
+   "472352220"
+  ],
+  [
+   "Typ",
+   "seřizovací kroužek"
+  ],
+  [
+   "Určeno pro",
+   "tlumiče s pružinou na nápravách Sportjacht"
+  ]
+ ],
+ "notes": "EAN od dodavatele 6004250000005 = obj. číslo + „0000005“ (falešný), nevyplněn."
+}

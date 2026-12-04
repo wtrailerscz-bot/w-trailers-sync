@@ -1,0 +1,61 @@
+{
+ "code": "110068",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kotevní miska kulatá Ø 97 mm nezápustná, 250 daN",
+ "brand": "W trailers",
+ "category_id": "14914",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
+ "price": 165,
+ "ean": "",
+ "manufacturer_code": "884.455.480.000",
+ "weight_kg": "",
+ "images": [
+  "images/110068/kotevni-miska-kulata-pr-97-mm-nezapustna-250-dan-1.jpg",
+  "images/110068/kotevni-miska-kulata-pr-97-mm-nezapustna-250-dan-2.jpg"
+ ],
+ "description_html": "<p>Povrchová kotevní miska kruhového tvaru se sklopným okem. Nosnost v tahu je <strong>250 daN</strong> (zhruba 255 kg). Sklopené oko zůstává pod úrovní okraje misky, takže při pohybu po ložné ploše nepřekáží.</p><p>Miska je z galvanicky zinkované oceli, celkový průměr 97 mm. Přišroubuje se dvěma šrouby M6 skrz otvory Ø 6,5 mm v rozteči 18 mm; šrouby ani matice nejsou součástí balení a jejich délku je třeba zvolit podle tloušťky podlahy a rámu.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "884.455.480.000"
+  ],
+  [
+   "Provedení",
+   "nezápustné (povrchové)"
+  ],
+  [
+   "Kotvicí oko",
+   "sklopné"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický zinek"
+  ],
+  [
+   "Max. zatížení v tahu",
+   "250 daN"
+  ],
+  [
+   "Vnější průměr",
+   "97 mm"
+  ],
+  [
+   "Průměr kulatiny",
+   "6 mm"
+  ],
+  [
+   "Montážní otvory",
+   "2× Ø 6,5 mm (M6)"
+  ],
+  [
+   "Rozteč otvorů",
+   "18 mm"
+  ]
+ ],
+ "notes": ""
+}

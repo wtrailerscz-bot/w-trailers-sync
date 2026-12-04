@@ -1,0 +1,59 @@
+{
+ "code": "102210",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Zásuvka 13pólová 12 V kovová, Karox ZKS-1312",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 180,
+ "ean": "8594235231183",
+ "manufacturer_code": "TM3007",
+ "weight_kg": "",
+ "images": [
+  "images/102210/zasuvka-13-polu-12v-kovova-karox-zks-1312-1.jpg",
+  "images/102210/zasuvka-13-polu-12v-kovova-karox-zks-1312-2.jpg",
+  "images/102210/zasuvka-13-polu-12v-kovova-karox-zks-1312-3.jpg",
+  "images/102210/zasuvka-13-polu-12v-kovova-karox-zks-1312-4.jpg"
+ ],
+ "description_html": "<p>Kovová 13pólová zásuvka <strong>Karox ZKS-1312</strong> pro montáž na tažné zařízení automobilu. Odpovídá normě <strong>ISO 11446</strong> a je určena pro 12V instalaci.</p><ul><li>pevné tělo z hliníku s odklápěcím víčkem</li><li>vodiče se připojují na šroubky</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "KAROX"
+  ],
+  [
+   "Kód výrobce",
+   "TM3007"
+  ],
+  [
+   "Typ",
+   "zásuvka"
+  ],
+  [
+   "Strana vozidla",
+   "ano"
+  ],
+  [
+   "Počet pólů",
+   "13"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ],
+  [
+   "Norma",
+   "ISO 11446"
+  ],
+  [
+   "Připojení kontaktů",
+   "šroubky"
+  ]
+ ],
+ "notes": ""
+}

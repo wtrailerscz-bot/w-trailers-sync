@@ -1,0 +1,37 @@
+{
+ "code": "102657",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Podložka pod třmen s okem, 2 otvory Ø 6,5 mm",
+ "brand": "W trailers",
+ "category_id": "14914",
+ "category_path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
+ "price": 36,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/102657/podlozka-trmenu-s-okem-k-privesum-basic-praktik-2.jpg",
+  "images/102657/podlozka-trmenu-s-okem-k-privesum-basic-praktik-rozmery.jpg"
+ ],
+ "description_html": "<p>Oválná ocelová podložka pod sklopný třmen s okem. Podkládá se pod úchyt oka při montáži do podlahy přívěsu, rozloží tlak šroubů a zpevní uchycení.</p><ul><li>2 montážní otvory Ø 6,5 mm pro šrouby M6</li><li>rozteč otvorů 18 mm</li></ul>",
+ "params": [
+  [
+   "Provedení",
+   "podložka pod třmen s okem"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Montážní otvory",
+   "2× Ø 6,5 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "18 mm"
+  ]
+ ],
+ "notes": "Zdroj bez popisu i parametrů – popis sestaven z výkresu a fotky. Ve zdroji byl rozměrový výkres dvakrát (stejný soubor), použit jen jednou. Chybný EAN (obj.č.+1234568) vynechán. Z názvu odstraněny modely přívěsů."
+}
