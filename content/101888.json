@@ -1,0 +1,78 @@
+{
+ "code": "101888",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna boční obrysová LED WAS W199, 12–24 V, na držáku, neon efekt",
+ "brand": "W trailers",
+ "category_id": "14977",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+ "price": 224,
+ "ean": "",
+ "manufacturer_code": "1402",
+ "weight_kg": "",
+ "images": [
+  "images/101888/svitilna-bocni-obrysova-led-was-w199-12-24v-na-drzaku-neon-efekt-1.jpg",
+  "images/101888/svitilna-bocni-obrysova-led-was-w199-12-24v-na-drzaku-neon-efekt-3.jpg",
+  "images/101888/svitilna-bocni-obrysova-led-was-w199-12-24v-na-drzaku-neon-efekt-4.jpg"
+ ],
+ "description_html": "<p>Oranžová LED svítilna WAS W199 pro vyznačení bočního obrysu, s <strong>neonovým efektem</strong> a integrovanou odrazkou.</p><ul><li>12–24 V, spotřeba 0,7 W při 12 V</li><li>montáž zavěšením na držák (je v balení), nebo po jeho sejmutí přímo na rám</li><li>homologace pro svislou i vodorovnou polohu – E20 3R02 17 019014 00</li><li>rozměry 117 × 56 × 20 mm, levá i pravá strana</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "1402"
+  ],
+  [
+   "Funkce",
+   "boční obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "117 × 56 × 20 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 3R02 17 019014 00"
+  ],
+  [
+   "Uchycení",
+   "plastový držák"
+  ],
+  [
+   "Spotřeba",
+   "0,7 W (12 V)"
+  ],
+  [
+   "Neon efekt",
+   "ano"
+  ]
+ ],
+ "notes": "Fotka -2 byla duplikát fotky -1 – vynechána. Původní popis uvádí „přední obrysová“, ale parametry, název i fotky (oranžová) odpovídají boční – zařazeno jako boční."
+}

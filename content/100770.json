@@ -1,0 +1,78 @@
+{
+ "code": "100770",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová LED WAS W64, 12–24 V, eliptická, na držáku, QS150",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 247,
+ "ean": "",
+ "manufacturer_code": "306ZJ",
+ "weight_kg": "",
+ "images": [
+  "images/100770/svitilna-predni-obrysova-led-was-w64-12-24v-elipticka-na-drzaku-qs150-1.jpg",
+  "images/100770/svitilna-predni-obrysova-led-was-w64-12-24v-elipticka-na-drzaku-qs150-3.jpg",
+  "images/100770/svitilna-predni-obrysova-led-was-w64-12-24v-elipticka-na-drzaku-qs150-4.jpg"
+ ],
+ "description_html": "<h3>Bílá LED obrysovka s rychlým připojením</h3><p>Eliptická přední obrysová svítilna WAS W64 na odnímatelném plastovém držáku. Má <strong>integrovanou bílou odrazku</strong>, takže na čelo přívěsu už není potřeba montovat samostatné odrazky, a automaticky pracuje na 12 V i 24 V.</p><p>Připojení řeší konektor <strong>QS150</strong>: stačí ho zacvaknout do plochého kabelu 2 × 1,5 mm² pro koncovky SNAP-IN (protikus je v balení). Pin „+“ patří na hnědý (příp. černý) vodič, pin „−“ na modrý (příp. bílý).</p><ul><li>rozměry 102 × 68 × 35 mm</li><li>levá i pravá strana</li><li>homologace E20 7R 021034</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "306ZJ"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "konektor QS150 na plochý kabel 2 × 1,5 mm²"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "102 × 68 × 35 mm"
+  ],
+  [
+   "Uchycení",
+   "plastový držák (odnímatelný)"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 7R 021034"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Fotka -2 zobrazovala jinou (kulatou) svítilnu – vynechána."
+}

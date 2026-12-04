@@ -1,0 +1,65 @@
+{
+ "code": "110542",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kolečko opěrné Winterhoff ST 48-200 V (plastový disk), 150 kg",
+ "brand": "W trailers",
+ "category_id": "14875",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm",
+ "price": 702,
+ "ean": "4251302406038",
+ "manufacturer_code": "1860904",
+ "weight_kg": "4.43",
+ "images": [
+  "images/110542/kolecko-operne-winterhoff-st-48-200-v-plastovy-disk-150-kg-1.jpg",
+  "images/110542/kolecko-operne-winterhoff-st-48-200-v-plastovy-disk-150-kg-2.jpg"
+ ],
+ "description_html": "<p>Klasické výškově stavitelné opěrné kolečko <strong>Winterhoff ST 48-200 V</strong> do držáku pro trubku Ø 48 mm. Poslouží na nebrzděných i brzděných přívěsech do statického zatížení 150 kg.</p><p>Kolečko 200 × 50 mm má disk z odolného plastu. Vysoké madlo kličky se pohodlně drží při točení a vysunutá část se otáčí kolem svislé osy, takže se s přívěsem dá při pojíždění snadno zatáčet. Výška bez kličky 505 mm, vytočení 220 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860904"
+  ],
+  [
+   "Max. povolené statické zatížení",
+   "150 kg"
+  ],
+  [
+   "Montáž",
+   "do držáku Ø 48 mm"
+  ],
+  [
+   "Průměr trubky",
+   "48 mm"
+  ],
+  [
+   "Průměr kolečka",
+   "200 mm"
+  ],
+  [
+   "Šířka kolečka",
+   "50 mm"
+  ],
+  [
+   "Materiál disku",
+   "plast"
+  ],
+  [
+   "Výška (bez kličky)",
+   "505 mm"
+  ],
+  [
+   "Délka vytočení",
+   "220 mm"
+  ],
+  [
+   "Hmotnost",
+   "4,43 kg"
+  ]
+ ],
+ "notes": "2. fotka je výkres (není označená -rozmery)."
+}

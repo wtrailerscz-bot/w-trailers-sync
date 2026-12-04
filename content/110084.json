@@ -1,0 +1,75 @@
+{
+ "code": "110084",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kolečko opěrné automat AL-KO 60, 230x80, 500/300 kg",
+ "brand": "W trailers",
+ "category_id": "14878",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou",
+ "price": 3388,
+ "ean": "4003718044614",
+ "manufacturer_code": "1223638",
+ "weight_kg": "12",
+ "images": [
+  "images/110084/kolecko-operne-automat-al-ko-60-230x80-500-300-kg-1.jpg",
+  "images/110084/kolecko-operne-automat-al-ko-60-230x80-500-300-kg-2.jpg",
+  "images/110084/kolecko-operne-automat-al-ko-60-230x80-500-300-kg-3.jpg",
+  "images/110084/kolecko-operne-automat-al-ko-60-230x80-500-300-kg-rozmery.jpg"
+ ],
+ "description_html": "<p>Prodloužené automatické opěrné kolečko <strong>AL-KO</strong> se zvýšenou nosností – <strong>500 kg staticky a 300 kg při pojezdu</strong>. Příruba je navařená nízko, takže je dost místa pro vyklopení kolečka a v přepravní poloze je kolečko výš nad vozovkou.</p><h3>Jak funguje</h3><p>Prvním otáčením kličky se vidlice vyklopí o 240 mm a sama se zaaretuje v pracovní poloze (pod kolečkem tedy musí být alespoň 240 mm volného místa). Dalším točením se kolečko vysune o dalších 340 mm, celkem tedy o 580 mm. Před jízdou se kolečko vytočí zpět do přepravní polohy, běhounem zhruba ve směru jízdy, a klička se přiměřeně dotáhne, aby se otřesy neuvolnila.</p><ul><li>široký gumový běhoun Ø 230 × 80 mm – na tvrdém povrchu malá styčná plocha a lehká manipulace, v měkkém terénu se kolečko nezaboří</li><li>nízký běhoun se při manipulaci nekroutí</li><li>samostatná maznice pro snadnou údržbu výsuvu</li><li>žárový zinek pro dlouhou ochranu proti korozi</li><li>trubka Ø 60 mm, výška bez kličky 1010 mm, klička 140 mm (kratší klička 105 mm lze dokoupit zvlášť)</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1223638"
+  ],
+  [
+   "Max. povolené statické zatížení",
+   "500 kg"
+  ],
+  [
+   "Max. zatížení při pojezdu",
+   "300 kg"
+  ],
+  [
+   "Montáž",
+   "navařená příruba – pevná"
+  ],
+  [
+   "Průměr trubky",
+   "60 mm"
+  ],
+  [
+   "Průměr kolečka",
+   "230 mm"
+  ],
+  [
+   "Šířka kolečka",
+   "80 mm"
+  ],
+  [
+   "Materiál disku",
+   "ocel"
+  ],
+  [
+   "Výška (bez kličky)",
+   "1010 mm"
+  ],
+  [
+   "Délka vytočení",
+   "340 mm"
+  ],
+  [
+   "Povrchová úprava",
+   "žárový zinek"
+  ],
+  [
+   "Hmotnost",
+   "12 kg"
+  ]
+ ],
+ "notes": "Délka vytočení 340 mm dle tabulky = výsuv po vyklopení (vyklopení 240 mm, celkem 580 mm – uvedeno v popisu). Odkaz na kratší kličku (obj. č. dodavatele) z popisu vypuštěn."
+}

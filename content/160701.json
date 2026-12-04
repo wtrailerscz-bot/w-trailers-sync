@@ -1,0 +1,74 @@
+{
+ "code": "160701",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Svítilna boční obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
+ "brand": "W trailers",
+ "category_id": "14977",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+ "price": 139,
+ "ean": "",
+ "manufacturer_code": "FT-076 Z LED",
+ "weight_kg": "",
+ "images": [],
+ "description_html": "<h3>Boční obrysové světlo s oranžovou odrazkou</h3><p>LED svítilna <strong>Fristom FT-076</strong> vyznačuje boční obrys vozidla. Díky vestavěné odrazce už není nutné montovat další boční oranžové odrazky. Elektronika se sama nastaví na napětí 12–36 V.</p><p>Svítilnu lze připojit běžnou dvoulinkou, nebo plochým kabelem 2 × 0,75 mm², na který se nacvakne spojka QS75 pro napojení na plochý kabel přívěsu. Těleso má rozměry 129 × 38 × 11 mm, přichytí se dvěma šrouby (otvory Ø 4 mm, rozteč 107 mm) a pasuje na levou i pravou stranu. Spotřeba jen 0,25 W, homologace E9.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "FT-076 Z LED"
+  ],
+  [
+   "Funkce",
+   "boční obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–36 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "plochý kabel 2 × 0,75 mm² (QS75)"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "129 × 38 × 11 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E9, EMC"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4 mm, rozteč 107 mm"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Spotřeba",
+   "0,25 W (12 V)"
+  ]
+ ],
+ "notes": "Produkt nemá žádnou fotku – nutno doplnit fotky."
+}

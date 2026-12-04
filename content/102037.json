@@ -1,0 +1,67 @@
+{
+ "code": "102037",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kolečko opěrné automat DTR 60, 200x60, 500 kg",
+ "brand": "W trailers",
+ "category_id": "14878",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou",
+ "price": 1906,
+ "ean": "",
+ "manufacturer_code": "D-110.000.067",
+ "weight_kg": "10.18",
+ "images": [
+  "images/102037/kolecko-operne-automat-dtr-60-200x60-500-kg-1.jpg",
+  "images/102037/kolecko-operne-automat-dtr-60-200x60-500-kg-2.jpg",
+  "images/102037/kolecko-operne-automat-dtr-60-200x60-500-kg-3.jpg",
+  "images/102037/kolecko-operne-automat-dtr-60-200x60-500-kg-4.jpg"
+ ],
+ "description_html": "<p>Opěrné kolečko DTR s <strong>automatickým výklopem</strong> se montuje pevně přes navařenou přírubu a hodí se tam, kde se s přívěsem manipuluje často – na přepravníky aut, těžší nákladní přívěsy nebo karavany.</p><p>Při vytáčení kličkou se kolečko samo sklopí do pracovní polohy a zaaretuje se, takže odpadá ruční povolování a přestavování v objímce.</p><ul><li>statická nosnost až <strong>500 kg</strong></li><li>kolečko 200 × 60 mm s ocelovým diskem</li><li>trubka Ø 60 mm, galvanicky zinkovaná</li><li>výška bez kličky cca 510 mm, výsuv cca 450 mm</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "DTR"
+  ],
+  [
+   "Kód výrobce",
+   "D-110.000.067"
+  ],
+  [
+   "Max. povolené statické zatížení",
+   "500 kg"
+  ],
+  [
+   "Montáž",
+   "navařená příruba – pevná"
+  ],
+  [
+   "Průměr trubky",
+   "60 mm"
+  ],
+  [
+   "Průměr kolečka",
+   "200 mm"
+  ],
+  [
+   "Šířka kolečka",
+   "60 mm"
+  ],
+  [
+   "Materiál disku",
+   "ocel"
+  ],
+  [
+   "Výška (bez kličky)",
+   "510 mm"
+  ],
+  [
+   "Délka vytočení",
+   "450 mm"
+  ],
+  [
+   "Hmotnost",
+   "10,18 kg"
+  ]
+ ],
+ "notes": "Nesoulad u zdroje: tabulka uvádí průměr kolečka 220 mm, název i výkres 200×60 → použito 200 mm. Popis zdroje uvádí nosnost 400 kg, název a tabulka 500 kg → použito 500 kg. 4. fotka je výkres (není označená -rozmery)."
+}

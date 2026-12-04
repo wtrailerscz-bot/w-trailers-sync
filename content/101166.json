@@ -1,0 +1,87 @@
+{
+ "code": "101166",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna boční obrysová LED WAS W198, 12–24 V, eliptická, neon efekt, na držáku",
+ "brand": "W trailers",
+ "category_id": "14977",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+ "price": 214,
+ "ean": "",
+ "manufacturer_code": "1399",
+ "weight_kg": "",
+ "images": [
+  "images/101166/svitilna-bocni-obrysova-led-was-w198-12-24v-elipticka-neon-efekt-na-drzaku-1.jpg",
+  "images/101166/svitilna-bocni-obrysova-led-was-w198-12-24v-elipticka-neon-efekt-na-drzaku-2.jpg",
+  "images/101166/svitilna-bocni-obrysova-led-was-w198-12-24v-elipticka-neon-efekt-na-drzaku-3.jpg",
+  "images/101166/svitilna-bocni-obrysova-led-was-w198-12-24v-elipticka-neon-efekt-na-drzaku-4.jpg"
+ ],
+ "description_html": "<p>Moderní boční obrysovka WAS W198 s <strong>neonovým efektem</strong> a integrovanou oranžovou odrazkou – další boční odrazky tak nejsou nutné. LED elektronika pracuje na 12 i 24 V (spotřeba asi 1 W při 12 V), krytí IP66/IP68.</p><p>Svítilna se nacvakne na plastovou montážní lištu, takže šrouby zůstanou schované pod tělesem. Lištu lze přišroubovat přímo na přívěs nebo ji zavěsit na přiložený držák; homologace dovoluje svislou i vodorovnou polohu.</p><p><strong>V balení:</strong> svítilna, montážní lišta, závěsný držák, 2 šrouby a 2 podložky. Rozměry 124 × 49 × 20 mm, homologace E20 3R02/17 019009 00.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "1399"
+  ],
+  [
+   "Funkce",
+   "boční obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "124 × 49 × 20 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 3R02/17 019009 00"
+  ],
+  [
+   "Uchycení",
+   "plastový držák (odnímatelný)"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Spotřeba",
+   "1 W (12 V)"
+  ],
+  [
+   "Krytí",
+   "IP66/IP68"
+  ],
+  [
+   "Neon efekt",
+   "ano"
+  ]
+ ],
+ "notes": "Dodavatel uvádí rozteč otvorů 76 mm, nákres ale ukazuje 30/50 mm – parametr rozteče vynechán, ověřit."
+}

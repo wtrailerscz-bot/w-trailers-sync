@@ -1,0 +1,82 @@
+{
+ "code": "100676",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna boční obrysová LED WAS W44 (217Z), 12–24 V, s odrazkou, na držáku",
+ "brand": "W trailers",
+ "category_id": "14977",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+ "price": 171,
+ "ean": "",
+ "manufacturer_code": "217Z",
+ "weight_kg": "",
+ "images": [
+  "images/100676/svitilna-bocni-obrysova-led-was-w44-217z-12-24v-s-odrazkou-na-drzaku-1.jpg",
+  "images/100676/svitilna-bocni-obrysova-led-was-w44-217z-12-24v-s-odrazkou-na-drzaku-3.jpg",
+  "images/100676/svitilna-bocni-obrysova-led-was-w44-217z-12-24v-s-odrazkou-na-drzaku-4.jpg"
+ ],
+ "description_html": "<p>Oranžová boční obrysová svítilna WAS W44 v LED provedení. Elektronika se sama přizpůsobí palubnímu napětí <strong>12 V i 24 V</strong>, takže ji lze použít na přívěsu za osobním autem i za nákladním vozidlem.</p><p>Díky <strong>integrované oranžové odrazce</strong> odpadá montáž samostatných bočních odrazek. Svítilna se dodává na odnímatelném plastovém držáku, má vyvedený kabel a rozměry 98 × 31 × 25 mm (rozteč otvorů 30 mm). Použitelná vlevo i vpravo, homologace E20 91R 000736.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "217Z"
+  ],
+  [
+   "Funkce",
+   "boční obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "98 × 31 × 25 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "30 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 91R 000736"
+  ],
+  [
+   "Uchycení",
+   "plastový držák (odnímatelný)"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Fotka -2 byla duplikát fotky -1 – vynechána."
+}

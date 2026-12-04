@@ -1,0 +1,86 @@
+{
+ "code": "160700",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 139,
+ "ean": "",
+ "manufacturer_code": "FT-076 B LED",
+ "weight_kg": "",
+ "images": [],
+ "description_html": "<p>Přední obrysová svítilna <strong>Fristom FT-076</strong> v plně LED provedení. Sama se přizpůsobí napětí <strong>12 až 36 V</strong>, takže ji lze použít na osobní i nákladní soupravy.</p><ul><li>integrovaná bílá odrazka – samostatné přední odrazky nejsou potřeba</li><li>rozměry 129 × 38 × 11 mm, uchycení 2 otvory Ø 4 mm v rozteči 107 mm</li><li>spotřeba 0,25 W (při 12 V), homologace E9, EMC</li><li>pro levou i pravou stranu, provozní teplota −30 až +55 °C</li></ul><p>Svítilnu lze připojit běžnou dvoulinkou, nebo plochým kabelem 2 × 0,75 mm², na který se nacvakne spojka QS75 pro napojení na plochý kabel přívěsu.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "FT-076 B LED"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–36 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "plochý kabel 2 × 0,75 mm² (QS75)"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "129 × 38 × 11 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "107 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E9, EMC"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Spotřeba",
+   "0,25 W (12 V)"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ],
+  [
+   "Provozní teplota",
+   "−30 až +55 °C"
+  ]
+ ],
+ "notes": "Produkt nemá žádnou fotku – nutno doplnit fotky."
+}

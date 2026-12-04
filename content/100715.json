@@ -1,0 +1,85 @@
+{
+ "code": "100715",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna boční obrysová GMAK G05/2",
+ "brand": "W trailers",
+ "category_id": "14977",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+ "price": 127,
+ "ean": "",
+ "manufacturer_code": "G/05/12",
+ "weight_kg": "",
+ "images": [
+  "images/100715/svitilna-bocni-obrysova-gmak-g05-2-1.jpg",
+  "images/100715/svitilna-bocni-obrysova-gmak-g05-2-2.jpg"
+ ],
+ "description_html": "<p>Klasická žárovková boční obrysová svítilna GMAK G05/2 s oranžovým sklem v pryžovém rámečku – vhodná pro přívěsy i karavany.</p><ul><li><strong>napětí 12 V nebo 24 V</strong> podle zvolené žárovky (1× C5W sufit 12 V nebo 24 V)</li><li>žárovka <strong>není součástí balení</strong></li><li>rozměry 96 × 54 × 32 mm</li><li>uchycení dvěma otvory Ø 4 mm s roztečí 86 mm</li><li>vyměnitelné sklo, přívod kabelem</li><li>na levou i pravou stranu, homologováno</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "GMAK"
+  ],
+  [
+   "Kód výrobce",
+   "G/05/12"
+  ],
+  [
+   "Funkce",
+   "boční obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovky)"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "54 × 96 × 32 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "86 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "pryž, plast"
+  ],
+  [
+   "Žárovka",
+   "1× C5W (sufit)"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ]
+ ],
+ "notes": ""
+}

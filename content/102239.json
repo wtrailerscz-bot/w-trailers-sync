@@ -1,0 +1,85 @@
+{
+ "code": "102239",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová Aspöck Flexipoint I, s odrazkou",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 92,
+ "ean": "9010486191322",
+ "manufacturer_code": "21-6512-007",
+ "weight_kg": "0.034",
+ "images": [
+  "images/102239/svitilna-predni-obrysova-aspock-flexipoint-i-s-odrazkou-1.jpg",
+  "images/102239/svitilna-predni-obrysova-aspock-flexipoint-i-s-odrazkou-2.jpg"
+ ],
+ "description_html": "<p>Malá přední obrysová svítilna <strong>Aspöck Flexipoint I</strong> s bílou odrazkou přímo v krytu – vedle ní tak není potřeba montovat samostatnou přední odrazku. Je souměrná, a proto pasuje na levou i pravou stranu vozidla.</p><p>Svítí klasickou sufitovou žárovkou C5W (není v balení), sklo lze vyměnit. Kabel se protáhne průchodkou a připojí na dva ploché konektory 6,3 mm. Rozměry 65 × 42 × 28 mm, rozteč montážních otvorů 30 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Aspöck"
+  ],
+  [
+   "Kód výrobce",
+   "21-6512-007"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "průchodka, 2× plochý konektor 6,3 mm"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "65 × 42 × 28 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "30 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Žárovka",
+   "1× C5W (sufit)"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Kód výrobce ve zdroji „402602.001 (21-6512-007)“ – použit Aspöck kód 21-6512-007. Výška: tabulka 42 mm, popis 44 mm → použito 42 mm. 2. fotka je výkres (není označená -rozmery)."
+}

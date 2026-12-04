@@ -1,0 +1,82 @@
+{
+ "code": "262870",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová LED Lucidity 26287C, 12 V, na držáku, QS150",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 204,
+ "ean": "",
+ "manufacturer_code": "3262876201",
+ "weight_kg": "",
+ "images": [
+  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12v-na-drzaku-qs150-1.jpg",
+  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12v-na-drzaku-qs150-3.jpg",
+  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12v-na-drzaku-qs150-rozmery.jpg"
+ ],
+ "description_html": "<p>Přední obrysová LED svítilna <strong>Lucidity 26287C</strong> s odrazkou, osazená na pružném gumovém držáku. LED je odolná vůči vibracím i povětrnosti, takže odpadají problémy s uklepanými žárovkami.</p><p>Měkký držák umožňuje montáž z boku na levou nebo pravou stranu i zavěšení zespodu. Ze svítilny vede 50cm kabel s rychlospojkou <strong>QS150</strong> pro snadné napojení na plochý kabel 1,5 mm²; SNAP-IN protikus je v balení (pin „+“ hnědý/černý vodič, pin „−“ modrý/bílý vodič).</p><p><strong>Pozor:</strong> svítilna je pouze pro <strong>12 V</strong>, k vozidlům s 24V instalací ji nepoužívejte.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Lucidity"
+  ],
+  [
+   "Kód výrobce",
+   "3262876201"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel 50 cm s konektorem QS150"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "78 × 53 × 14 mm"
+  ],
+  [
+   "Uchycení",
+   "pružný držák"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E6 10R05 01 1199 00"
+  ],
+  [
+   "Materiál",
+   "guma, plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ],
+  [
+   "Součást balení",
+   "SNAP-IN protikus"
+  ]
+ ],
+ "notes": "Fotka označená „-rozmery“ není výkres, ale foto rozsvícené svítilny (dána na konec). Parametr „Součást balení“ je v kategorii nový."
+}

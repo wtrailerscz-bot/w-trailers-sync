@@ -1,0 +1,85 @@
+{
+ "code": "100570",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová Jokon PL 115",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 108,
+ "ean": "",
+ "manufacturer_code": "13.5004.200",
+ "weight_kg": "",
+ "images": [
+  "images/100570/svitilna-predni-obrysova-jokon-pl-115-1.jpg",
+  "images/100570/svitilna-predni-obrysova-jokon-pl-115-2.jpg"
+ ],
+ "description_html": "<p>Jednoduchá a osvědčená <strong>přední obrysová svítilna Jokon PL 115</strong> s čirým krytem pro 12V instalaci přívěsu. Pasuje na levou i pravou stranu, je homologovaná a kabel se do ní přivádí průchodkou.</p><p>Těleso 71 × 61 × 37 mm se přišroubuje dvěma otvory Ø 4,5 mm vzdálenými 45 mm. Osazuje se jednou žárovkou C5W 12 V (sufit), která se dokupuje samostatně.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Jokon"
+  ],
+  [
+   "Kód výrobce",
+   "13.5004.200"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "71 × 61 × 37 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "45 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4,5 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": ""
+}

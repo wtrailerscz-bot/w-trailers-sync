@@ -1,0 +1,83 @@
+{
+ "code": "262792",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová LED Lucidity BONE 26279, 12–24 V, s odrazkou, QS150",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 332,
+ "ean": "",
+ "manufacturer_code": "3262796205",
+ "weight_kg": "",
+ "images": [
+  "images/262792/svitilna-predni-obrysova-led-lucidity-bone-26279-12-24v-s-odrazkou-qs150-1.jpg",
+  "images/262792/svitilna-predni-obrysova-led-lucidity-bone-26279-12-24v-s-odrazkou-qs150-2.jpg",
+  "images/262792/svitilna-predni-obrysova-led-lucidity-bone-26279-12-24v-s-odrazkou-qs150-3.jpg",
+  "images/262792/svitilna-predni-obrysova-led-lucidity-bone-26279-12-24v-s-odrazkou-qs150-4.jpg"
+ ],
+ "description_html": "<p>LED obrysovka <strong>Lucidity BONE</strong> pro přední obrys vozidla, s integrovanou odrazkou a krytím <strong>IP67</strong>. Pracuje při 12 i 24 V.</p><ul><li>rozměry 116 × 47 × 18 mm</li><li>uchycení dvěma otvory Ø 4,5 mm v rozteči 84 mm</li><li>kabel zakončený rychlospojkou QS150</li><li>homologace E4 3R, E4 7R</li></ul><p><strong>Zapojení SNAP-IN koncovky:</strong> pin „+“ – hnědý (případně černý) vodič, pin „−“ – modrý (případně bílý) vodič. SNAP-IN protikus není součástí balení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Lucidity"
+  ],
+  [
+   "Kód výrobce",
+   "3262796205"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel s konektorem QS150"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "116 × 47 × 18 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "84 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4,5 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E4 3R 0225861, E4 7R 0225861"
+  ],
+  [
+   "Krytí",
+   "IP67"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "4. fotka je výkres (není označená -rozmery)."
+}

@@ -1,0 +1,78 @@
+{
+ "code": "89701",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová LED AJ.BA FA 89.701, 12–24 V",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 327,
+ "ean": "",
+ "manufacturer_code": "FA.89.701",
+ "weight_kg": "",
+ "images": [
+  "images/89701/svitilna-predni-obrysova-led-aj-ba-fa-89-701-12-24-v-1.jpg",
+  "images/89701/svitilna-predni-obrysova-led-aj-ba-fa-89-701-12-24-v-rozmery.jpg",
+  "images/89701/svitilna-predni-obrysova-led-aj-ba-fa-89-701-12-24-v-4.jpg"
+ ],
+ "description_html": "<p>Úsporná LED svítilna <strong>AJ.BA FA 89.701</strong> pro přední obrys vozidla, s integrovanou odrazkou. Sama se přizpůsobí napětí <strong>12–24 V</strong>. Rozměry 103 × 45 × 30 mm, připevňuje se dvěma šrouby (otvory Ø 4 mm, rozteč 70 mm), připojuje se kabelem. Lze ji použít vlevo i vpravo; homologace E9 01 5379.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AJ.BA"
+  ],
+  [
+   "Kód výrobce",
+   "FA.89.701"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "103 × 45 × 30 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "70 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E9 01 5379"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Ve zdroji měly 2 fotky stejný název „-rozmery“ – jedna se přepsala, k dispozici jen 3 soubory. Soubor „-rozmery“ je ve skutečnosti pohled zezadu, výkres je „-4“ (dán na konec)."
+}

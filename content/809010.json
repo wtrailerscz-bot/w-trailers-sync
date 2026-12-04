@@ -1,0 +1,86 @@
+{
+ "code": "809010",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová AJ.BA FA09",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 127,
+ "ean": "",
+ "manufacturer_code": "FA.09.010",
+ "weight_kg": "",
+ "images": [
+  "images/809010/svitilna-predni-obrysova-aj-ba-fa09-1.jpg",
+  "images/809010/svitilna-predni-obrysova-aj-ba-fa09-2.jpg",
+  "images/809010/svitilna-predni-obrysova-aj-ba-fa09-3.jpg"
+ ],
+ "description_html": "<p>Žárovková přední obrysovka <strong>AJ.BA FA09</strong> s integrovanou odrazkou a bočním držákem z houževnaté, ohebné gumy. Držák má dva otvory pro šrouby M6 s roztečí 15 mm.</p><ul><li>žárovka C5W (sufit) – není v balení, objednejte zvlášť</li><li>12 i 24 V podle osazené žárovky</li><li>rozměry 90 × 48 × 25 mm</li><li>pro levou i pravou stranu, kabel přes průchodku</li><li>homologace E9 R1-02-SM100</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "AJ.BA"
+  ],
+  [
+   "Kód výrobce",
+   "FA.09.010"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovky)"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "90 × 48 × 25 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "15 mm"
+  ],
+  [
+   "Uchycení",
+   "gumový držák, 2× šroub M6"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E9 R1-02-SM100"
+  ],
+  [
+   "Žárovka",
+   "1× C5W (sufit)"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "3. fotka je výkres (není označená -rozmery)."
+}

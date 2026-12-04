@@ -1,0 +1,67 @@
+{
+ "code": "102762",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Kolečko opěrné automat AK60-500, trubka 60 mm, 500 kg, 200x60",
+ "brand": "VAPP",
+ "category_id": "14878",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou",
+ "price": 1552,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "10.18",
+ "images": [
+  "images/102762/kolecko-operne-automat-vapp-ak60-500-automat-60-500-kg-200x60-1.jpg",
+  "images/102762/kolecko-operne-automat-vapp-ak60-500-automat-60-500-kg-200x60-2.jpg",
+  "images/102762/kolecko-operne-automat-vapp-ak60-500-automat-60-500-kg-200x60-4.jpg",
+  "images/102762/kolecko-operne-automat-vapp-ak60-500-automat-60-500-kg-200x60-rozmery.jpg"
+ ],
+ "description_html": "<h3>Automatické opěrné kolečko pro těžší přívěsy</h3><p>Kolečko AK60-500 od výrobce VAPP se montuje pevně přes navařenou přírubu a unese staticky až <strong>500 kg</strong>. Oproti běžnému kolečku v objímce se ovládá jen kličkou – je to rychlejší a pohodlnější.</p><ul><li><strong>Spouštění:</strong> při vytáčení se kolečko samo vyklopí do pracovní polohy a zajistí se.</li><li><strong>Zvedání:</strong> otáčením opačným směrem se nejdřív vyklopí vzhůru, potom vyjede do transportní polohy, kde se dotažením kličky zaaretuje.</li><li><strong>Rozměry:</strong> kolečko 200 × 60 mm s ocelovým diskem, trubka Ø 60 mm, výška bez kličky cca 650 mm, vytočení cca 580 mm.</li><li><strong>Povrch:</strong> galvanicky zinkováno.</li></ul><p>Vhodné pro přepravníky aut, nákladní přívěsy i karavany.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Max. povolené statické zatížení",
+   "500 kg"
+  ],
+  [
+   "Montáž",
+   "navařená příruba – pevná"
+  ],
+  [
+   "Průměr trubky",
+   "60 mm"
+  ],
+  [
+   "Průměr kolečka",
+   "200 mm"
+  ],
+  [
+   "Šířka kolečka",
+   "60 mm"
+  ],
+  [
+   "Materiál disku",
+   "ocel"
+  ],
+  [
+   "Výška (bez kličky)",
+   "650 mm"
+  ],
+  [
+   "Délka vytočení",
+   "580 mm"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický zinek"
+  ],
+  [
+   "Hmotnost",
+   "10,18 kg"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP, bez EAN). Kód „SN-TJ57-1“ ze zdroje nevyplněn – nejde o ověřený kód výrobce (pravděpodobně kód dodavatele). Výkres uvádí celkovou výšku 715 mm, tabulka výšku bez kličky 650 mm – ponecháno dle tabulky. Hmotnost 10,18 kg je shodná s jiným kolečkem (102037) – možná zkopírovaná."
+}

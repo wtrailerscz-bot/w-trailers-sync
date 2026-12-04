@@ -1,0 +1,83 @@
+{
+ "code": "101907",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová Aspöck Flexipoint I, s odrazkou, na držáku",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 177,
+ "ean": "9010486135265",
+ "manufacturer_code": "31-6569-127",
+ "weight_kg": "0.05",
+ "images": [
+  "images/101907/svitilna-predni-obrysova-aspock-flexipoint-i-s-odrazkou-na-drzaku-1.jpg",
+  "images/101907/svitilna-predni-obrysova-aspock-flexipoint-i-s-odrazkou-na-drzaku-2.jpg",
+  "images/101907/svitilna-predni-obrysova-aspock-flexipoint-i-s-odrazkou-na-drzaku-3.jpg",
+  "images/101907/svitilna-predni-obrysova-aspock-flexipoint-i-s-odrazkou-na-drzaku-4.jpg"
+ ],
+ "description_html": "<p>Osvědčená přední obrysová svítilna <strong>Aspöck Flexipoint I</strong> na gumovém držáku – oblíbená volba pro přívěsy, karavany i užitková vozidla. Zajišťuje viditelnost čela vozidla ve dne i v noci a díky <strong>integrované odrazce</strong> je vidět i se zhasnutým světlem.</p><ul><li>žárovkové provedení 12/24 V podle žárovky, 12V žárovka je v balení</li><li>připojení plochým kabelem 2 × 0,75 mm²</li><li>snadná montáž na rám nebo blatník</li><li>plast a guma snáší otřesy i povětrnost</li><li>rozměry 65 × 44 × 28 mm, levá i pravá strana, homologováno</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Aspöck"
+  ],
+  [
+   "Kód výrobce",
+   "31-6569-127"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovky)"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "plochý kabel 2 × 0,75 mm²"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "65 × 44 × 28 mm"
+  ],
+  [
+   "Uchycení",
+   "gumový držák"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Žárovka v balení",
+   "ano (12 V)"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Dodavatel uvádí kód výrobce „413394.001 (31-6569-127)“ – použito Aspöck 31-6569-127."
+}

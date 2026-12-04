@@ -1,0 +1,78 @@
+{
+ "code": "101787",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová LED Lucidity 26251, QS150",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 154,
+ "ean": "",
+ "manufacturer_code": "3262516217",
+ "weight_kg": "",
+ "images": [
+  "images/101787/lucidity-26251-svitilna-predni-obrysova-led-qs150-2.jpg",
+  "images/101787/lucidity-26251-svitilna-predni-obrysova-led-qs150-3.jpg",
+  "images/101787/lucidity-26251-svitilna-predni-obrysova-led-qs150-4.jpg"
+ ],
+ "description_html": "<p>Nízká a elegantní LED obrysovka Lucidity 26251 s bílým světlem a <strong>integrovanou odrazkou</strong>. Pracuje na 12 i 24 V a přišroubuje se dvěma otvory Ø 4,5 mm.</p><p>Připojení je rychlé – konektor QS150 se nacvakne na plochý kabel 2 × 1,5 mm², protikus SNAP-IN je součástí balení (pin „+“ na hnědý/černý vodič, „−“ na modrý/bílý). Rozměry 130 × 32 × 14 mm, použitelná vlevo i vpravo.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Lucidity"
+  ],
+  [
+   "Kód výrobce",
+   "3262516217"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "konektor QS150 na plochý kabel 2 × 1,5 mm²"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "130 × 32 × 14 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4,5 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Fotka -1 zobrazovala oranžovou (boční) variantu – vynechána. Fotka -3 (zadní strana) má šedý podklad, ale je použitelná."
+}

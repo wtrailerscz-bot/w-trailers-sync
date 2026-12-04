@@ -1,0 +1,89 @@
+{
+ "code": "100577",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna doplňková obrysová Jokon SPL 115",
+ "brand": "W trailers",
+ "category_id": "14980",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+ "price": 188,
+ "ean": "",
+ "manufacturer_code": "12.0003.200",
+ "weight_kg": "",
+ "images": [
+  "images/100577/svitilna-doplnkova-obrysova-jokon-spl-115-1.jpg",
+  "images/100577/svitilna-doplnkova-obrysova-jokon-spl-115-2.jpg"
+ ],
+ "description_html": "<h3>Bílá a červená obrysová v jednom tělese</h3><p>Kombinovaná svítilna Jokon SPL 115 vyznačuje obrys přívěsu zepředu (bílá část) i zezadu (červená část). Hodí se na rohy korby nebo na boční stěny vozíku.</p><ul><li>žárovkové provedení pro 12 V, 1× C5W (sufit) – žárovka není v balení</li><li>vyměnitelné sklo</li><li>rozměry 71 × 61 × 37 mm</li><li>montáž dvěma šrouby přes otvory Ø 4,2 mm, rozteč 45 mm</li><li>přívod kabelu průchodkou, použití vlevo i vpravo</li><li>homologovaný výrobek</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Jokon"
+  ],
+  [
+   "Kód výrobce",
+   "12.0003.200"
+  ],
+  [
+   "Funkce",
+   "přední a zadní obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "71 × 61 × 37 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "45 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4,2 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Žárovka",
+   "1× C5W (sufit)"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": ""
+}
