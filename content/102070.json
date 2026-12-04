@@ -1,0 +1,75 @@
+{
+ "code": "102070",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový NH-415, rovný 1500 mm (400 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 1269,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "3.2",
+ "images": [
+  "images/102070/najezd-hlinikovy-vapp-nh-415-rovny-1500-mm-400-kg-na-par-1.jpg",
+  "images/102070/najezd-hlinikovy-vapp-nh-415-rovny-1500-mm-400-kg-na-par-2.jpg",
+  "images/102070/najezd-hlinikovy-vapp-nh-415-rovny-1500-mm-400-kg-na-par-3.jpg",
+  "images/102070/najezd-hlinikovy-vapp-nh-415-rovny-1500-mm-400-kg-na-par-4.jpg"
+ ],
+ "description_html": "<p>Krátký rovný nájezd NH-415 z hliníku pro snadné překonání menšího výškového rozdílu – při nakládání zboží, vozíků nebo drobné mechanizace. Délka 1500 mm, šířka 200 mm, hmotnost jen 3,2 kg.</p><p>Protiskluzový povrch tvoří perforace s výraznými prolisy, zdvojený přesah pro založení vydrží i časté používání. Doporučená výška nájezdové hrany je 40–50 cm.</p><ul><li>nosnost <strong>400 kg na pár</strong> při rozvoru alespoň 1200 mm (při kratším rozvoru klesá)</li><li>pro pásové stroje volte nosnost dvojnásobnou, než je hmotnost stroje s obsluhou</li><li>jen pro kola s pneumatikou nebo gumovou obručí – kovová a tvrdá plastová kola nájezd poškodí</li></ul><p>Nájezd vždy zakládejte celou délkou přesahu. Na nerovném terénu ho zajistěte šroubem provlečeným přesahem do protilehlého otvoru v hraně.</p><p><strong>Cena je uvedena za 1 kus.</strong> Pro nakládání potřebujete pár – objednejte 2 ks.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "NH-415"
+  ],
+  [
+   "Celková délka",
+   "1500 mm"
+  ],
+  [
+   "Šířka",
+   "200 mm"
+  ],
+  [
+   "Užitná šířka",
+   "200 mm"
+  ],
+  [
+   "Užitná délka",
+   "1395 mm"
+  ],
+  [
+   "Výška profilu",
+   "35 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "400 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "200 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "400–500 mm"
+  ],
+  [
+   "Hmotnost",
+   "3,2 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Na detailní fotce -3 je štítek s nápisem VAPP – u výrobku VAPP ponecháno, případně fotku vyřaďte. Interní kód dodavatele nepoužit. Fotka -4 je rozměrový nákres."
+}

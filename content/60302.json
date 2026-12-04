@@ -1,0 +1,42 @@
+{
+ "code": "60302",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Náhradní zámek k boxu BLACKIT",
+ "brand": "W trailers",
+ "category_id": "14917",
+ "category_path": "Náhradní díly > Boxy a držáky",
+ "price": 523,
+ "ean": "",
+ "manufacturer_code": "89558",
+ "weight_kg": "",
+ "images": [
+  "images/60302/nahradni-zamek-k-boxu-blackit-1.jpg",
+  "images/60302/nahradni-zamek-k-boxu-blackit-2.jpg",
+  "images/60302/nahradni-zamek-k-boxu-blackit-3.jpg"
+ ],
+ "description_html": "<p>Originální náhradní zámek Daken pro boxy na nářadí <strong>BLACKIT</strong> – hodí se při ztrátě klíčů nebo poškození původního zámku.</p><p><strong>Balení obsahuje:</strong></p><ul><li>zámek</li><li>plastovou krytku zámku</li><li>matici k přichycení krytky</li><li>2 klíče</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Daken"
+  ],
+  [
+   "Kód výrobce",
+   "89558"
+  ],
+  [
+   "Určení",
+   "boxy BLACKIT"
+  ],
+  [
+   "Obsah balení",
+   "zámek, plastová krytka, matice, 2 klíče"
+  ],
+  [
+   "Klíče v balení",
+   "2 ks"
+  ]
+ ],
+ "notes": "Fotka -4 je duplikát fotky -2, vynechána."
+}

@@ -1,0 +1,47 @@
+{
+ "code": "110017",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Držák opěrného kolečka AL-KO 60 mm se sklopnou kličkou",
+ "brand": "W trailers",
+ "category_id": "14893",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 60mm",
+ "price": 721,
+ "ean": "4003718029444",
+ "manufacturer_code": "249859",
+ "weight_kg": "",
+ "images": [
+  "images/110017/drzak-operneho-kolecka-60-mm-sklopna-klicka-al-ko-1.jpg",
+  "images/110017/drzak-operneho-kolecka-60-mm-sklopna-klicka-al-ko-2.jpg",
+  "images/110017/drzak-operneho-kolecka-60-mm-sklopna-klicka-al-ko-3.jpg",
+  "images/110017/drzak-operneho-kolecka-60-mm-sklopna-klicka-al-ko-4.jpg"
+ ],
+ "description_html": "<h3>Klema AL-KO pro trubku 60 mm</h3><ul><li>pro opěrná kolečka s průměrem trubky <strong>60 mm</strong></li><li>klička s robustním kloubem – dá se sklopit a ovládat i v těsném prostoru, kam se klasická klička nevejde</li><li>max. statické zatížení 500 kg</li><li>pozinkované ocelové provedení</li><li>kompatibilní s AL-KO ETI 807110, 807111 a 807068</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "249859"
+  ],
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Pro průměr trubky",
+   "60 mm"
+  ],
+  [
+   "Klička",
+   "sklopná, s kloubem"
+  ],
+  [
+   "Materiál",
+   "ocel, pozink"
+  ],
+  [
+   "Max. statické zatížení",
+   "500 kg"
+  ]
+ ],
+ "notes": "Materiál (pozinkovaná ocel) odvozen z fotek."
+}

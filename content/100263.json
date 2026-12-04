@@ -1,0 +1,40 @@
+{
+ "code": "100263",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Pojistka uzávěru bočnic (karháku) na plastové šňůře",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 48,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/100263/pojistka-uzaveru-bocnic-karhaku-na-plastove-snure-1.jpg"
+ ],
+ "description_html": "<p>Drobná, ale užitečná pojistka, která zabrání samovolnému uvolnění uzávěru bočnic (karháku) otřesy za jízdy. Háček se zasune do zajišťovacího otvoru uzávěru a díky měkké plastové šňůře zůstane pojistka vždy u přívěsu.</p><ul><li>délka šňůry 180 mm</li><li>háček z pozinkovaného drátu o průměru 3 mm</li></ul>",
+ "params": [
+  [
+   "Typ",
+   "pojistka uzávěru bočnic"
+  ],
+  [
+   "Materiál",
+   "pozinkovaný drát, plastová šňůra"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Délka",
+   "180 mm"
+  ],
+  [
+   "Průměr drátu háčku",
+   "3 mm"
+  ]
+ ],
+ "notes": "Kód 101036 u dodavatele vypadá jako jiné objednací číslo dodavatele, ne kód výrobce – nepoužit."
+}

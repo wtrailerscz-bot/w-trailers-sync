@@ -1,0 +1,77 @@
+{
+ "code": "101749",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový ALR 100-25, 2500/350 mm (2950 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 6820,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "20",
+ "images": [
+  "images/101749/vapp-alr-100-25-najezd-hlinikovy-2500-350-mm-2950-kg-na-par-1.jpg",
+  "images/101749/vapp-alr-100-25-najezd-hlinikovy-2500-350-mm-2950-kg-na-par-2.jpg"
+ ],
+ "description_html": "<p>Rovný hliníkový nájezd <strong>ALR 100-25</strong> o délce 2500 mm a šířce 350 mm. Lehká hliníková konstrukce s profilem vysokým 100 mm nese až <strong>2950 kg na pár</strong> (1475 kg na kus), přitom jeden nájezd váží jen 20 kg.</p><p>Nosnost páru podle rozvoru nakládaného vozidla:</p><ul><li>rozvor 1000 mm – 2600 kg na pár</li><li>rozvor 1500 mm – 2950 kg na pár</li><li>rozvor 2000 mm – 2950 kg na pár</li></ul><p>Uvedené hodnoty platí pro dvounápravová kolová vozidla. Pro pásová vozidla nebo kolová s rozvorem pod 1000 mm volte nájezdy s dvojnásobnou nosností, jinak hrozí místní přetížení a poškození. Nájezdy nejsou určené pro vozidla s kovovými koly nebo kovovými pásy. Silně znečištěné pneumatiky (kamínky ve vzorku) mohou poškodit povrch nájezdu.</p><p><strong>Cena je uvedena za 1 kus.</strong> Pro nakládání potřebujete pár – objednejte 2 ks.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "ALR 100-25"
+  ],
+  [
+   "Celková délka",
+   "2500 mm"
+  ],
+  [
+   "Šířka",
+   "350 mm"
+  ],
+  [
+   "Užitná šířka",
+   "294 mm"
+  ],
+  [
+   "Užitná délka",
+   "2340 mm"
+  ],
+  [
+   "Výška profilu",
+   "100 mm"
+  ],
+  [
+   "Délka založení",
+   "160 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "2950 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "1475 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "600–750 mm"
+  ],
+  [
+   "Hmotnost",
+   "20 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Nesoulad užitné šířky: tabulka 330 mm, nákres 294 mm – použito 294 mm podle nákresu. Založení: tabulka 160 mm, obecný text dodavatele „cca 130 mm“ – použita tabulka. Interní kód RA.100X25 NB nepoužit. Druhá fotka je nákres (není označena -rozmery)."
+}

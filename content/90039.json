@@ -1,0 +1,56 @@
+{
+ "code": "90039",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Lanovod brzdový KNOTT nerez 1530/1740 mm, závit M8",
+ "brand": "W trailers",
+ "category_id": "15001",
+ "category_path": "Náhradní díly > Díly pro nápravy > Lanovody",
+ "price": 501,
+ "ean": "",
+ "manufacturer_code": "37086.17",
+ "weight_kg": "",
+ "images": [
+  "images/90039/lanovod-brzdovy-knott-nerez-1530-1740-mm-zavit-m8-1.jpg"
+ ],
+ "description_html": "<p>Originální brzdový lanovod KNOTT s <strong>nerezovým lankem</strong>, teflonovou kluznou vložkou a tukovými zátkami. Chodí velmi lehce a nekoroduje, proto se hodí do náročného provozu, na lodní přívěsy i na přívěsy, které dlouho stojí a lanka by jinak rezavěla od zkondenzované vlhkosti. Pozor na neoriginální napodobeniny v podobné modré bužírce – nemají nerezové lanko a mají jinou konstrukci.</p><h3>Rozměry a zakončení</h3><ul><li>délka bovdenu 1530 mm, délka lana 1740 mm</li><li>u vahadla <strong>závit M8</strong> – lze použít i u starších vahadel bez průřezu pro rychlomontážní lana a závitem jemně dorovnat délku, když se mění jen jedno lano</li><li>pro zajištění ve vahadle je potřeba kulová matice M8 a samojistná kontramatice M8 (nejsou součástí, prodávají se zvlášť)</li><li>u kolové jednotky zátisk, který se zavléká do spojky lanovod – rozpěrka (je součástí brzdové jednotky)</li><li>nátrubek na vyústění kolové jednotky: vnější ø 22 mm, vnitřní ø 18,5 mm</li></ul><p>Pro nápravy KNOTT GB/VGB do 1800 kg (GB8 až GB18, VGB8 až VGB18) a kolové jednotky KNOTT 16-1365, 16-1369/1 (160×35), 20-2425/1, 20-2426/1 (200×50), 20-4320 (200×35), 20.32-1647 (203,2×40), 25-2025 a 25-2026 (250×40).</p><p>U tandemových přívěsů KNOTT doporučuje asymetrické zapojení (přední a zadní náprava na opačných stranách vahadla), přípustné je i symetrické.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "37086.17"
+  ],
+  [
+   "Zakončení u vahadla",
+   "závit M8"
+  ],
+  [
+   "Délka bovdenu",
+   "1530 mm"
+  ],
+  [
+   "Délka lana",
+   "1740 mm"
+  ],
+  [
+   "Koncovka u kolové jednotky",
+   "zátisk, nátrubek ø 22/18,5 mm"
+  ],
+  [
+   "Nápravy",
+   "KNOTT GB/VGB do 1800 kg"
+  ],
+  [
+   "Provedení",
+   "nerezové lanko, teflonová vložka"
+  ],
+  [
+   "Kolové jednotky",
+   "KNOTT 16-1365, 16-1369/1, 20-2425/1, 20-2426/1, 20-4320, 20.32-1647, 25-2025, 25-2026"
+  ]
+ ],
+ "notes": "Fotky -2 až -4 jsou duplikáty fotky -1 (stejný zdroj), vynechány. Z popisu vynechána tabulka doporučených délek lanovodů pro přívěsy dodavatele."
+}

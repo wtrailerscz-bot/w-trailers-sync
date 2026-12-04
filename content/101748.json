@@ -1,0 +1,73 @@
+{
+ "code": "101748",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový ALR 087-24, 2400/350 mm (3380 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 7161,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "21",
+ "images": [
+  "images/101748/vapp-alr-087-24-najezd-hlinikovy-2400-350-mm-3380-kg-na-par-1.jpg",
+  "images/101748/vapp-alr-087-24-najezd-hlinikovy-2400-350-mm-3380-kg-na-par-2.jpg"
+ ],
+ "description_html": "<p>Pevný hliníkový nájezd ALR 087-24 s vysokým profilem 87 mm pro těžší náklad. Pár unese <strong>až 3380 kg</strong>, přičemž sám nájezd má jen 21 kg.</p><ul><li>celková délka 2400 mm, šířka 350 mm</li><li>užitná délka 2240 mm, užitná šířka 290 mm</li><li>délka založení 160 mm</li></ul><p><strong>Nosnost páru podle rozvoru:</strong> 1000 mm – 3000 kg; 1500 mm – 3380 kg; 2000 mm – 3380 kg. Platí pro dvounápravová kolová vozidla – pro pásy nebo rozvor kratší než 1000 mm zvolte dvojnásobnou nosnost. Nájezdy nejsou určené pro vozidla s kovovými koly nebo kovovými pásy.</p><p><strong>Cena je uvedena za 1 kus.</strong> Pro nakládání potřebujete pár – objednejte 2 ks.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "ALR 087-24"
+  ],
+  [
+   "Celková délka",
+   "2400 mm"
+  ],
+  [
+   "Šířka",
+   "350 mm"
+  ],
+  [
+   "Užitná šířka",
+   "290 mm"
+  ],
+  [
+   "Užitná délka",
+   "2240 mm"
+  ],
+  [
+   "Výška profilu",
+   "87 mm"
+  ],
+  [
+   "Délka založení",
+   "160 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "3380 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "1690 kg"
+  ],
+  [
+   "Hmotnost",
+   "21 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Nesoulad užitné šířky: tabulka 330 mm, nákres 290 mm – použito 290 mm podle nákresu. Založení: tabulka 160 mm, obecný text dodavatele „cca 130 mm“ – použita tabulka. Interní kód RA.87X24 NB nepoužit. Druhá fotka je nákres (není označena -rozmery). Výška nakládání u dodavatele chybí (nákres ukazuje cca 671 mm při 16,7°), parametr vynechán."
+}

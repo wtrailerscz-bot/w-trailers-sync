@@ -1,0 +1,77 @@
+{
+ "code": "101744",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový ALR 075-20, 2000/300 mm (4450 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 5197,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "13",
+ "images": [
+  "images/101744/vapp-alr-075-20-najezd-hlinikovy-2000-300-mm-4450-kg-na-par-1.jpg",
+  "images/101744/vapp-alr-075-20-najezd-hlinikovy-2000-300-mm-4450-kg-na-par-2.jpg"
+ ],
+ "description_html": "<h3>ALR 075-20 – 2000 × 300 mm, 4450 kg na pár</h3><ul><li>užitná plocha 1800 × 240 mm, výška profilu 75 mm</li><li>délka založení 200 mm</li><li>vhodný pro nakládání do výšky 450–600 mm</li><li>hmotnost 13 kg</li></ul><p>Nosnost páru se mění s rozvorem vozidla: 1000 mm → 4450 kg, 1500 mm → 4450 kg, 2000 mm → 4450 kg. Hodnoty jsou pro kolová vozidla se dvěma nápravami; u pásových strojů nebo krátkého rozvoru (pod 1000 mm) doporučujeme dvojnásobnou rezervu nosnosti. Nájezdy nejsou určené pro vozidla s kovovými koly nebo kovovými pásy.</p><p><strong>Cena je uvedena za 1 kus.</strong> Pro nakládání potřebujete pár – objednejte 2 ks.</p><p>Rozměry se mohou lišit o ±5 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "ALR 075-20"
+  ],
+  [
+   "Celková délka",
+   "2000 mm"
+  ],
+  [
+   "Šířka",
+   "300 mm"
+  ],
+  [
+   "Užitná šířka",
+   "240 mm"
+  ],
+  [
+   "Užitná délka",
+   "1800 mm"
+  ],
+  [
+   "Výška profilu",
+   "75 mm"
+  ],
+  [
+   "Délka založení",
+   "200 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "4450 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "2225 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "450–600 mm"
+  ],
+  [
+   "Hmotnost",
+   "13 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Nesoulad užitné šířky: tabulka 280 mm, nákres 240 mm – použito 240 mm podle nákresu. Založení: tabulka 200 mm, obecný text dodavatele „cca 130 mm“ – použita tabulka. Interní kód RA.75X20 NB nepoužit. Druhá fotka je nákres (není označena -rozmery)."
+}

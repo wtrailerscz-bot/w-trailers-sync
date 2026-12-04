@@ -1,0 +1,70 @@
+{
+ "code": "101980",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd skládací hliníkový MRP-01, 2130/230 mm (680 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 2490,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "6",
+ "images": [
+  "images/101980/najezd-skladaci-vapp-mrp-01-hlinikovy-2130-230-mm-680-kg-na-par-1.jpg",
+  "images/101980/najezd-skladaci-vapp-mrp-01-hlinikovy-2130-230-mm-680-kg-na-par-2.jpg",
+  "images/101980/najezd-skladaci-vapp-mrp-01-hlinikovy-2130-230-mm-680-kg-na-par-3.jpg"
+ ],
+ "description_html": "<p>Skládací hliníkový nájezd MRP-01 je univerzální pomocník pro nakládání motocyklů, zahradních vozíků a koleček. V páru zvládne i sekačky, čtyřkolky a podobné stroje – <strong>nosnost 340 kg na kus, 680 kg na pár</strong>.</p><ul><li>délka 2130 mm, šířka 250 mm, prohnutý tvar</li><li>váží jen 6 kg</li><li>panty uprostřed – po složení měří 1150 × 250 mm, výška 150 mm</li><li>pogumované přesahy šetří ložnou plochu</li></ul><p><strong>Cena je uvedena za 1 kus.</strong> Pro nakládání potřebujete pár – objednejte 2 ks.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "MRP-01"
+  ],
+  [
+   "Celková délka",
+   "2130 mm"
+  ],
+  [
+   "Šířka",
+   "250 mm"
+  ],
+  [
+   "Užitná šířka",
+   "230 mm"
+  ],
+  [
+   "Užitná délka",
+   "2130 mm"
+  ],
+  [
+   "Výška profilu",
+   "52 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "680 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "340 kg"
+  ],
+  [
+   "Hmotnost",
+   "6 kg"
+  ],
+  [
+   "Provedení",
+   "prohnutý, skládací"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Interní kód dodavatele nepoužit."
+}

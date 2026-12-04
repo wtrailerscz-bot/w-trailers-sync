@@ -1,0 +1,75 @@
+{
+ "code": "102072",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový NH-420, rovný 2000 mm (400 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 1641,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "4.6",
+ "images": [
+  "images/102072/najezd-hlinikovy-vapp-nh-420-rovny-2000-mm-400-kg-na-par-1.jpg",
+  "images/102072/najezd-hlinikovy-vapp-nh-420-rovny-2000-mm-400-kg-na-par-2.jpg",
+  "images/102072/najezd-hlinikovy-vapp-nh-420-rovny-2000-mm-400-kg-na-par-3.jpg",
+  "images/102072/najezd-hlinikovy-vapp-nh-420-rovny-2000-mm-400-kg-na-par-4.jpg"
+ ],
+ "description_html": "<h3>Rovný hliníkový nájezd NH-420 – 2000 mm</h3><ul><li>užitná délka 1895 mm, šířka 200 mm, profil 50 mm</li><li>hmotnost 4,6 kg – snadno se přenáší</li><li>nosnost 400 kg na pár (200 kg na kus) pro kolová zařízení s rozvorem min. 1200 mm</li><li>doporučená výška hrany 40–50 cm</li></ul><p>Protiskluzový povrch tvoří perforace s výraznými prolisy, zdvojený přesah pro založení vydrží i časté používání. Vhodný pro kola s pneumatikami nebo gumovými obručemi; kovové pásy a tvrdá kola nejsou vhodné. U pásových strojů počítejte s dvojnásobnou rezervou nosnosti. Přesah zakládejte vždy celou délkou, na nezpevněném povrchu nájezd zajistěte šroubem proti posunutí.</p><p><strong>Cena je uvedena za 1 kus.</strong> Pro nakládání potřebujete pár – objednejte 2 ks.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "NH-420"
+  ],
+  [
+   "Celková délka",
+   "2000 mm"
+  ],
+  [
+   "Šířka",
+   "200 mm"
+  ],
+  [
+   "Užitná šířka",
+   "200 mm"
+  ],
+  [
+   "Užitná délka",
+   "1895 mm"
+  ],
+  [
+   "Výška profilu",
+   "50 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "400 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "200 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "400–500 mm"
+  ],
+  [
+   "Hmotnost",
+   "4,6 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Na detailní fotce -3 je štítek s nápisem VAPP – u výrobku VAPP ponecháno, případně fotku vyřaďte. Interní kód dodavatele nepoužit."
+}

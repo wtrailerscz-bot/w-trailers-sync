@@ -1,0 +1,45 @@
+{
+ "code": "100104",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Lanko pojistné KNOTT 1700 mm s vidlicí",
+ "brand": "W trailers",
+ "category_id": "15016",
+ "category_path": "Náhradní díly > Pojistná lanka",
+ "price": 306,
+ "ean": "",
+ "manufacturer_code": "203202.003",
+ "weight_kg": "",
+ "images": [
+  "images/100104/lanko-pojistne-knott-1700-mm-s-vidlici-1.jpg",
+  "images/100104/lanko-pojistne-knott-1700-mm-s-vidlici-rozmery.jpg"
+ ],
+ "description_html": "<p>Originální pojistné (odtrhové) lanko <strong>KNOTT o délce 1700 mm</strong> pro nájezdové brzdy výškově stavitelných ojí KNOTT. Na straně brzdy je zakončené <strong>vidlicí</strong>, která se nasadí na páku ruční brzdy, zajistí čepem a pojistí závlačkou. Na druhém konci je karabina.</p><p>Za jízdy musí být karabina zaháknutá v oku na tažném zařízení (nebo těsně vedle něj). Kdyby se přívěs za jízdy od auta odpojil, lanko přitáhne páku ruční brzdy, přívěs zabrzdí a teprve potom se přetrhne nebo se karabina rozevře – utržený přívěs tak nezůstane viset na voze.</p><p><strong>Upozornění:</strong> lanko neslouží k jištění ani tažení nebrzděných přívěsů. Je dimenzované jen na sílu potřebnou k zatažení ruční brzdy a pak se záměrně přetrhne.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "203202.003"
+  ],
+  [
+   "Délka",
+   "1700 mm"
+  ],
+  [
+   "Zakončení u brzdy",
+   "vidlice s čepem a závlačkou"
+  ],
+  [
+   "Zakončení u vozidla",
+   "karabina"
+  ],
+  [
+   "Určeno pro",
+   "nájezdové brzdy KNOTT výškově stavitelných ojí"
+  ]
+ ],
+ "notes": "Popis dodavatele míchá provedení s kroužkem a s vidlicí – podle názvu, fotek i nákresu jde o provedení s vidlicí. Fotka -2 byla duplikát fotky -1, vynechána."
+}

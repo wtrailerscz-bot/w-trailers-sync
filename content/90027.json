@@ -1,0 +1,44 @@
+{
+ "code": "90027",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Lanko pojistné KNOTT 1055 mm s kroužkem",
+ "brand": "W trailers",
+ "category_id": "15016",
+ "category_path": "Náhradní díly > Pojistná lanka",
+ "price": 197,
+ "ean": "",
+ "manufacturer_code": "56000194",
+ "weight_kg": "",
+ "images": [
+  "images/90027/lanko-pojistne-knott-1055-mm-s-krouzkem-1.jpg"
+ ],
+ "description_html": "<h3>Odtrhové lanko pro starší brzdy KNOTT</h3><ul><li>délka <strong>1055 mm</strong></li><li>na straně brzdy kroužek, který se navlékne do otvoru v páce ruční brzdy (podobně jako kroužek na klíče)</li><li>na straně vozidla karabina k zaháknutí do oka u tažného zařízení</li><li>pro starší nájezdové brzdy KNOTT na V-ojích (KF 7,5 až KFG 35)</li></ul><p>Při nechtěném odpojení přívěsu lanko zatáhne ruční brzdu a následně se přetrhne. Není určeno pro jištění nebrzděných přívěsů. Novější brzdy KNOTT používají lanko s vidlicí a čepem.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "56000194"
+  ],
+  [
+   "Délka",
+   "1055 mm"
+  ],
+  [
+   "Zakončení u brzdy",
+   "kroužek"
+  ],
+  [
+   "Zakončení u vozidla",
+   "karabina"
+  ],
+  [
+   "Určeno pro",
+   "starší nájezdové brzdy KNOTT pro V-oje (KF 7,5 až KFG 35)"
+  ]
+ ],
+ "notes": "Fotka -2 je duplikát fotky -1 (stejný zdroj), vynechána – produkt má jen 1 fotku."
+}

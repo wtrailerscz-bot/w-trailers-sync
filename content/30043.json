@@ -1,0 +1,47 @@
+{
+ "code": "30043",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Klín šroubovací dorazový na ložnou plochu",
+ "brand": "VAPP",
+ "category_id": "15040",
+ "category_path": "Náhradní díly > Klíny a držáky",
+ "price": 662,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/30043/klin-sroubovaci-vapp-pa-pav-pal-palv-1.jpg",
+  "images/30043/klin-sroubovaci-vapp-pa-pav-pal-palv-2.jpg",
+  "images/30043/klin-sroubovaci-vapp-pa-pav-pal-palv-3.jpg",
+  "images/30043/klin-sroubovaci-vapp-pa-pav-pal-palv-4.jpg"
+ ],
+ "description_html": "<p>Ocelový dorazový klín, který se <strong>přišroubuje na ložnou plochu</strong> a slouží jako pevná zarážka pro kola nakládaného vozidla. Jde o díl pro starší přívěsy vyrobené přibližně před rokem 2000; novější přívěsy mají místo něj rychloupínací klíny.</p><p>Základna klínu měří 306 × 172 mm, výška je 109 mm. Povrch je žárově pozinkovaný.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Typ",
+   "dorazový klín, šroubovací"
+  ],
+  [
+   "Montáž",
+   "přišroubování na ložnou plochu"
+  ],
+  [
+   "Rozměry základny",
+   "306 × 172 mm"
+  ],
+  [
+   "Výška",
+   "109 mm"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Dodavatel uvádí kompatibilitu jen s konkrétními modely svých přívěsů (vyrobených cca před r. 2000) – modely vynechány, v popisu jen obecně. Interní kód VAPP30043 nepoužit. Pozink odvozen z fotek."
+}

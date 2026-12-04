@@ -1,0 +1,38 @@
+{
+ "code": "102189",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Ložisko kuželíkové FBJ 30206 (62 × 30 × 17,25 mm)",
+ "brand": "W trailers",
+ "category_id": "15004",
+ "category_path": "Náhradní díly > Díly pro nápravy > Ložiska",
+ "price": 195,
+ "ean": "",
+ "manufacturer_code": "30206",
+ "weight_kg": "",
+ "images": [
+  "images/102189/lozisko-kuzel-fbj-30206-62x30-h17-25-1.jpg",
+  "images/102189/lozisko-kuzel-fbj-30206-62x30-h17-25-2.jpg",
+  "images/102189/lozisko-kuzel-fbj-30206-62x30-h17-25-rozmery.jpg"
+ ],
+ "description_html": "<p>Jednořadé <strong>kuželíkové ložisko FBJ 30206</strong> v běžném provedení. Hodí se jako náhrada do nábojů a brzdových bubnů přívěsů, kde se používá ložisko tohoto rozměru.</p><ul><li>vnější průměr 62 mm, vnitřní průměr 30 mm</li><li>celková šířka 17,25 mm (vnější kroužek 14 mm, vnitřní kroužek 17,5 mm)</li><li>značení na ložisku: 30206</li><li>standardní odolnost vůči vodě</li></ul>",
+ "params": [
+  [
+   "Typ ložiska",
+   "kuželíkové 30206"
+  ],
+  [
+   "Rozměry (D × d × H)",
+   "62 × 30 × 17,25 mm"
+  ],
+  [
+   "Výrobce",
+   "FBJ"
+  ],
+  [
+   "Kód výrobce",
+   "30206"
+  ]
+ ],
+ "notes": "Kód dodavatele 073020602 je interní, jako kód výrobce použito označení ložiska 30206. Dodavatel nemá popis, text sestaven z parametrů."
+}

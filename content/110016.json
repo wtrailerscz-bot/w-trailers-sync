@@ -1,0 +1,48 @@
+{
+ "code": "110016",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Držák opěrného kolečka AL-KO 48 mm se sklopnou kličkou",
+ "brand": "W trailers",
+ "category_id": "14890",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 48mm",
+ "price": 659,
+ "ean": "4003718027198",
+ "manufacturer_code": "249804",
+ "weight_kg": "",
+ "images": [
+  "images/110016/drzak-operneho-kolecka-48-mm-sklopna-klicka-al-ko-1.jpg"
+ ],
+ "description_html": "<p>Držák (klema) AL-KO pro opěrná kolečka a opěrné nohy s trubkou o průměru <strong>48 mm</strong>. Litinová základna má otvory rozmístěné tak, že držák lze přišroubovat dvěma, třemi nebo čtyřmi šrouby M10 – podle toho, kolik místa na oji je.</p><p>Sklopná (překlápěcí) klička umožní držák pevně dotáhnout i tam, kde se běžná klička neotočí. Maximální statické zatížení je <strong>300 kg</strong>. Kompatibilní s AL-KO ETI 807110, 807111, 811028 a 807068.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "249804"
+  ],
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Pro průměr trubky",
+   "48 mm"
+  ],
+  [
+   "Montáž",
+   "2, 3 nebo 4 šrouby M10"
+  ],
+  [
+   "Klička",
+   "sklopná"
+  ],
+  [
+   "Materiál základny",
+   "litina"
+  ],
+  [
+   "Max. statické zatížení",
+   "300 kg"
+  ]
+ ],
+ "notes": "Jediná fotka je technický nákres, skutečné foto chybí."
+}
