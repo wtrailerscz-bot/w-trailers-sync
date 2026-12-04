@@ -1,0 +1,88 @@
+{
+ "code": "100319",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna doplňková obrysová LED WAS W49/241P, 12–24 V, pravá, 135 mm",
+ "brand": "W trailers",
+ "category_id": "14980",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+ "price": 427,
+ "ean": "",
+ "manufacturer_code": "241P",
+ "weight_kg": "",
+ "images": [
+  "images/100319/svitilna-doplnkova-obrysova-led-was-w49-241p-12-24v-prava-135-mm-3.jpg"
+ ],
+ "description_html": "<p>Pravá tříbarevná obrysová svítilna WAS W49 na pružné gumové noze. Jedno těleso nahrazuje <strong>přední, boční i zadní obrysové světlo</strong> – hodí se na přívěsy, nákladní auta i zemědělské stroje.</p><ul><li>úsporné LED, automaticky pro 12 V i 24 V, spotřeba 1,2 W (při 12 V)</li><li>krytí IP66/IP68 – odolná proti vodě i prachu</li><li>montáž gumovou nohou, rozteč otvorů 79 mm</li><li>rozměry 135 × 114 × 37 mm</li><li>homologace E20 91R 000867</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "241P"
+  ],
+  [
+   "Funkce",
+   "přední, boční a zadní obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "135 × 114 × 37 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "79 mm"
+  ],
+  [
+   "Uchycení",
+   "gumová noha"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 91R 000867"
+  ],
+  [
+   "Spotřeba",
+   "1,2 W (12 V)"
+  ],
+  [
+   "Krytí",
+   "IP66/IP68"
+  ],
+  [
+   "Materiál",
+   "pryž, plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Použita jen fotka -3. Vynechány: -4 (pod produktem zbytky opakovaného vodoznaku VAPP), -2 (duplikát -1) a -1 (podle orientace ramene spíš levá varianta). Krytí IP66/68 převzato z popisu dodavatele."
+}

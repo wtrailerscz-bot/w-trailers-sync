@@ -1,0 +1,33 @@
+{
+ "code": "110081",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Šroub M10×47 s plastovou růžicí",
+ "brand": "W trailers",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 79,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/110081/sroub-m10x47-s-plastovou-ruzici-2.jpg",
+  "images/110081/sroub-m10x47-s-plastovou-ruzici-3.jpg"
+ ],
+ "description_html": "<p>Šroub s ergonomickou plastovou růžicí Ø 50 mm pro upevnění nájezdu na motocyklových přívěsech. Růžici pohodlně uchopíte a šroub utáhnete bez nářadí.</p><p>Závit M10 má délku 47 mm, šroub je z pozinkované oceli. Na přívěsu se používá v zadní poloze – vpředu je delší šroub M10×67.</p>",
+ "params": [
+  [
+   "Provedení",
+   "hlava – plastová růžice Ø 50 mm"
+  ],
+  [
+   "Závit",
+   "M10 × 47 mm"
+  ],
+  [
+   "Materiál",
+   "ocel, pozink; růžice plast"
+  ]
+ ],
+ "notes": "Fotka „-rozmery“ (ve skutečnosti foto s vylisovaným logem VAPP na růžici) vynechána. Rozměrový nákres je fotka -3 (dána na konec). Kód výrobce je interní kód dodavatele – nepoužit. Kategorie Hliníkové nájezdy zvolena jako nejbližší (příslušenství nájezdů)."
+}

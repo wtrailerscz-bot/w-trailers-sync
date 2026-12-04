@@ -1,0 +1,36 @@
+{
+ "code": "30120",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Zavěšení nájezdů šroubovací 410 mm",
+ "brand": "VAPP",
+ "category_id": "14929",
+ "category_path": "Náhradní díly > Nájezdy > Ocelové nájezdy",
+ "price": 247,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/30120/zaveseni-najezdu-vapp-sroubovaci-410-mm-1.jpg"
+ ],
+ "description_html": "<p>Šroubovací lišta pro zavěšení nájezdů o délce <strong>410 mm</strong>. Přišroubuje se k rámu nebo bočnici přívěsu a nájezdy se do ní zavěšují při nakládání. Pozinkovaný ocelový profil s montážními otvory. Výrobce: VAPP.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Typ",
+   "zavěšení nájezdů, šroubovací"
+  ],
+  [
+   "Délka",
+   "410 mm"
+  ],
+  [
+   "Materiál",
+   "ocel, pozink"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Dodavatel nemá popis – text sestaven z názvu a fotky (materiál pozink odhadnut z fotky). Interní kód VAPP30120 nepoužit."
+}

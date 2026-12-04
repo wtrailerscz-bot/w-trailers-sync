@@ -1,0 +1,41 @@
+{
+ "code": "110428",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Šroub M10×67 s plastovou růžicí k uchycení nájezdu",
+ "brand": "W trailers",
+ "category_id": "14929",
+ "category_path": "Náhradní díly > Nájezdy > Ocelové nájezdy",
+ "price": 79,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/110428/sroub-m10x67-s-plastovou-ruzici-2.jpg",
+  "images/110428/sroub-m10x67-s-plastovou-ruzici-3.jpg"
+ ],
+ "description_html": "<p>Pozinkovaný šroub se závitem <strong>M10 o délce 67 mm</strong> a plastovou růžicí slouží k upevnění nájezdu na přívěsu pro přepravu motocyklů. Růžice o průměru 50 mm se dobře drží v ruce, takže šroub utáhnete i povolíte bez nářadí.</p><ul><li>závit M10, délka 67 mm</li><li>plastová růžice ø 50 mm, výška hlavy 35 mm</li><li>ocel s povrchovou úpravou pozink</li></ul><p>Na nájezdu se obvykle používají dva šrouby různé délky – tento delší patří dopředu, vzadu se používá kratší šroub M10×47.</p>",
+ "params": [
+  [
+   "Typ",
+   "šroub s plastovou růžicí"
+  ],
+  [
+   "Závit",
+   "M10"
+  ],
+  [
+   "Délka závitu",
+   "67 mm"
+  ],
+  [
+   "Průměr růžice",
+   "50 mm"
+  ],
+  [
+   "Materiál",
+   "ocel, pozink"
+  ]
+ ],
+ "notes": "Fotka -rozmery ve skutečnosti není nákres, ale detail růžice s vylisovaným nápisem VAPP (a jiným tvarem růžice) – vynechána. Nákres s rozměry je fotka -3. Kód VAPP110428 je interní, nepoužit. Zmínka o konkrétních přívěsech dodavatele vynechána."
+}

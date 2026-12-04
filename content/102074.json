@@ -1,0 +1,75 @@
+{
+ "code": "102074",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový NH-1020, rovný 2000 mm (1000 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 3134,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "7.3",
+ "images": [
+  "images/102074/najezd-hlinikovy-vapp-nh-1020-rovny-2000-mm-1000-kg-na-par-1.jpg",
+  "images/102074/najezd-hlinikovy-vapp-nh-1020-rovny-2000-mm-1000-kg-na-par-2.jpg",
+  "images/102074/najezd-hlinikovy-vapp-nh-1020-rovny-2000-mm-1000-kg-na-par-3.jpg",
+  "images/102074/najezd-hlinikovy-vapp-nh-1020-rovny-2000-mm-1000-kg-na-par-4.jpg"
+ ],
+ "description_html": "<p><strong>Cena platí za jeden kus</strong>, pro nakládání po dvou nájezdech objednejte 2 ks.</p><p>Rovný hliníkový nájezd NH-1020 usnadní nakládku zboží, vozíků i menší mechanizace. Při délce 2 m a šířce 260 mm váží jen 7,3 kg. Nosnost 1000 kg na pár platí pro kolová zařízení s rozvorem alespoň 1200 mm; pro pásové stroje volte nosnost dvojnásobnou, než je hmotnost stroje včetně obsluhy.</p><ul><li>výška profilu 60 mm, užitná délka 1895 mm</li><li>vhodná výška nájezdové hrany 40–50 cm</li><li>protiskluzový perforovaný povrch, zesílený přesah pro založení</li><li>jen pro kola s pneumatikou nebo gumovou obručí</li></ul><p>Pokud vaše stroje mají malou světlost, zvolte raději prohnuté provedení NHP.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "NH-1020"
+  ],
+  [
+   "Celková délka",
+   "2000 mm"
+  ],
+  [
+   "Šířka",
+   "260 mm"
+  ],
+  [
+   "Užitná šířka",
+   "260 mm"
+  ],
+  [
+   "Užitná délka",
+   "1895 mm"
+  ],
+  [
+   "Výška profilu",
+   "60 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "1000 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "500 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "400–500 mm"
+  ],
+  [
+   "Hmotnost",
+   "7,3 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Na detailní fotce -3 je štítek s nápisem VAPP – u výrobku VAPP ponecháno, případně fotku vyřaďte. Interní kód dodavatele nepoužit."
+}

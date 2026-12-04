@@ -1,0 +1,75 @@
+{
+ "code": "102076",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový NH-1025, rovný 2500 mm (1000 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 3544,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "9.8",
+ "images": [
+  "images/102076/najezd-hlinikovy-vapp-nh-1025-rovny-2500-mm-1000-kg-na-par-1.jpg",
+  "images/102076/najezd-hlinikovy-vapp-nh-1025-rovny-2500-mm-1000-kg-na-par-2.jpg",
+  "images/102076/najezd-hlinikovy-vapp-nh-1025-rovny-2500-mm-1000-kg-na-par-3.jpg",
+  "images/102076/najezd-hlinikovy-vapp-nh-1025-rovny-2500-mm-1000-kg-na-par-4.jpg"
+ ],
+ "description_html": "<h3>Delší rovný nájezd na vyšší ložné plochy</h3><p>NH-1025 měří 2,5 m, a proto je vhodný pro nakládání do výšky <strong>50–60 cm</strong>. Profil 75 mm a šířka 260 mm unesou 1000 kg na pár (500 kg na kus) při rozvoru min. 1200 mm.</p><ul><li>hmotnost jen 9,8 kg</li><li>užitná délka 2395 mm</li><li>perforovaný protiskluzový povrch</li><li>pro pásové stroje počítejte s dvojnásobnou rezervou nosnosti</li><li>nevhodný pro kovová a tvrdá plastová kola</li></ul><p>Cena je za 1 kus, pár = 2 ks.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "NH-1025"
+  ],
+  [
+   "Celková délka",
+   "2500 mm"
+  ],
+  [
+   "Šířka",
+   "260 mm"
+  ],
+  [
+   "Užitná šířka",
+   "260 mm"
+  ],
+  [
+   "Užitná délka",
+   "2395 mm"
+  ],
+  [
+   "Výška profilu",
+   "75 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "1000 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "500 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "500–600 mm"
+  ],
+  [
+   "Hmotnost",
+   "9,8 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Na detailní fotce -3 je štítek s nápisem VAPP – u výrobku VAPP ponecháno, případně fotku vyřaďte. Interní kód dodavatele nepoužit."
+}

@@ -1,0 +1,83 @@
+{
+ "code": "100343",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová LED WAS W64 s odrazkou, 12–24 V, QS150",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 240,
+ "ean": "",
+ "manufacturer_code": "306PJ",
+ "weight_kg": "",
+ "images": [
+  "images/100343/svitilna-predni-obrysova-led-was-w64-12-24v-s-odrazkou-qs150-1.jpg",
+  "images/100343/svitilna-predni-obrysova-led-was-w64-12-24v-s-odrazkou-qs150-2.jpg",
+  "images/100343/svitilna-predni-obrysova-led-was-w64-12-24v-s-odrazkou-qs150-3.jpg",
+  "images/100343/svitilna-predni-obrysova-led-was-w64-12-24v-s-odrazkou-qs150-4.jpg"
+ ],
+ "description_html": "<h3>Obrysovka s odrazkou, montáž bez spojování vodičů</h3><p>Bílá přední LED svítilna WAS W64 má <strong>integrovanou odrazku</strong>, takže při jejím použití odpadá montáž samostatných předních bílých odrazek. Napětí 12 V nebo 24 V rozpozná automaticky.</p><p>Kabel je zakončený konektorem QS150, který se jednoduše zacvakne do plochého kabelu 2 × 1,5 mm² pro koncovky SNAP-IN; protikus je přibalen. Na koncovce patří k pinu „+“ hnědý (příp. černý) vodič, k „−“ modrý (příp. bílý).</p><ul><li>rozměry 102 × 46 × 18 mm</li><li>2× otvor Ø 5 mm, rozteč 85 mm</li><li>homologace E20 7R 021034</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "306PJ"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel s konektorem QS150 (protikus SNAP-IN v balení)"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "102 × 46 × 18 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "85 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 5 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 7R 021034"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": ""
+}

@@ -1,0 +1,86 @@
+{
+ "code": "100042",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová Jokon/AJ.BA PLR 1007 s odrazkou",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 162,
+ "ean": "",
+ "manufacturer_code": "11.1007.001",
+ "weight_kg": "",
+ "images": [
+  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-1.jpg",
+  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-2.jpg",
+  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-3.jpg"
+ ],
+ "description_html": "<p>Bílá přední obrysová svítilna Jokon PLR 1007 s <strong>integrovanou odrazkou</strong>, takže na čelo přívěsu už není nutné montovat samostatnou bílou odrazku. Svítilna je žárovková pro palubní napětí 12 V a má vyměnitelné sklo.</p><ul><li>rozměry 110 × 42 × 24 mm</li><li>uchycení dvěma otvory Ø 5 mm s roztečí 45 mm</li><li>přívod kabelu průchodkou</li><li>v balení je i držák z pevného plastu (rozměry viz nákres)</li><li>použitelná vlevo i vpravo, homologovaná</li></ul><p>Žárovka není součástí balení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Jokon"
+  ],
+  [
+   "Kód výrobce",
+   "11.1007.001"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "110 × 42 × 24 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "45 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 5 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Na fotkách -2 a -3 (nákresy svítilny a držáku) zůstal výrazný červený diagonální vodoznak VAPP – nutno opravit nebo vyřadit (pak zbývá jen fotka -1). Dodavatel uvádí dva kódy výrobce „11.1007.001, 8001013“ – použit Jokon 11.1007.001."
+}

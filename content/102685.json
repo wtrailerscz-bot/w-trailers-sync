@@ -1,0 +1,67 @@
+{
+ "code": "102685",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezdová rampa Karox NR-1030, 3000 × 970 mm (1000 kg)",
+ "brand": "W trailers",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 19398,
+ "ean": "8594235231121",
+ "manufacturer_code": "",
+ "weight_kg": "48",
+ "images": [
+  "images/102685/najezdova-rampa-karox-nr-1030-3000x970-mm-1000-kg-1.jpg",
+  "images/102685/najezdova-rampa-karox-nr-1030-3000x970-mm-1000-kg-2.jpg",
+  "images/102685/najezdova-rampa-karox-nr-1030-3000x970-mm-1000-kg-3.jpg",
+  "images/102685/najezdova-rampa-karox-nr-1030-3000x970-mm-1000-kg-4.jpg"
+ ],
+ "description_html": "<p>Široká hliníková nájezdová rampa Karox NR-1030 pro nakládání vozíků, strojů a další techniky do dodávek, na přívěsy nebo rampy. Unese <strong>1000 kg</strong> a užitná šířka 920 mm dává dost prostoru pro bezpečný nájezd.</p><ul><li>celková délka 3000 mm, šířka 970 mm</li><li>užitná délka 2530 mm, výška profilu 110 mm</li><li>pevné (neskládací) provedení, hmotnost 48 kg</li><li>uprostřed předního založení je otvor pro zajištění rampy proti sklouznutí</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Karox"
+  ],
+  [
+   "Model",
+   "NR-1030"
+  ],
+  [
+   "Celková délka",
+   "3000 mm"
+  ],
+  [
+   "Šířka",
+   "970 mm"
+  ],
+  [
+   "Užitná šířka",
+   "920 mm"
+  ],
+  [
+   "Užitná délka",
+   "2530 mm"
+  ],
+  [
+   "Výška profilu",
+   "110 mm"
+  ],
+  [
+   "Nosnost na kus",
+   "1000 kg"
+  ],
+  [
+   "Hmotnost",
+   "48 kg"
+  ],
+  [
+   "Provedení",
+   "rampa, neskládací"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobce u dodavatele nevyplněn – doplněn Karox podle názvu. Kód WR1010-300 nepoužit jako kód výrobce (nejistý původ, obdobný formát jako interní kódy nájezdů). EAN ověřen (platná kontrolní číslice)."
+}

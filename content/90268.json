@@ -1,0 +1,58 @@
+{
+ "code": "90268",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Lanovod brzdový KNOTT 1100/1400 mm, závit M8 (kompatibilní s BPW)",
+ "brand": "W trailers",
+ "category_id": "15001",
+ "category_path": "Náhradní díly > Díly pro nápravy > Lanovody",
+ "price": 672,
+ "ean": "",
+ "manufacturer_code": "35006.20",
+ "weight_kg": "",
+ "images": [
+  "images/90268/lanovod-brzdovy-knott-1100-1400-mm-zavit-m8-kompatibilni-s-bpw-1.jpg",
+  "images/90268/lanovod-brzdovy-knott-1100-1400-mm-zavit-m8-kompatibilni-s-bpw-3.jpg",
+  "images/90268/lanovod-brzdovy-knott-1100-1400-mm-zavit-m8-kompatibilni-s-bpw-4.jpg"
+ ],
+ "description_html": "<p>Brzdový lanovod KNOTT pro <strong>starší provedení náprav KNOTT, BPW a Peitz</strong>. Bovden měří 1100 mm, lano 1400 mm. Uvnitř je teflonová kluzná vložka, konce chrání tukové zátky – lano se pohybuje lehce a bez zadrhávání.</p><p>Hodí se ke kolovým brzdovým jednotkám KNOTT 20-963/1, 20-965/1 (200×30), 20-964/1 (200×50), 20.32-1647 (203,2×40), 25-2025 a 25-2026 (250×40) a také BPW/Peitz R234-76.</p><ul><li><strong>strana vahadla:</strong> závit M8 – pasuje i do starších vahadel bez průřezu pro rychlomontážní lana a umožňuje přesně dorovnat délku, když se mění jen jedno lano; použít jej lze i s novými vahadly</li><li><strong>strana kolové jednotky:</strong> zatisknuté oko pro přímé zavlečení za páku rozpěrného klíče</li><li>k zajištění ve vahadle je potřeba kulová matice M8 a samojistná kontramatice M8 (nejsou součástí balení)</li></ul><p><strong>Pozor:</strong> toto provedení je kompatibilní jen s velmi starými nápravami KNOTT a BPW/Peitz. Současné nápravy používají bovdeny s nátrubkem a lanko se zátiskem pro spojku lanovod–rozpěrka.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "35006.20"
+  ],
+  [
+   "Zakončení u vahadla",
+   "závit M8"
+  ],
+  [
+   "Délka bovdenu",
+   "1100 mm"
+  ],
+  [
+   "Délka lana",
+   "1400 mm"
+  ],
+  [
+   "Koncovka u kolové jednotky",
+   "zatisknuté oko"
+  ],
+  [
+   "Nápravy",
+   "starší nápravy KNOTT, BPW/Peitz"
+  ],
+  [
+   "Provedení",
+   "ocelové lanko, teflonová vložka"
+  ],
+  [
+   "Kolové jednotky",
+   "KNOTT 20-963/1, 20-964/1, 20-965/1, 20-966/1, 20.32-1647, 25-2025, 25-2026, BPW/Peitz R234-76"
+  ]
+ ],
+ "notes": "Fotka -2 je duplikát fotky -1, vynechána. Fotka -4 je rozměrový nákres (není označena -rozmery). Odkazy na obj. č. matic vynechány."
+}

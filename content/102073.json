@@ -1,0 +1,75 @@
+{
+ "code": "102073",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový NHP-420, prohnutý 2000 mm (400 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 1632,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "4.6",
+ "images": [
+  "images/102073/najezd-hlinikovy-vapp-nhp-420-prohnuty-2000-mm-400-kg-na-par-1.jpg",
+  "images/102073/najezd-hlinikovy-vapp-nhp-420-prohnuty-2000-mm-400-kg-na-par-2.jpg",
+  "images/102073/najezd-hlinikovy-vapp-nhp-420-prohnuty-2000-mm-400-kg-na-par-3.jpg",
+  "images/102073/najezd-hlinikovy-vapp-nhp-420-prohnuty-2000-mm-400-kg-na-par-4.jpg"
+ ],
+ "description_html": "<h3>Obloukový nájezd pro stroje s nízkou světlostí</h3><p>Prohnutý tvar nájezdu NHP-420 vytváří plynulejší přechod na ložnou plochu, takže po něm vyjedou i vozíky a stroje, které by na rovném nájezdu zachytily spodkem. Hliník je lehký (4,6 kg) a přitom pevný.</p><ul><li>délka 2000 mm, šířka 200 mm, výška profilu 50 mm</li><li>nosnost <strong>400 kg na pár</strong> při rozvoru min. 1200 mm, u kratšího rozvoru je nižší</li><li>doporučená výška nájezdové hrany 40–50 cm</li><li>protiskluzová perforace s prolisy, zdvojený přesah pro založení</li></ul><p>Prohnutý nájezd není určen pro pásová zařízení a nehodí se ani pro kovová či tvrdá plastová kola bez gumové obruče. Zakládejte ho vždy celou délkou přesahu, na nerovném povrchu ho zajistěte šroubem.</p><p><strong>Cena je za 1 kus</strong> – pro pár objednejte 2 ks.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "NHP-420"
+  ],
+  [
+   "Celková délka",
+   "2000 mm"
+  ],
+  [
+   "Šířka",
+   "200 mm"
+  ],
+  [
+   "Užitná šířka",
+   "200 mm"
+  ],
+  [
+   "Užitná délka",
+   "1895 mm"
+  ],
+  [
+   "Výška profilu",
+   "50 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "400 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "200 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "400–500 mm"
+  ],
+  [
+   "Hmotnost",
+   "4,6 kg"
+  ],
+  [
+   "Provedení",
+   "prohnutý"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Na detailní fotce -3 je štítek s nápisem VAPP – u výrobku VAPP ponecháno, případně fotku vyřaďte. Interní kód dodavatele nepoužit."
+}

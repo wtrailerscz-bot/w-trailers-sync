@@ -1,0 +1,81 @@
+{
+ "code": "100225",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna doplňková obrysová LED Jokon SPL 2011 P-L, 9–32 V, QS150, levá",
+ "brand": "W trailers",
+ "category_id": "14980",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+ "price": 496,
+ "ean": "",
+ "manufacturer_code": "12.0016.250",
+ "weight_kg": "",
+ "images": [
+  "images/100225/svitilna-doplnkova-obrysova-led-jokon-spl-2011-p-l-9-32v-qs150-leva-1.jpg",
+  "images/100225/svitilna-doplnkova-obrysova-led-jokon-spl-2011-p-l-9-32v-qs150-leva-4.jpg"
+ ],
+ "description_html": "<p>Levá doplňková obrysová LED svítilna Jokon SPL 2011 P-L na pryžovém rameni. Kombinuje <strong>bílé světlo dopředu a červené dozadu</strong> a díky napájení 9–32 V ji lze použít na přívěsech i na nákladních vozech.</p><p>Na plochý kabel 2 × 1,5 mm² se připojuje konektorem QS150 – stačí ho zacvaknout. Na SNAP-IN koncovce patří k pinu „+“ hnědý (případně černý) vodič a k pinu „−“ modrý (případně bílý).</p><ul><li>rozměry 40 × 150 × 38 mm</li><li>uchycení 2× otvor Ø 6,5 mm, rozteč 15 mm</li><li>homologovaná, sklo nevyměnitelné</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Jokon"
+  ],
+  [
+   "Kód výrobce",
+   "12.0016.250"
+  ],
+  [
+   "Funkce",
+   "přední a zadní obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "9–32 V"
+  ],
+  [
+   "Určení strany",
+   "levá"
+  ],
+  [
+   "Připojení",
+   "konektor QS150 na plochý kabel 2 × 1,5 mm²"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "40 × 150 × 38 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "15 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 6,5 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Vynechány fotky -2 (duplikát -1) a -3 (pravá varianta svítilny)."
+}

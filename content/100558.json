@@ -1,0 +1,82 @@
+{
+ "code": "100558",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna zadní obrysová LED WAS W97.1, 12–24 V, plochá",
+ "brand": "W trailers",
+ "category_id": "14986",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny",
+ "price": 138,
+ "ean": "",
+ "manufacturer_code": "709",
+ "weight_kg": "",
+ "images": [
+  "images/100558/svitilna-zadni-obrysova-led-was-w97-1-12-24v-plocha-2.jpg",
+  "images/100558/svitilna-zadni-obrysova-led-was-w97-1-12-24v-plocha-3.jpg",
+  "images/100558/svitilna-zadni-obrysova-led-was-w97-1-12-24v-plocha-4.jpg"
+ ],
+ "description_html": "<p>Červená zadní obrysová LED svítilna WAS W97.1 v ploché verzi (hloubka 10 mm). Sama se nastaví na palubní napětí v rozsahu <strong>12–24 V</strong>, krytí IP66/IP68 ji chrání před vodou i prachem.</p><p>Rozměry 83 × 24 × 10 mm, upevnění dvěma šrouby přes otvory Ø 5 mm s roztečí 61 mm. Homologace E20 7R 021397, použití vlevo i vpravo.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "709"
+  ],
+  [
+   "Funkce",
+   "zadní obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "83 × 24 × 10 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "61 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 5 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Krytí",
+   "IP66/IP68"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 7R 021397"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ]
+ ],
+ "notes": "Fotka -1 vynechána – je na ní oranžová (boční) varianta."
+}

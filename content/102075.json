@@ -1,0 +1,75 @@
+{
+ "code": "102075",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd hliníkový NHP-1020, prohnutý 2000 mm (1000 kg na pár)",
+ "brand": "VAPP",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 2963,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "7.3",
+ "images": [
+  "images/102075/najezd-hlinikovy-vapp-nhp-1020-prohnuty-2000-mm-1000-kg-na-par-1.jpg",
+  "images/102075/najezd-hlinikovy-vapp-nhp-1020-prohnuty-2000-mm-1000-kg-na-par-2.jpg",
+  "images/102075/najezd-hlinikovy-vapp-nhp-1020-prohnuty-2000-mm-1000-kg-na-par-3.jpg",
+  "images/102075/najezd-hlinikovy-vapp-nhp-1020-prohnuty-2000-mm-1000-kg-na-par-4.jpg"
+ ],
+ "description_html": "<p>Prohnutý hliníkový nájezd NHP-1020 s nosností <strong>1000 kg na pár</strong> (při rozvoru od 1200 mm). Oblouk zmírňuje zlom na hraně ložné plochy, takže po nájezdu bez problémů vyjedou i zařízení s nízkým podvozkem.</p><p>Délka 2000 mm, šířka 260 mm, profil 60 mm a hmotnost 7,3 kg. Povrch tvoří protiskluzová perforace s prolisy, přesah pro založení je zdvojený. Doporučená výška hrany je 40–50 cm. Nájezd není určen pro pásová zařízení ani kola bez gumové obruče; na nezpevněném terénu ho zajistěte šroubem proti posunu.</p><p>Dodává se po kusech – <strong>uvedená cena je za 1 ks</strong>.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "NHP-1020"
+  ],
+  [
+   "Celková délka",
+   "2000 mm"
+  ],
+  [
+   "Šířka",
+   "260 mm"
+  ],
+  [
+   "Užitná šířka",
+   "260 mm"
+  ],
+  [
+   "Užitná délka",
+   "1895 mm"
+  ],
+  [
+   "Výška profilu",
+   "60 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "1000 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "500 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "400–500 mm"
+  ],
+  [
+   "Hmotnost",
+   "7,3 kg"
+  ],
+  [
+   "Provedení",
+   "prohnutý"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Na detailní fotce -3 je štítek s nápisem VAPP – u výrobku VAPP ponecháno, případně fotku vyřaďte. Interní kód dodavatele nepoužit."
+}

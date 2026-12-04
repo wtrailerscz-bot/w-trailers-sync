@@ -1,0 +1,56 @@
+{
+ "code": "30407",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Nájezd ocelový 1850/285 mm, pravý",
+ "brand": "VAPP",
+ "category_id": "14929",
+ "category_path": "Náhradní díly > Nájezdy > Ocelové nájezdy",
+ "price": 4934,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "20",
+ "images": [
+  "images/30407/najezd-vapp-1850-285-mm-pravy-2.jpg"
+ ],
+ "description_html": "<h3>Pravý ocelový nájezd pro přepravníky automobilů</h3><p>Originální pravý nájezd o délce 1850 mm a užitné šířce 285 mm pro přepravníky automobilů o celkové hmotnosti 2000–2700 kg. Výrobce: VAPP.</p><ul><li>ocel, žárově zinkováno</li><li>perforovaná protiskluzová plocha a boční lemy</li><li>hmotnost 20 kg</li><li><strong>cena je za 1 kus</strong></li></ul><p>Je určen k nakládání běžných osobních aut, jejichž hmotnost nepřesahuje nosnost přívěsu. Nehodí se pro stroje a mechanizaci (bagry, kontejnery apod.). Používejte jej podle návodu k přívěsu – na jiných typech přívěsů hrozí poškození nájezdu nebo nakládaného vozidla.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Celková délka",
+   "1850 mm"
+  ],
+  [
+   "Užitná délka",
+   "1850 mm"
+  ],
+  [
+   "Šířka",
+   "345 mm"
+  ],
+  [
+   "Užitná šířka",
+   "285 mm"
+  ],
+  [
+   "Výška profilu",
+   "50 mm"
+  ],
+  [
+   "Provedení",
+   "rovný, pravý"
+  ],
+  [
+   "Materiál",
+   "ocel, žárově zinkováno"
+  ],
+  [
+   "Hmotnost",
+   "20 kg"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Rozměrový nákres vynechán – jsou na něm vidět zbytky vodoznaku dodavatele (opakovaný nápis). Šířka: tabulka 300 mm, nákres 345 mm – použito 345 mm podle nákresu. Interní kód VAPP30407 nepoužit. Cena je za 1 kus. Zdrojový popis u pravého nájezdu chybně uvádí „levý“ – opraveno podle názvu."
+}

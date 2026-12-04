@@ -1,0 +1,90 @@
+{
+ "code": "100053",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová GMAK G02",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 116,
+ "ean": "",
+ "manufacturer_code": "G/02/10",
+ "weight_kg": "",
+ "images": [
+  "images/100053/svitilna-predni-obrysova-gmak-g02-2.jpg",
+  "images/100053/svitilna-predni-obrysova-gmak-g02-3.jpg",
+  "images/100053/svitilna-predni-obrysova-gmak-g02-4.jpg"
+ ],
+ "description_html": "<p>Jednoduchá žárovková obrysová svítilna GMAK G02 v bílém provedení pro označení předního obrysu přívěsu. Čiré vyměnitelné sklo sedí v pryžovém rámečku, přívod je řešen kabelem.</p><p>Podle zvolené žárovky funguje na <strong>12 V i 24 V</strong> – použijte sufitovou žárovku C5W v příslušném napětí (není součástí balení). Rozměry 105 × 46 × 33 mm, uchycení dvěma otvory Ø 4 mm s roztečí 58 mm, montáž vlevo i vpravo.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "GMAK"
+  ],
+  [
+   "Kód výrobce",
+   "G/02/10"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovky)"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "105 × 46 × 33 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "58 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 4 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "pryž, plast"
+  ],
+  [
+   "Žárovka",
+   "1× C5W (sufit)"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Fotka -1 vynechána – je na ní oranžová (boční) varianta svítilny."
+}

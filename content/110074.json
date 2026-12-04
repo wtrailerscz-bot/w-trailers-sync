@@ -1,0 +1,36 @@
+{
+ "code": "110074",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Zajišťovací gumotah nájezdů 36 cm, Ø 8 mm",
+ "brand": "W trailers",
+ "category_id": "14926",
+ "category_path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
+ "price": 123,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/110074/zajistovaci-gumotah-najezdu-vapp-36-cm-pr-8-mm-rozmery.jpg"
+ ],
+ "description_html": "<p>Pružné gumové lanko s textilním opletem a dvěma plastovými karabinkami. Slouží k zajištění křídlových matic, které drží nájezdy autopřepravníku v přepravní poloze – lanko zabrání jejich povolení vlivem otřesů za jízdy.</p><p>Celková délka včetně karabin je přibližně <strong>36 cm</strong>, průměr lanka 8 mm. Délka odpovídá přepravníkům automobilů s šířkou ložné plochy 1820–1960 mm.</p>",
+ "params": [
+  [
+   "Celková délka",
+   "cca 360 mm (vč. karabin)"
+  ],
+  [
+   "Průměr lana",
+   "8 mm"
+  ],
+  [
+   "Materiál",
+   "pryž s opletem, plastové karabiny"
+  ],
+  [
+   "Určení",
+   "přepravníky automobilů s ložnou plochou šířky 1820–1960 mm"
+  ]
+ ],
+ "notes": "Jediná fotka je označená „-rozmery“, ale jde o běžnou fotku produktu (shodná s 110338). Kód výrobce je interní kód dodavatele – nepoužit. Kategorie Hliníkové nájezdy zvolena jako nejbližší (příslušenství nájezdů)."
+}

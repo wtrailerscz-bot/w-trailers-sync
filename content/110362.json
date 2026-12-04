@@ -1,0 +1,34 @@
+{
+ "code": "110362",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Gumový držák s protikusem k zajištění nájezdu Agados Adam",
+ "brand": "W trailers",
+ "category_id": "14929",
+ "category_path": "Náhradní díly > Nájezdy > Ocelové nájezdy",
+ "price": 146,
+ "ean": "",
+ "manufacturer_code": "53.171J",
+ "weight_kg": "",
+ "images": [],
+ "description_html": "<p>Gumový držák s protikusem slouží k bezpečné fixaci nájezdů u nákladních přívěsů. Primárně je určen pro přívěsy řady <strong>Agados Adam</strong>.</p><p>Nájezd drží pevně v přepravní poloze, takže se během jízdy neuvolní ani neztratí.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Agados"
+  ],
+  [
+   "Kód výrobce",
+   "53.171J"
+  ],
+  [
+   "Typ",
+   "gumový držák s protikusem"
+  ],
+  [
+   "Určení",
+   "přívěsy Agados Adam"
+  ]
+ ],
+ "notes": "Produkt nemá žádnou fotku – nutno doplnit. Kód 53.171J ponechán jako kód výrobce (Agados), výrobce odvozen z určení – ověřit. Zdrojový popis byl částečně slovensky."
+}

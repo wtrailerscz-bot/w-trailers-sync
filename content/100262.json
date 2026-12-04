@@ -1,0 +1,86 @@
+{
+ "code": "100262",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna přední obrysová LED WAS W61/283, 12–24 V, 3 diody",
+ "brand": "W trailers",
+ "category_id": "14983",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 179,
+ "ean": "",
+ "manufacturer_code": "283",
+ "weight_kg": "",
+ "images": [
+  "images/100262/svitilna-predni-obrysova-led-was-w61-283-12-24v-3-diody-1.jpg",
+  "images/100262/svitilna-predni-obrysova-led-was-w61-283-12-24v-3-diody-4.jpg",
+  "images/100262/svitilna-predni-obrysova-led-was-w61-283-12-24v-3-diody-3.jpg"
+ ],
+ "description_html": "<p>Malá bílá LED obrysovka WAS W61 se třemi diodami. Sama se přizpůsobí napětí <strong>12 V i 24 V</strong> a díky krytí IP66/IP68 jí nevadí voda ani prach.</p><p>Při montáži na přívěs je potřeba svítilnu doplnit samostatnou odrazkou – vlastní odrazku nemá. Rozměry 84 × 24 × 25 mm, přišroubuje se dvěma otvory Ø 5 mm s roztečí 61 mm. Homologace E20 7R 020906.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "283"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED, 3 diody"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "84 × 24 × 25 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "61 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor Ø 5 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 7R 020906"
+  ],
+  [
+   "Krytí",
+   "IP66/IP68"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Fotka -2 vynechána (duplikát -1). Fotka -3 je rozměrový nákres – dána na konec."
+}

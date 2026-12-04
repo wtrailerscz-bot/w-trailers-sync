@@ -1,0 +1,37 @@
+{
+ "code": "90163",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Ložisko kuželíkové Sportjacht 30204 (47 × 20 × 15,25 mm)",
+ "brand": "W trailers",
+ "category_id": "15004",
+ "category_path": "Náhradní díly > Díly pro nápravy > Ložiska",
+ "price": 133,
+ "ean": "",
+ "manufacturer_code": "30204",
+ "weight_kg": "",
+ "images": [
+  "images/90163/lozisko-kuzel-sportjacht-30204-47x20-h15-25-1.jpg",
+  "images/90163/lozisko-kuzel-sportjacht-30204-47x20-h15-25-rozmery.jpg"
+ ],
+ "description_html": "<p>Sportjacht 30204 je kuželíkové ložisko s rozměry 47 × 20 × 15,25 mm, které se v nábojích přívěsů montuje jako vnější ložisko. Vnější kroužek má šířku 12 mm, vnitřní 14 mm. Provedení se standardní odolností proti vodě.</p>",
+ "params": [
+  [
+   "Typ ložiska",
+   "kuželíkové 30204"
+  ],
+  [
+   "Rozměry (D × d × H)",
+   "47 × 20 × 15,25 mm"
+  ],
+  [
+   "Výrobce",
+   "Sportjacht"
+  ],
+  [
+   "Kód výrobce",
+   "30204"
+  ]
+ ],
+ "notes": "Kód dodavatele BLKZJ30204 nepoužit, jako kód výrobce použito označení ložiska 30204 (stejně jako u 102189)."
+}

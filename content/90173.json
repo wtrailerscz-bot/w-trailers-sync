@@ -1,0 +1,58 @@
+{
+ "code": "90173",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Lanovod brzdový KNOTT 930/1120 mm, rychlomontážní (s čočkou)",
+ "brand": "W trailers",
+ "category_id": "15001",
+ "category_path": "Náhradní díly > Díly pro nápravy > Lanovody",
+ "price": 371,
+ "ean": "",
+ "manufacturer_code": "980202.09",
+ "weight_kg": "",
+ "images": [
+  "images/90173/lanovod-brzdovy-knott-930-1120-mm-rychlomont-s-cockou-1.jpg",
+  "images/90173/lanovod-brzdovy-knott-930-1120-mm-rychlomont-s-cockou-3.jpg",
+  "images/90173/lanovod-brzdovy-knott-930-1120-mm-rychlomont-s-cockou-4.jpg"
+ ],
+ "description_html": "<p>Originální brzdový lanovod KNOTT s délkou bovdenu <strong>930 mm</strong> a délkou lana <strong>1120 mm</strong>. Teflonová kluzná vložka a tukové zátky zajišťují hladký chod s minimálním odporem.</p><h3>Použití</h3><ul><li>nápravy KNOTT GB/VGB do 1800 kg (GB8–GB18, VGB8–VGB18)</li><li>kolové jednotky KNOTT 16-1365, 16-1369/1 (160×35), 20-2425/1, 20-2426/1 (200×50), 20-4320 (200×35), 20.32-1647 (203,2×40), 25-2025, 25-2026 (250×40)</li></ul><h3>Montáž</h3><p>Rychlomontážní koncovka (čočka) se bez nářadí zavlékne do novějších vahadel KNOTT s bočním průřezem; se starším vahadlem bez průřezu lanovod použít nelze. Lanovody s čočkou doporučujeme měnit všechny najednou – při výměně jediného lana je vhodnější varianta se závitem, kterou lze délkově doladit. Na straně kolové jednotky je lano zakončeno zátiskem pro spojku lanovod–rozpěrka (součást kolové jednotky, prodává se i samostatně), nátrubek má průměr 22/18,5 mm.</p><p>U dvounápravových přívěsů KNOTT doporučuje asymetrické zapojení (přední náprava na jedné straně tandemového vahadla, zadní na druhé), přípustné je i symetrické.</p><p><strong>Pozor na napodobeniny:</strong> na trhu se objevují neoriginální lanovody s odlišnou vnitřní konstrukcí; závady jimi způsobené jsou vyloučeny ze záruky.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "980202.09"
+  ],
+  [
+   "Zakončení u vahadla",
+   "rychlomontážní čočka"
+  ],
+  [
+   "Délka bovdenu",
+   "930 mm"
+  ],
+  [
+   "Délka lana",
+   "1120 mm"
+  ],
+  [
+   "Koncovka u kolové jednotky",
+   "zátisk, nátrubek ø 22/18,5 mm"
+  ],
+  [
+   "Nápravy",
+   "KNOTT GB/VGB do 1800 kg"
+  ],
+  [
+   "Provedení",
+   "ocelové lanko, teflonová vložka"
+  ],
+  [
+   "Kolové jednotky",
+   "KNOTT 16-1365, 16-1369/1, 20-2425/1, 20-2426/1, 20-4320, 20.32-1647, 25-2025, 25-2026"
+  ]
+ ],
+ "notes": "Fotka -2 je duplikát fotky -1, vynechána. Fotka -3 je schéma zapojení s textem (neodkazuje na dodavatele). Z popisu vynechána tabulka doporučených délek pro přívěsy dodavatele a odkaz na obj. č. spojky."
+}
