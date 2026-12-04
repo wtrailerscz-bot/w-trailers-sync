@@ -1,0 +1,87 @@
+{
+ "code": "100716",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Tažná spojka Winterhoff WW 30-D2, 3000 kg, 45 mm, H12V12",
+ "brand": "W trailers",
+ "category_id": "14950",
+ "category_path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy",
+ "price": 1573,
+ "ean": "",
+ "manufacturer_code": "1860795",
+ "weight_kg": "",
+ "images": [
+  "images/100716/tazna-spojka-winterhoff-ww-30-d2-3000-kg-45-mm-h12v12-1.jpg",
+  "images/100716/tazna-spojka-winterhoff-ww-30-d2-3000-kg-45-mm-h12v12-2.jpg",
+  "images/100716/tazna-spojka-winterhoff-ww-30-d2-3000-kg-45-mm-h12v12-3.jpg",
+  "images/100716/tazna-spojka-winterhoff-ww-30-d2-3000-kg-45-mm-h12v12-rozmery.jpg"
+ ],
+ "description_html": "<p>Litinová tažná spojka <strong>Winterhoff WW 30-D2-1212</strong> pro brzděné přívěsy do 3000 kg. Je přímou náhradou již nevyráběné spojky ALBE/Winterhoff EM 300 R-A s vrtáním 12,5 mm a je kompatibilní s díly ETI 827100, 827099 a 827096.</p><p>Montuje se na tažnou trubku Ø 45 mm (resp. 46 mm) dvěma šrouby M12 do kříže – přední vodorovně, zadní svisle, rozteč 40 mm. Šrouby a matice nejsou součástí dodávky.</p><ul><li>max. svislé zatížení 150 kg, hodnota D 27 kN</li><li>stiskací pojistka v ovládacím madle</li><li>ukazatel opotřebení kloubového spojení na boku</li><li>otvor pro zámek WW DBS 8/AK 7 (prodává se zvlášť)</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860795"
+  ],
+  [
+   "Pro přívěsy",
+   "brzděné"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "3000 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "150 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "27 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Profil",
+   "trubka"
+  ],
+  [
+   "Montáž na",
+   "trubka Ø 45/46 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "40 mm"
+  ],
+  [
+   "Horizontální šrouby",
+   "M12"
+  ],
+  [
+   "Vertikální šrouby",
+   "M12"
+  ],
+  [
+   "Otvory pro uchycení",
+   "do kříže (1× horizontálně, 1× vertikálně)"
+  ],
+  [
+   "Materiál",
+   "litina"
+  ],
+  [
+   "Homologace",
+   "E1 55R-01 0640"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ]
+ ],
+ "notes": "Na fotkách -1, -2 a -3 je pod spojkou šedý podstavec s vylisovaným nápisem VAPP – fotky je potřeba vyměnit/upravit."
+}

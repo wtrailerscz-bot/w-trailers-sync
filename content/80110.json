@@ -1,0 +1,79 @@
+{
+ "code": "80110",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená AJ.BA RL80, levá, BL/BR/KO/ML/RZ",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 398,
+ "ean": "",
+ "manufacturer_code": "RL.80.110",
+ "weight_kg": "",
+ "images": [
+  "images/80110/svitilna-aj-ba-rl80-sdruzena-l-bl-br-ko-ml-rz-baj5a-1.jpg",
+  "images/80110/svitilna-aj-ba-rl80-sdruzena-l-bl-br-ko-ml-rz-baj5a-2.jpg",
+  "images/80110/svitilna-aj-ba-rl80-sdruzena-l-bl-br-ko-ml-rz-baj5a-3.jpg",
+  "images/80110/svitilna-aj-ba-rl80-sdruzena-l-bl-br-ko-ml-rz-baj5a-4.jpg"
+ ],
+ "description_html": "<p>Jednoduchá sdružená svítilna od italského výrobce <strong>AJ.BA</strong>, model RL80 pro <strong>levou stranu</strong> přívěsu. Kromě brzdového světla, blinkru a obrysového světla má i mlhovku, osvětlení SPZ a integrovaný trojúhelníkový odraz.</p><ul><li>12V žárovky v balení, pro 24V vozidla je stačí vyměnit</li><li>pětipinový konektor AJ.BA – hranatý s kruhovou objímkou; protikus konektoru je přibalen</li><li>rozměry 188,5 × 135 × 50,5 mm, uchycení 2× M5 s roztečí 150 mm</li></ul><p><strong>Pozor:</strong> konektor AJ.BA není kompatibilní s běžnými konektory Jokon ani Fristom.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AJ.BA"
+  ],
+  [
+   "Kód výrobce",
+   "RL.80.110"
+  ],
+  [
+   "Určení strany",
+   "levá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, mlhová, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovek)"
+  ],
+  [
+   "Typ odrazky",
+   "trojúhelníková"
+  ],
+  [
+   "Připojení",
+   "bajonet 5 pinů AJ.BA"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "188,5 × 135 × 50,5 mm"
+  ],
+  [
+   "Uchycení",
+   "2× šroub M5, rozteč 150 mm"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Žárovky v balení",
+   "ano (12 V)"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Součást balení",
+   "protikus konektoru AJ.BA"
+  ]
+ ],
+ "notes": "Zdroj uvádí vyměnitelné sklo u levé (80110) ano, u pravé (80120) ne – u párových svítilen nepravděpodobné, parametr vynechán."
+}

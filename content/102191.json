@@ -1,0 +1,79 @@
+{
+ "code": "102191",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená Aspöck Midipoint II, levá/pravá, BL/BR/KO/ML/RZ",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 443,
+ "ean": "9010486186526",
+ "manufacturer_code": "24-3000-007",
+ "weight_kg": "",
+ "images": [
+  "images/102191/svitilna-aspock-midipoint-ii-sdruzena-l-p-bl-br-ko-ml-rz-baj5-1.jpg",
+  "images/102191/svitilna-aspock-midipoint-ii-sdruzena-l-p-bl-br-ko-ml-rz-baj5-2.jpg",
+  "images/102191/svitilna-aspock-midipoint-ii-sdruzena-l-p-bl-br-ko-ml-rz-baj5-3.jpg",
+  "images/102191/svitilna-aspock-midipoint-ii-sdruzena-l-p-bl-br-ko-ml-rz-baj5-4.jpg"
+ ],
+ "description_html": "<p><strong>Aspöck Midipoint II</strong> je osvědčená sdružená svítilna klasického tvaru, homologovaná pro montáž vlevo i vpravo. Plní pět funkcí: koncové obrysové, brzdové, směrové a mlhové světlo a osvětlení tabulky SPZ.</p><p>Tato verze se připojuje <strong>pětipinovým bajonetem</strong> a z výroby má 12V žárovky (pro 24V vozidla je třeba osadit 24V žárovky). Svítilna má zabudovanou odrazku, ale ne trojúhelníkovou – povinné červené trojúhelníkové odrazky je proto potřeba na přívěs dokoupit zvlášť.</p><ul><li>rozměry 215 × 100 × 55 mm</li><li>uchycení 2× šroub M6, rozteč 150 mm</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Aspöck"
+  ],
+  [
+   "Kód výrobce",
+   "24-3000-007"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, mlhová, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovek)"
+  ],
+  [
+   "Typ odrazky",
+   "netrojúhelníková"
+  ],
+  [
+   "Připojení",
+   "bajonet 5 pinů"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "215 × 100 × 55 mm"
+  ],
+  [
+   "Uchycení",
+   "2× šroub M6, rozteč 150 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Žárovky v balení",
+   "ano (12 V)"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ]
+ ],
+ "notes": "Ve zdrojových parametrech chybí brzdová funkce, popis ji uvádí – doplněno."
+}

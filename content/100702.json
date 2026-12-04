@@ -1,0 +1,91 @@
+{
+ "code": "100702",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Tažná spojka AL-KO AK 7-C, 750 kg, 70 mm, V12",
+ "brand": "W trailers",
+ "category_id": "14953",
+ "category_path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy",
+ "price": 586,
+ "ean": "",
+ "manufacturer_code": "1367025",
+ "weight_kg": "",
+ "images": [
+  "images/100702/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-1.jpg",
+  "images/100702/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-2.jpg",
+  "images/100702/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-3.jpg",
+  "images/100702/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-rozmery.jpg"
+ ],
+ "description_html": "<h3>AL-KO AK 7-C pro trubkovou oj Ø 70 mm</h3><p>Pozinkovaná plechová tažná spojka pro <strong>nebrzděné přívěsy do 750 kg</strong>. Nasazuje se na kulatou oj o průměru 70 mm a upevňuje dvěma svislými šrouby M12 – rozteč si zvolíte 90 nebo 116 mm.</p><ul><li>max. svislé zatížení 75 kg, hodnota D 7,19 kN</li><li>samostavitelná po celou dobu životnosti, bez seřizování</li><li>rukojeť se stiskací pojistkou a ukazatel opotřebení</li><li>otvor pro vkládací zámek WW DBS 8/AK 7 (zámek se prodává samostatně)</li><li>doporučené šrouby pevnosti 8.8, utahovací moment 75 Nm</li></ul><p>Pravidelné mazání a čištění spojce výrazně prodlouží život.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1367025"
+  ],
+  [
+   "Pro přívěsy",
+   "nebrzděné"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "750 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "75 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "7,19 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Profil",
+   "trubka"
+  ],
+  [
+   "Montáž na",
+   "trubka Ø 70 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "90 / 116 mm"
+  ],
+  [
+   "Vertikální šrouby",
+   "M12"
+  ],
+  [
+   "Otvory pro uchycení",
+   "2× vertikálně"
+  ],
+  [
+   "Utahovací moment",
+   "75 Nm"
+  ],
+  [
+   "Materiál",
+   "ocelový plech"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ],
+  [
+   "Homologace",
+   "E1 55R-01 0164"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ]
+ ],
+ "notes": "Na fotkách -1 a -2 je pod spojkou šedý podstavec s vylisovaným nápisem VAPP (na -3 podstavec bez čitelného nápisu) – fotky je potřeba vyměnit/upravit."
+}

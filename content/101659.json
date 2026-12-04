@@ -1,0 +1,79 @@
+{
+ "code": "101659",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená Fristom FT-222 T LED 12 V, levá/pravá, BL/BR/KO/RZ",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 461,
+ "ean": "5907556015401",
+ "manufacturer_code": "FT-222 T LED BAJONET",
+ "weight_kg": "",
+ "images": [
+  "images/101659/svitilna-fristom-ft-222-t-sdruzena-led-12v-l-p-bl-br-ko-rz-baj5-1.jpg",
+  "images/101659/svitilna-fristom-ft-222-t-sdruzena-led-12v-l-p-bl-br-ko-rz-baj5-2.jpg",
+  "images/101659/svitilna-fristom-ft-222-t-sdruzena-led-12v-l-p-bl-br-ko-rz-baj5-3.jpg",
+  "images/101659/svitilna-fristom-ft-222-t-sdruzena-led-12v-l-p-bl-br-ko-rz-baj5-rozmery.jpg"
+ ],
+ "description_html": "<h3>LED svítilna s osvětlením SPZ</h3><ul><li><strong>Funkce:</strong> brzdové světlo, blinkr, koncové obrysové světlo a osvětlení registrační značky</li><li><strong>Napájení:</strong> 12 V, LED diody</li><li><strong>Připojení:</strong> pětipinový bajonetový konektor</li><li><strong>Montáž:</strong> 2× šroub M5, rozteč 45 mm, na levou i pravou stranu</li><li><strong>Rozměry:</strong> 99,7 × 92,7 × 30 mm</li></ul><p>Varianta <strong>Fristom FT-222 T</strong> má oproti základní verzi ve spodní části vestavěné LED osvětlení SPZ. Plastové těleso je homologované, sklo nelze vyměnit, odrazka není integrovaná. Max. provozní teplota 55 °C.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "FT-222 T LED BAJONET"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Připojení",
+   "bajonet 5 pinů"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "99,7 × 92,7 × 30 mm"
+  ],
+  [
+   "Uchycení",
+   "2× šroub M5, rozteč 45 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Provozní teplota",
+   "max. 55 °C"
+  ]
+ ],
+ "notes": "Fotka „-rozmery“ je ve skutečnosti pohled zezadu (není to výkres)."
+}

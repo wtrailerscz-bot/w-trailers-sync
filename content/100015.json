@@ -1,0 +1,91 @@
+{
+ "code": "100015",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Tažná spojka AL-KO AK 7-D, 750 kg, 50x50 mm, H10V10",
+ "brand": "W trailers",
+ "category_id": "14953",
+ "category_path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy",
+ "price": 323,
+ "ean": "4003718037364",
+ "manufacturer_code": "1224339",
+ "weight_kg": "",
+ "images": [
+  "images/100015/tazna-spojka-al-ko-ak-7-d-750-kg-50x50-mm-h10v10-1.jpg",
+  "images/100015/tazna-spojka-al-ko-ak-7-d-750-kg-50x50-mm-h10v10-2.jpg",
+  "images/100015/tazna-spojka-al-ko-ak-7-d-750-kg-50x50-mm-h10v10-3.jpg",
+  "images/100015/tazna-spojka-al-ko-ak-7-d-750-kg-50x50-mm-h10v10-rozmery.jpg"
+ ],
+ "description_html": "<p>Plechová tažná spojka <strong>AL-KO AK 7-D</strong> pro nebrzděné přívěsy s celkovou hmotností do 750 kg. Nasazuje se na oj čtyřhranného profilu (jekl) <strong>50 × 50 mm</strong> a je určená pro tažnou kouli o průměru 50 mm.</p><ul><li>max. svislé zatížení 75 kg, hodnota D 7,19 kN</li><li>uchycení 4 šrouby M10 (2× vodorovně, 2× svisle), otvory Ø 10,5 mm, rozteč 90 mm</li><li>utahovací moment šroubů 46 Nm</li><li>po celou dobu životnosti se sama dostavuje, seřizování není potřeba</li><li>ovládací rukojeť je jištěná stiskací pojistkou</li></ul><p>Tip: pravidelné čištění a mazání koule i spojky výrazně prodlouží její životnost. Zámek není součástí balení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1224339"
+  ],
+  [
+   "Pro přívěsy",
+   "nebrzděné"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "750 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "75 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "7,19 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Profil",
+   "jekl"
+  ],
+  [
+   "Montáž na",
+   "jekl 50 × 50 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "90 mm"
+  ],
+  [
+   "Horizontální šrouby",
+   "M10"
+  ],
+  [
+   "Vertikální šrouby",
+   "M10"
+  ],
+  [
+   "Otvory pro uchycení",
+   "2× horizontálně, 2× vertikálně"
+  ],
+  [
+   "Utahovací moment",
+   "46 Nm"
+  ],
+  [
+   "Materiál",
+   "ocelový plech"
+  ],
+  [
+   "Homologace",
+   "E1 55R-01 0232"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ]
+ ],
+ "notes": "Na fotkách -1 a -2 je pod spojkou šedý podstavec s vylisovaným nápisem VAPP (na -3 podstavec bez čitelného nápisu) – fotky je potřeba vyměnit/upravit."
+}

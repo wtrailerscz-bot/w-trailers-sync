@@ -1,0 +1,84 @@
+{
+ "code": "101250",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Tažná spojka Winterhoff WW 30-D3, 3000 kg, 50 mm, šrouby M12/M12",
+ "brand": "W trailers",
+ "category_id": "14950",
+ "category_path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy",
+ "price": 1574,
+ "ean": "",
+ "manufacturer_code": "1860798",
+ "weight_kg": "",
+ "images": [
+  "images/101250/tazna-spojka-winterhoff-ww-30-d3-3000-kg-50-mm-h12v12-1.jpg"
+ ],
+ "description_html": "<h3>Litinová spojka pro bržděné přívěsy do 3000 kg</h3><p>Tažná spojka <strong>Winterhoff WW 30-D3</strong> v provedení s otvory pro šrouby M12 je přímou náhradou za již nevyráběnou spojku ALBE/Winterhoff EM 300 R-B s vrtáním 12,5 mm. Nasazuje se na tažnou trubku o průměru 50–51 mm a pasuje na kouli 50 mm.</p><ul><li>uchycení do kříže dvěma šrouby M12 – přední vodorovně, zadní svisle, rozteč 40 mm (šrouby a matice nejsou součástí balení)</li><li>max. hmotnost přívěsu 3000 kg, svislé zatížení až 150 kg, hodnota D 27 kN</li><li>stiskací pojistka v ovládacím madle</li><li>boční ukazatel opotřebení kloubového spojení</li><li>otvor pro bezpečnostní zámek WW DBS 8 / AK7 (prodává se zvlášť)</li></ul><p>Homologace E1 55R-01 0640.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860798"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "3000 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "150 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "27 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Montáž na",
+   "trubku 50–51 mm"
+  ],
+  [
+   "Profil",
+   "trubka"
+  ],
+  [
+   "Otvory pro uchycení",
+   "do kříže (1× horizontálně + 1× vertikálně)"
+  ],
+  [
+   "Horizontální šrouby",
+   "M12"
+  ],
+  [
+   "Vertikální šrouby",
+   "M12"
+  ],
+  [
+   "Rozteč otvorů",
+   "40 mm"
+  ],
+  [
+   "Pro přívěsy",
+   "brzděné"
+  ],
+  [
+   "Materiál",
+   "litina"
+  ],
+  [
+   "Homologace",
+   "E1 55R-01 0640"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ]
+ ],
+ "notes": "Fotky 2–4 ukazují spojku na podstavci s nápisem VAPP (a podle zdrojových URL jde o varianty H14V12/H12V12/H14V14) – vynechány; zůstala jen 1 fotka, ověřit, zda stačí / doplnit vlastní."
+}

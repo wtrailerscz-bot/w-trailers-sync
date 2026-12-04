@@ -1,0 +1,74 @@
+{
+ "code": "100552",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená LED Fristom FT-121, 12–36 V, levá/pravá, BL/BR/KO, bajonet 5 pin",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 647,
+ "ean": "5907556007635",
+ "manufacturer_code": "FT-121 LED BAJONET",
+ "weight_kg": "",
+ "images": [
+  "images/100552/svitilna-fristom-ft-121-sdruzena-led-12-36v-l-p-bl-br-ko-baj5-1.jpg",
+  "images/100552/svitilna-fristom-ft-121-sdruzena-led-12-36v-l-p-bl-br-ko-baj5-3.jpg",
+  "images/100552/svitilna-fristom-ft-121-sdruzena-led-12-36v-l-p-bl-br-ko-baj5-2.jpg"
+ ],
+ "description_html": "<p>Moderní LED svítilna <strong>Fristom FT-121</strong> s brzdovým, směrovým a koncovým světlem. Obrysové světlo prochází speciální difuzní vrstvou, která vytváří efektní <strong>neonový rámeček</strong>.</p><ul><li>široký rozsah napětí 12–36 V</li><li>připojení 5pinovým bajonetovým konektorem (brzda, kostra, zadní poziční světlo, směrové světlo)</li><li>rozměry 99,5 × 93 × 39,5 mm, uchycení 2× M5 s roztečí 45 mm</li><li>pro levou i pravou stranu, homologace E9 / ECE R06/07</li></ul><p>U LED svítilen počítejte s tím, že díky nízkému odběru je některé vozy s kontrolou osvětlení přívěsu nemusí správně rozpoznat.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "FT-121 LED BAJONET"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–36 V"
+  ],
+  [
+   "Připojení",
+   "bajonetový konektor 5 pin"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E9, ECE R06/07"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "99,5 × 93 × 39,5 mm"
+  ],
+  [
+   "Uchycení",
+   "2× šroub M5, rozteč 45 mm"
+  ],
+  [
+   "Neon efekt",
+   "ano"
+  ]
+ ],
+ "notes": "Fotka -2 je rozměrový nákres (s českými popisky zapojení), přesunuta na konec. Rozměry a uchycení z nákresu."
+}

@@ -1,0 +1,65 @@
+{
+ "code": "101500",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená Aspöck Multipoint V, levá, BL/BR/KO/ML/RZ",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 540,
+ "ean": "",
+ "manufacturer_code": "24-8500-007",
+ "weight_kg": "",
+ "images": [
+  "images/101500/svitilna-aspock-multipoint-v-sdruzena-l-bl-br-ko-ml-rz-baj5-1.jpg",
+  "images/101500/svitilna-aspock-multipoint-v-sdruzena-l-bl-br-ko-ml-rz-baj5-rozmery.jpg"
+ ],
+ "description_html": "<p>Sdružená svítilna <strong>Aspöck Multipoint V</strong> v oblíbeném designu s integrovaným trojúhelníkovým odrazem, který je na přívěsech povinný. Tento kus je určen pro <strong>levou stranu</strong>, pravou verzi nabízíme samostatně.</p><p>Svítilna zajišťuje směrové, brzdové, koncové obrysové a mlhové světlo a také osvětlení registrační značky. Dodává se s 12V žárovkami – pro tažné vozidlo s 24V soustavou stačí žárovky vyměnit za 24V. Připojuje se pětipinovým bajonetem Aspöck a sklo je vyměnitelné.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Aspöck"
+  ],
+  [
+   "Kód výrobce",
+   "24-8500-007"
+  ],
+  [
+   "Určení strany",
+   "levá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, mlhová, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovek)"
+  ],
+  [
+   "Typ odrazky",
+   "trojúhelníková"
+  ],
+  [
+   "Připojení",
+   "bajonet 5 pinů"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Žárovky v balení",
+   "ano (12 V)"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ]
+ ],
+ "notes": "Popis zdroje uvádí osmipinový bajonet, název i parametry 5 pinů – použito 5 pinů. Fotka „-rozmery“ je ve skutečnosti pohled zezadu."
+}

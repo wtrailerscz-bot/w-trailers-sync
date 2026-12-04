@@ -1,0 +1,71 @@
+{
+ "code": "100550",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená Fristom MD-16, levá/pravá, BL/BR/KO",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 283,
+ "ean": "",
+ "manufacturer_code": "MD-016 P",
+ "weight_kg": "",
+ "images": [
+  "images/100550/svitilna-fristom-md-16-sdruzena-l-p-bl-br-ko-1.jpg",
+  "images/100550/svitilna-fristom-md-16-sdruzena-l-p-bl-br-ko-2.jpg",
+  "images/100550/svitilna-fristom-md-16-sdruzena-l-p-bl-br-ko-3.jpg",
+  "images/100550/svitilna-fristom-md-16-sdruzena-l-p-bl-br-ko-4.jpg"
+ ],
+ "description_html": "<p>Fristom MD-16 je osvědčená kulatá zadní svítilna pro přívěsy. Spojuje <strong>brzdové, koncové obrysové a směrové světlo</strong> (bez osvětlení registrační značky) a lze ji namontovat vlevo i vpravo.</p><p>Těleso má průměr 140 mm a hloubku 76 mm, sklo je vyměnitelné a od tělesa ho odděluje gumové těsnění. Osazuje se dvěma žárovkami P21W a jednou R5W s paticí BA15s – podle žárovek funguje na 12 i 24 V. Kabel vstupuje průchodkou. Žárovky se dodávají zvlášť.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "MD-016 P"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovek)"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "E20-9489"
+  ],
+  [
+   "Žárovky v balení",
+   "ne"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "Ø 140 × 76 mm"
+  ]
+ ],
+ "notes": "Fotky -1, -3 a -4 jsou shodné s produktem 100549 (verze s osvětlením SPZ)."
+}

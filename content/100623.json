@@ -1,0 +1,72 @@
+{
+ "code": "100623",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená Fristom FT-088, pravá, BL/BR/KO/ML/RZ, bajonet 5 pin",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 404,
+ "ean": "5907556002524",
+ "manufacturer_code": "FT-088 PPM Bajonet",
+ "weight_kg": "",
+ "images": [
+  "images/100623/svitilna-fristom-ft-088-sdruzena-p-bl-br-ko-ml-rz-baj5-1.jpg"
+ ],
+ "description_html": "<p>Pravá zadní sdružená svítilna Fristom FT-088 PPM s integrovanou <strong>trojúhelníkovou odrazkou</strong>. Plní funkci brzdového, směrového, koncového obrysového a mlhového světla a umí osvětlit registrační značku.</p><p>V balení najdete jak sklíčko pro osvětlení SPZ, tak <strong>záslepku</strong>, kterou ho můžete nahradit, pokud osvětlení značky na této straně nepotřebujete. Připojuje se 5pólovým bajonetovým konektorem, sklo je vyměnitelné a žárovky (12 V) jsou součástí dodávky.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "FT-088 PPM Bajonet"
+  ],
+  [
+   "Určení strany",
+   "pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, mlhová, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovek)"
+  ],
+  [
+   "Typ odrazky",
+   "trojúhelníková"
+  ],
+  [
+   "Připojení",
+   "bajonetový konektor 5 pin"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Žárovky v balení",
+   "ano (12 V)"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Součást balení",
+   "sklíčko osvětlení SPZ, záslepka"
+  ]
+ ],
+ "notes": "Vynechána fotka -2 (zadní strana) – přes černé těleso je vidět zbytek opakovaného vodoznaku VAPP. Zůstává jen jedna fotka."
+}
