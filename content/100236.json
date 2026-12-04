@@ -1,0 +1,68 @@
+{
+ "code": "100236",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená Jokon 2002, pravá, BL/BR/KO/CO/RZ",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 424,
+ "ean": "",
+ "manufacturer_code": "10.2002.031",
+ "weight_kg": "",
+ "images": [
+  "images/100236/svitilna-jokon-2002-sdruzena-p-bl-br-ko-co-rz-1.jpg"
+ ],
+ "description_html": "<h3>Pravá sdružená svítilna s couvacím světlem</h3><p>Jokon 2002 v pravém provedení kombinuje brzdové světlo, blinkr, koncové obrysové světlo, <strong>couvačku</strong> a osvětlení SPZ. Je to protějšek levé verze s mlhovkou.</p><p>Napájení 12 V, žárovky 2× P21W a 1× P21W/5W se dokupují zvlášť. Kabeláž vstupuje průchodkou, rozptylné sklo je vyměnitelné. Rozměry tělesa 188 × 100 × 55 mm, homologace E3-54481.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Jokon"
+  ],
+  [
+   "Kód výrobce",
+   "10.2002.031"
+  ],
+  [
+   "Určení strany",
+   "pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, couvací, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "E3-54481"
+  ],
+  [
+   "Žárovky v balení",
+   "ne"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "188 × 100 × 55 mm"
+  ]
+ ],
+ "notes": "Rozměrový nákres (-2) měl šedé šmouhy po vodoznaku – vynechán, zůstává 1 fotka produktu."
+}

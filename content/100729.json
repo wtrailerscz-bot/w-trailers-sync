@@ -1,0 +1,64 @@
+{
+ "code": "100729",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff protikus závěru bočnic BVG 20-B, vyhnutý",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 48,
+ "ean": "4251302404065",
+ "manufacturer_code": "1860077",
+ "weight_kg": "0.3",
+ "images": [
+  "images/100729/zaver-bocnic-protikus-bvg-20-b-vyhnuty-1.jpg"
+ ],
+ "description_html": "<p>Vyhnutý protikus <strong>Winterhoff BVG 20-B</strong> slouží k zajištění bočnic a zadních čel nákladních přívěsů. Spolupracuje s uzávěry <strong>BV 20-1 a BV 20-3</strong>.</p><p>Vyhnutý tvar je určen pro bočnice s lemováním tloušťky 1,5–3 mm. Díl je z galvanicky pozinkované oceli, dobře tedy odolává korozi i povětrnosti, a vydrží tah až 450 daN.</p><ul><li>rozměry 145 × 35 mm</li><li>rozteč montážních otvorů 47 mm</li><li>hmotnost cca 0,3 kg</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860077"
+  ],
+  [
+   "Typ",
+   "protikus závěru"
+  ],
+  [
+   "Provedení",
+   "vyhnutý"
+  ],
+  [
+   "Pro přezky",
+   "BV 20-1, BV 20-3"
+  ],
+  [
+   "Určení",
+   "bočnice s lemováním 1,5–3 mm"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ],
+  [
+   "Max. zatížení v tahu",
+   "450 daN"
+  ],
+  [
+   "Rozměry",
+   "145 × 35 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "47 mm"
+  ]
+ ],
+ "notes": "Rozměrový nákres (-2) měl růžové zbytky červeného vodoznaku – vynechán, zůstává 1 fotka produktu. Zmínka o modelech přívěsů (VZ 30/31) ze zdroje vypuštěna."
+}

@@ -1,0 +1,56 @@
+{
+ "code": "102919",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Ochranná ohebná trubka (krkavice) na kabely, 16,6/21,2 mm, černá, metráž",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 125,
+ "ean": "",
+ "manufacturer_code": "01193170",
+ "weight_kg": "",
+ "images": [
+  "images/102919/trubka-ohebna-krkavice-k-mechanicke-ochrane-kabelu-cerna-1.jpg"
+ ],
+ "description_html": "<p>Ohebná vlnitá trubka z polyamidu PA 6 chrání kabely a hadice před mechanickým poškozením. Na přívěsu se hodí pro vedení kabeláže podél rámu nebo oje.</p><ul><li>vnitřní průměr <strong>16,6 mm</strong>, vnější 21,2 mm</li><li>odolná proti zalomení, olejům, tukům, benzínu, louhům, kyselinám, UV záření i povětrnosti</li><li>krytí IP 68 (EN 60529), nehořlavá podle UL94-HB, samozhášivá podle FMVSS 302</li><li>bez změkčovadel a halogenů</li><li>pracovní teplota −40 až +120 °C, krátkodobě až +150 °C</li></ul><p>Uplatní se i v rozvaděčích, strojírenství nebo u pohyblivých částí strojů. Prodává se na metry.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "01193170"
+  ],
+  [
+   "Typ",
+   "ochranná vlnitá trubka"
+  ],
+  [
+   "Materiál",
+   "polyamid PA 6"
+  ],
+  [
+   "Vnitřní průměr",
+   "16,6 mm"
+  ],
+  [
+   "Vnější průměr",
+   "21,2 mm"
+  ],
+  [
+   "Barva",
+   "černá"
+  ],
+  [
+   "Krytí",
+   "IP 68"
+  ],
+  [
+   "Provozní teplota",
+   "−40 až +120 °C (krátkodobě +150 °C)"
+  ],
+  [
+   "Balení",
+   "metráž (cena za 1 m)"
+  ]
+ ],
+ "notes": "Cena předpokládána za 1 m (VAPP uvádí skladem v metrech)."
+}

@@ -1,0 +1,74 @@
+{
+ "code": "100241",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená Fristom FT-130 LED 12–36 V, levá/pravá, BL/BR/KO/CO/RZ, bajonet 5 pin",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 1163,
+ "ean": "5907556008199",
+ "manufacturer_code": "FT-130 COF LED BAJONET",
+ "weight_kg": "",
+ "images": [
+  "images/100241/svitilna-fristom-ft-130-sdruzena-led-12-24v-l-p-bl-br-ko-co-rz-baj5-1.jpg",
+  "images/100241/svitilna-fristom-ft-130-sdruzena-led-12-24v-l-p-bl-br-ko-co-rz-baj5-2.jpg",
+  "images/100241/svitilna-fristom-ft-130-sdruzena-led-12-24v-l-p-bl-br-ko-co-rz-baj5-3.jpg"
+ ],
+ "description_html": "<p>Moderní LED svítilna <strong>Fristom FT-130</strong> se stylovým obrysovým světlem s neonovým efektem. Sdružuje integrovanou odrazku, koncové a brzdové světlo, blinkr, couvačku i osvětlení SPZ a hodí se na levou i pravou stranu.</p><p>Elektronika se sama přizpůsobí napětí <strong>12 až 36 V</strong>, takže svítilnu lze použít na osobních i nákladních soupravách bez výměny žárovek. LED technologie má velmi nízkou spotřebu a dobře snáší otřesy. Připojení přes 5pinový bajonetový konektor.</p><p><strong>Upozornění:</strong> některé automobily s kontrolou světel přívěsu rozpoznají jen žárovkové svítilny a při připojení LED s nízkým odběrem mohou hlásit chybu nebo svítilnu nerozsvítit.</p><ul><li>rozměry 220 × 100 × 59,5 mm</li><li>rozteč upevňovacích šroubů M6: 150 mm</li><li>sklo není vyměnitelné</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "FT-130 COF LED BAJONET"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, couvací, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–36 V"
+  ],
+  [
+   "Typ odrazky",
+   "netrojúhelníková"
+  ],
+  [
+   "Připojení",
+   "bajonetový konektor 5 pin"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E9 a ECE"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "220 × 100 × 59,5 mm"
+  ],
+  [
+   "Uchycení",
+   "2× šroub M6, rozteč 150 mm"
+  ]
+ ],
+ "notes": "Hlavní fotka je malý rozměrový nákres se zbytky dlaždicového vodoznaku VAPP v pozadí; zbylé 2 fotky jsou jen noční snímky rozsvíceného obrysu – chybí normální fotka svítilny. Napětí: název VAPP uvádí 12-24V, parametry i popis 12–36 V – použito 12–36 V."
+}

@@ -1,0 +1,65 @@
+{
+ "code": "102151",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "SPP protikus závěru bočnic Z-11",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 24,
+ "ean": "",
+ "manufacturer_code": "Z-11",
+ "weight_kg": "",
+ "images": [
+  "images/102151/zaver-bocnic-protikus-spp-z-11-1.jpg",
+  "images/102151/zaver-bocnic-protikus-spp-z-11-rozmery.jpg"
+ ],
+ "description_html": "<p>Protikus SPP Z-11 je protilehlý díl k uzávěrům <strong>ZB-11 a ZB-13</strong>. Používá se k zajištění bočnic, vík, dvířek a poklopů přívěsných vozíků a běžně ho najdete na přívěsech Agados, Vezeko, Paragan a dalších.</p><ul><li>pozinkovaná ocel odolná proti korozi</li><li>zatížení do 400 kg, certifikace DEKRA</li><li>rozměr 37 × 39 mm, výška 13,5 mm</li><li>3 otvory Ø 5,2 mm v rozteči 25 mm</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "SPP"
+  ],
+  [
+   "Kód výrobce",
+   "Z-11"
+  ],
+  [
+   "Typ",
+   "protikus"
+  ],
+  [
+   "Pro závěry",
+   "SPP ZB-11, ZB-13"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Max. zatížení",
+   "400 kg"
+  ],
+  [
+   "Rozměry",
+   "37 × 39 × 13,5 mm"
+  ],
+  [
+   "Otvory pro šrouby",
+   "3× Ø 5,2 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "25 mm"
+  ],
+  [
+   "Homologace",
+   "DEKRA"
+  ]
+ ],
+ "notes": "Hmotnost „cca 0,01 kg“ z popisu nevyplněna (přibližná, u ocelového dílu tohoto rozměru nepravděpodobná)."
+}

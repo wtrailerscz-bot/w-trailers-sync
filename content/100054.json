@@ -1,0 +1,70 @@
+{
+ "code": "100054",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená PROMOT LT70, levá/pravá, BL/BR/KO/RZ",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 184,
+ "ean": "",
+ "manufacturer_code": "00070",
+ "weight_kg": "",
+ "images": [
+  "images/100054/svitilna-promot-lt70-sdruzena-l-p-bl-br-ko-rz-1.jpg",
+  "images/100054/svitilna-promot-lt70-sdruzena-l-p-bl-br-ko-rz-2.jpg",
+  "images/100054/svitilna-promot-lt70-sdruzena-l-p-bl-br-ko-rz-3.jpg"
+ ],
+ "description_html": "<p>Kompaktní čtyřfunkční svítilna PROMOT LT70 pro zadní osvětlení lehkých přívěsů. Na jednom tělese najdete brzdové světlo, blinkr, obrysové světlo a osvětlení registrační značky.</p><p>Pracuje na 12 V se žárovkami 2× P21W a 1× C5W, které nejsou součástí balení. Vodiče se přivádějí průchodkou v zadní části, rozptylné sklo lze vyměnit. Rozměry 110 × 102 × 55 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "PROMOT"
+  ],
+  [
+   "Kód výrobce",
+   "00070"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "E20-9105"
+  ],
+  [
+   "Žárovky v balení",
+   "ne"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "110 × 102 × 55 mm"
+  ]
+ ],
+ "notes": "Určení strany doplněno z názvu (L/P)."
+}

@@ -1,0 +1,57 @@
+{
+ "code": "100941",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "KNOTT přezka bočnic bez protikusu, plochý třmen se šestihranem",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 167,
+ "ean": "4250269213734",
+ "manufacturer_code": "401552.002",
+ "weight_kg": "",
+ "images": [
+  "images/100941/zaver-bocnic-knott-prezka-bez-protikusu-plochy-trmen-sestihran-1.jpg",
+  "images/100941/zaver-bocnic-knott-prezka-bez-protikusu-plochy-trmen-sestihran-2.jpg"
+ ],
+ "description_html": "<p>Pozinkovaná přezka KNOTT k uzavírání bočnic přívěsů. Má <strong>plochý třmen se šestihranem</strong> a pákovou rukojeť, která uzávěr pevně dotáhne k protikusu.</p><p>Celková délka 229 mm, šířka základny 90 mm, výška 39 mm, tloušťka plechu 2,5 mm. Protikus není součástí dodávky.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "401552.002"
+  ],
+  [
+   "Typ",
+   "přezka bez protikusu"
+  ],
+  [
+   "Třmen",
+   "plochý se šestihranem"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Rozměry",
+   "229 × 90 × 39 mm"
+  ],
+  [
+   "Tloušťka plechu",
+   "2,5 mm"
+  ],
+  [
+   "Protikus",
+   "není součástí"
+  ]
+ ],
+ "notes": "Původní popis prázdný, rozměry převzaty z výkresu."
+}

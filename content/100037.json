@@ -1,0 +1,56 @@
+{
+ "code": "100037",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff přezka litinová EXZV 10-2 se stavitelným třmenem (bez protikusu)",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 497,
+ "ean": "4045541067828",
+ "manufacturer_code": "1860069",
+ "weight_kg": "",
+ "images": [
+  "images/100037/prezka-litinova-exzv-10-2-se-stavitelnym-trmenem-bez-protikusu-1.jpg"
+ ],
+ "description_html": "<h3>Masivní litinová přezka pro sklopné nástavby</h3><p>Uzávěr Winterhoff EXZV 10-2 je určený k zajištění sklopných bočnic a čel přívěsů. Třmen je stavitelný, takže dotažení uzávěru lze přesně doladit podle vůle nástavby.</p><p><strong>Rozměry pro montáž:</strong></p><ul><li>rozteč upevňovacích otvorů na výšku 65 mm</li><li>rozteč na šířku 65 mm (u oka) a 70 mm (u rukojeti)</li><li>průměr otvorů 9 mm</li><li>oko třmenu: vnitřní šířka 18 mm, vnější 41 mm</li></ul><p>Dodává se samotná přezka, protikus je potřeba objednat zvlášť.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860069"
+  ],
+  [
+   "Typ",
+   "přezka (uzávěr)"
+  ],
+  [
+   "Materiál",
+   "litina"
+  ],
+  [
+   "Třmen",
+   "stavitelný"
+  ],
+  [
+   "Rozteč otvorů",
+   "65 × 65 / 70 mm"
+  ],
+  [
+   "Průměr otvorů",
+   "9 mm"
+  ],
+  [
+   "Šířka oka vnitřní / vnější",
+   "18 / 41 mm"
+  ],
+  [
+   "Protikus",
+   "není součástí"
+  ]
+ ],
+ "notes": ""
+}

@@ -1,0 +1,72 @@
+{
+ "code": "100171",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená AJ.BA FP11, levá/pravá, BL/BR/KO/RZ",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 129,
+ "ean": "",
+ "manufacturer_code": "8001022",
+ "weight_kg": "",
+ "images": [
+  "images/100171/svitilna-aj-ba-fp11-sdruzena-l-p-bl-br-ko-rz-1.jpg"
+ ],
+ "description_html": "<h3>Sdružená svítilna AJ.BA FP11</h3><ul><li>funkce: brzdové světlo, směrovka, koncové obrysové světlo, osvětlení SPZ</li><li>montáž na levou i pravou stranu</li><li>12 V, žárovky 1× P21W a 1× P21W/5W (nejsou součástí dodávky)</li><li>připojení přes průchodku, vyměnitelné sklo</li><li>rozměry 108 × 103 × 52 mm, upevnění šrouby Ø 5 mm s roztečí 45 nebo 55 mm</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "AJ.BA"
+  ],
+  [
+   "Kód výrobce",
+   "8001022"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, osvětlení SPZ"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12 V"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "E3-50789"
+  ],
+  [
+   "Žárovky v balení",
+   "ne"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "108 × 103 × 52 mm"
+  ],
+  [
+   "Uchycení",
+   "šrouby Ø 5 mm, rozteč 45/55 mm"
+  ]
+ ],
+ "notes": "Jediná fotka je rozměrový nákres a jsou na něm výrazné zbytky červeného vodoznaku VAPP; chybí fotka samotné svítilny."
+}

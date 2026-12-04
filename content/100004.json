@@ -1,0 +1,40 @@
+{
+ "code": "100004",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Protikus k litinové přezce EXZV 10-1 se stavitelným třmenem",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 69,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/100004/protikus-k-litinove-presce-se-stavitelnym-trmenem-1.jpg"
+ ],
+ "description_html": "<p>Litinový háček, do kterého zapadá stavitelný třmen přezky <strong>EXZV 10-1</strong>. Montuje se na protilehlý díl nástavby a spolu s přezkou drží sklopnou stěnu bezpečně zavřenou.</p><ul><li>materiál: litina</li><li>výška protikusu přibližně 40 mm</li><li>síla háku přibližně 14 mm</li></ul>",
+ "params": [
+  [
+   "Typ",
+   "protikus"
+  ],
+  [
+   "Materiál",
+   "litina"
+  ],
+  [
+   "Pro přezky",
+   "EXZV 10-1"
+  ],
+  [
+   "Výška",
+   "cca 40 mm"
+  ],
+  [
+   "Síla háku",
+   "cca 14 mm"
+  ]
+ ],
+ "notes": "Druhá fotka (označená jako -rozmery, ve skutečnosti fotka) měla po celé ploše zbytky dlaždicového vodoznaku VAPP – vynechána, zůstává 1 fotka. Výrobce neuveden; údaj „50.15795x“ nevyplněn jako kód výrobce (neověřitelný, výrobce neznámý)."
+}

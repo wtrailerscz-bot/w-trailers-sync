@@ -1,0 +1,47 @@
+{
+ "code": "101142",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Propojovací kabel 0,5 m s konektorem QS75 (Snap-In), Fristom",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 71,
+ "ean": "5907556023383",
+ "manufacturer_code": "QS075 M05 F1",
+ "weight_kg": "",
+ "images": [
+  "images/101142/kabel-propojovaci-0-5m-zakonceni-qs75-1.jpg",
+  "images/101142/kabel-propojovaci-0-5m-zakonceni-qs75-4.jpg",
+  "images/101142/kabel-propojovaci-0-5m-zakonceni-qs75-2.jpg",
+  "images/101142/kabel-propojovaci-0-5m-zakonceni-qs75-3.jpg"
+ ],
+ "description_html": "<p>Krátký kabel Fristom slouží k připojení svítilen, které nemají vlastní konektor Snap-In, na plochý dvoužilový kabel <strong>2 × 0,75 mm² systému QS75</strong>. Obrysovou nebo jinou svítilnu tak napojíte kdekoli po délce vedení.</p><h3>Montáž</h3><ul><li>konektor přiložte k plochému kabelu a nacvakněte protikus – hroty kontaktů se samy prořežou do žil</li><li>protikus má západky na obou stranách, pro spolehlivý spoj zacvakněte obě</li><li>kontakty doporučujeme předem ošetřit kontaktní vazelínou a spoj zatěsnit samovulkanizační páskou</li><li>na druhém konci jsou ploché faston koncovky</li></ul><p>Snap-in protikus je součástí balení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "QS075 M05 F1"
+  ],
+  [
+   "Typ",
+   "propojovací kabel Snap-In"
+  ],
+  [
+   "Délka",
+   "0,5 m"
+  ],
+  [
+   "Konektory",
+   "Snap-In pro plochý kabel QS75 (2 × 0,75 mm²)"
+  ],
+  [
+   "Příslušenství",
+   "protikus konektoru"
+  ]
+ ],
+ "notes": ""
+}

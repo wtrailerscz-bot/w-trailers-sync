@@ -1,0 +1,53 @@
+{
+ "code": "100754",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Protikus k uzávěru bočnic, rovný, 58 × 25 mm",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 28,
+ "ean": "",
+ "manufacturer_code": "44010601",
+ "weight_kg": "",
+ "images": [
+  "images/100754/protikus-k-uzaveru-rovny-58x25mm-1.jpg",
+  "images/100754/protikus-k-uzaveru-rovny-58x25mm-rozmery.jpg"
+ ],
+ "description_html": "<ul><li>rovný protikus k přezkám bočnic</li><li>pozinkovaný plech tloušťky <strong>2 mm</strong></li><li>dva otvory Ø 5 mm v rozteči 20 mm pro přišroubování nebo nanýtování</li><li>rozměr 58 × 25 mm</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "44010601"
+  ],
+  [
+   "Typ",
+   "protikus rovný"
+  ],
+  [
+   "Materiál",
+   "ocelový plech"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Tloušťka plechu",
+   "2 mm"
+  ],
+  [
+   "Rozměry",
+   "58 × 25 mm"
+  ],
+  [
+   "Otvory pro šrouby",
+   "2× Ø 5 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "20 mm"
+  ]
+ ],
+ "notes": "Výkres uvádí celkovou délku 65 mm, název 58 × 25 mm – ponechán rozměr z názvu. Vynechán nesmyslný parametr „kolová jednotka AL-KO 2361 AAA“."
+}

@@ -1,0 +1,79 @@
+{
+ "code": "100191",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Svítilna sdružená Jokon 610, levá, BL/BR/KO/CO/ML, bajonet 6 pin",
+ "brand": "W trailers",
+ "category_id": "14959",
+ "category_path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 742,
+ "ean": "",
+ "manufacturer_code": "10.2050.010",
+ "weight_kg": "",
+ "images": [
+  "images/100191/svitilna-jokon-610-sdruzena-l-bl-br-ko-co-ml-baj6-1.jpg",
+  "images/100191/svitilna-jokon-610-sdruzena-l-bl-br-ko-co-ml-baj6-2.jpg",
+  "images/100191/svitilna-jokon-610-sdruzena-l-bl-br-ko-co-ml-baj6-3.jpg",
+  "images/100191/svitilna-jokon-610-sdruzena-l-bl-br-ko-co-ml-baj6-4.jpg"
+ ],
+ "description_html": "<p>Velká oválná sdružená svítilna <strong>Jokon 610</strong> na levou stranu přívěsu. Kromě brzdového a obrysového světla a směrovky obsahuje i <strong>mlhovku a couvací světlo</strong>, v přední části je integrovaná trojúhelníková odrazka.</p><p>Elektrické připojení řeší bajonetový konektor se 6 piny, takže svítilnu lze rychle vyměnit bez stříhání kabelů. Provozní napětí 12 nebo 24 V podle použitých žárovek; v balení jsou žárovky 12 V. Sklo je vyměnitelné.</p><ul><li>rozměry 286 × 138 × 60 mm</li><li>rozteč upevňovacích šroubů M6: 120 mm</li><li>homologace E1-021206</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Jokon"
+  ],
+  [
+   "Kód výrobce",
+   "10.2050.010"
+  ],
+  [
+   "Určení strany",
+   "levá"
+  ],
+  [
+   "Funkce",
+   "brzdová, směrová, koncová obrysová, mlhová, couvací"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovek)"
+  ],
+  [
+   "Typ odrazky",
+   "trojúhelníková"
+  ],
+  [
+   "Připojení",
+   "bajonetový konektor 6 pin"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "E1-021206"
+  ],
+  [
+   "Žárovky v balení",
+   "ano (12 V)"
+  ],
+  [
+   "Integrovaný kontrolbox",
+   "ne"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "286 × 138 × 60 mm"
+  ],
+  [
+   "Uchycení",
+   "2× šroub M6, rozteč 120 mm"
+  ]
+ ],
+ "notes": "Zdrojový popis (slovensky) patří k jinému výrobku – LED svítilna Jokon řady 920 s kontrolboxem, IP67, pro pravou stranu, 7pólový bajonet; neodpovídá názvu ani parametrům (žárovková, levá, bajonet 6 pin). Popis napsán jen podle názvu, parametrů a nákresu."
+}

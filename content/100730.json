@@ -1,0 +1,60 @@
+{
+ "code": "100730",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff protikus závěru bočnic BVG 60-A, malý rovný",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 29,
+ "ean": "4251302404072",
+ "manufacturer_code": "1860081",
+ "weight_kg": "",
+ "images": [
+  "images/100730/zaver-bocnic-protikus-bvg-60-a-maly-rovny-1.jpg"
+ ],
+ "description_html": "<p>Malý rovný protikus Winterhoff BVG 60-A k uzávěrům řady <strong>BV 60-1</strong>. Hodí se na bočnice nákladních přívěsů bez zvýšeného lemu.</p><ul><li>pozinkovaná ocel, odolné provedení</li><li>rozměry 90 × 30 mm</li><li>rozteč montážních otvorů 22 mm</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860081"
+  ],
+  [
+   "Typ",
+   "protikus závěru"
+  ],
+  [
+   "Provedení",
+   "rovný, malý"
+  ],
+  [
+   "Pro přezky",
+   "BV 60-1"
+  ],
+  [
+   "Určení",
+   "bočnice bez zvýšeného lemování"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Rozměry",
+   "90 × 30 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "22 mm"
+  ]
+ ],
+ "notes": ""
+}

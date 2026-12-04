@@ -1,0 +1,44 @@
+{
+ "code": "100753",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Uzávěr bočnic – přezka se závlačkou",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 185,
+ "ean": "",
+ "manufacturer_code": "44010600 + 44010602",
+ "weight_kg": "",
+ "images": [
+  "images/100753/uzaver-prezka-se-zavlackou-1.jpg"
+ ],
+ "description_html": "<p>Jednoduchá pozinkovaná přezka, kterou se zajišťují <strong>přední i zadní čela</strong> přívěsů. Stejně dobře poslouží i k zajištění nástaveb bočnic u lehkých přívěsů do 750 kg – typicky se s ní setkáte na přívěsech Handy 3,7 s nástavbou.</p><p>Uzávěr se po zaklapnutí jistí drátěnou závlačkou na řetízku, takže se nemůže samovolně uvolnit ani ztratit.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "44010600 + 44010602"
+  ],
+  [
+   "Typ",
+   "přezka se závlačkou"
+  ],
+  [
+   "Pojistka",
+   "závlačka na řetízku"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Určení",
+   "čela a nástavby bočnic přívěsů do 750 kg"
+  ]
+ ],
+ "notes": "Druhá fotka vynechána – byl na ní vidět vodoznak VAPP. Kód výrobce je kombinace dvou čísel (přezka + závlačka) bez uvedeného výrobce."
+}

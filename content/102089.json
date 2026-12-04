@@ -1,0 +1,52 @@
+{
+ "code": "102089",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Bužírka smršťovací WAPRO 3:1 (19,1/6 mm), černá, metráž",
+ "brand": "W trailers",
+ "category_id": "14989",
+ "category_path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
+ "price": 163,
+ "ean": "",
+ "manufacturer_code": "WSTH 3-190-00",
+ "weight_kg": "",
+ "images": [
+  "images/102089/buzirka-smrstovaci-wapro-3-1-19-1-6mm-metraz-1.jpg"
+ ],
+ "description_html": "<p>Smršťovací bužírka WAPRO v černé barvě s poměrem smrštění 3:1. Z původního průměru <strong>19,1 mm</strong> se po zahřátí stáhne na <strong>6 mm</strong>, takže zvládne i silnější svazky vodičů a konektory. Hodí se na izolaci a ochranu spojů elektroinstalace přívěsu, pracovní rozsah je −55 až +135 °C.</p><p>Prodej na metry, cena platí za 1 m.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "WAPRO"
+  ],
+  [
+   "Kód výrobce",
+   "WSTH 3-190-00"
+  ],
+  [
+   "Typ",
+   "smršťovací bužírka"
+  ],
+  [
+   "Poměr smrštění",
+   "3:1"
+  ],
+  [
+   "Průměr před / po smrštění",
+   "19,1 / 6 mm"
+  ],
+  [
+   "Barva",
+   "černá"
+  ],
+  [
+   "Provozní teplota",
+   "−55 až +135 °C"
+  ],
+  [
+   "Balení",
+   "metráž (cena za 1 m)"
+  ]
+ ],
+ "notes": ""
+}
