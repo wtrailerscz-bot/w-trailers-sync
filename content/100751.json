@@ -1,0 +1,44 @@
+{
+ "code": "100751",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff pant BSCHG 50-8-A – čep s plochým úchytem",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 42,
+ "ean": "4251302404225",
+ "manufacturer_code": "1860147",
+ "weight_kg": "",
+ "images": [
+  "images/100751/pant-bschg-50-8-a-cep-s-plochym-uchytem-1.jpg"
+ ],
+ "description_html": "<h3>Čepová část malého pantu</h3><ul><li>čep o průměru <strong>8 mm</strong> s plochým úchytem</li><li>úchyt z plechu tloušťky 2 mm</li><li>3 předvrtané otvory Ø 5,2 mm pro přišroubování nebo nanýtování</li><li>pozinkované provedení</li></ul><p>Doplňuje se pouzdrem s plochým úchytem BSCH 50-8-1.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860147"
+  ],
+  [
+   "Typ",
+   "čep pantu s plochým úchytem"
+  ],
+  [
+   "Průměr čepu",
+   "8 mm"
+  ],
+  [
+   "Tloušťka plechu",
+   "2 mm"
+  ],
+  [
+   "Otvory pro šrouby",
+   "3× Ø 5,2 mm"
+  ]
+ ],
+ "notes": ""
+}

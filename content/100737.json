@@ -1,0 +1,57 @@
+{
+ "code": "100737",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff pant bočnic BSCH 10-270 mm – horní díl",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 171,
+ "ean": "4045541069303",
+ "manufacturer_code": "1860127",
+ "weight_kg": "",
+ "images": [
+  "images/100737/pant-bocnic-ww-bsch-10-270-mm-horni-dil-1.jpg",
+  "images/100737/pant-bocnic-ww-bsch-10-270-mm-horni-dil-2.jpg"
+ ],
+ "description_html": "<p><strong>Dlouhý horní díl pantu</strong> o celkové délce 274 mm. Díky své délce bočnici zároveň částečně vyztuží.</p><p>Díl je z pozinkovaného plechu tloušťky 2 mm, šířka 56 mm. Dodává se nevrtaný – otvory pro uchycení k bočnici vyvrtáte na míru, i ve více místech. Oko pro čep má průměr 17 mm a hodí se pro čepy o průměru 16 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860127"
+  ],
+  [
+   "Typ",
+   "horní díl pantu bočnic"
+  ],
+  [
+   "Délka",
+   "274 mm"
+  ],
+  [
+   "Šířka",
+   "56 mm"
+  ],
+  [
+   "Tloušťka plechu",
+   "2 mm"
+  ],
+  [
+   "Průměr čepu",
+   "16 mm"
+  ],
+  [
+   "Montáž",
+   "nevrtaný, vrtá se s bočnicí"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ]
+ ],
+ "notes": "Šířka 56 mm a tloušťka 2 mm převzaty z výkresu."
+}

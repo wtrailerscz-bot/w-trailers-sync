@@ -1,0 +1,50 @@
+{
+ "code": "110370",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Opěrná noha výklopná Winterhoff ADS 460V",
+ "brand": "W trailers",
+ "category_id": "14884",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrné nohy",
+ "price": 1231,
+ "ean": "4251302405024",
+ "manufacturer_code": "1860696",
+ "weight_kg": "",
+ "images": [
+  "images/110370/operna-noha-ads-460v-1.jpg",
+  "images/110370/operna-noha-ads-460v-3.jpg",
+  "images/110370/operna-noha-ads-460v-4.jpg"
+ ],
+ "description_html": "<p><strong>Winterhoff ADS 460V</strong> je výklopná opěrná noha pro karavany, obytné přívěsy a prodejní stánky. Ovládá se otáčením šestihranu 19 mm, kterým nohu vyklopíte až o 450 mm.</p><p>Sada čtyř nohou vyklopených pod úhlem 45° unese 1800 kg.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "WINTERHOFF"
+  ],
+  [
+   "Kód výrobce",
+   "1860696"
+  ],
+  [
+   "Provedení nohy",
+   "sklopné"
+  ],
+  [
+   "Šestihran",
+   "19 mm"
+  ],
+  [
+   "Max. výsuv",
+   "450 mm"
+  ],
+  [
+   "Max. povolené zatížení",
+   "1800 kg (4 nohy při 45°)"
+  ],
+  [
+   "Délka",
+   "490 mm"
+  ]
+ ],
+ "notes": "2. fotka (nekvalitní skenovaný výkres se skvrnami) vynechána, rozměry jsou na 3. a 4. fotce. Délka 490 mm z výkresu."
+}

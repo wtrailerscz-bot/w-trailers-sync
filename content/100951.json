@@ -1,0 +1,57 @@
+{
+ "code": "100951",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Pant bočnic KNOTT ZW-01.320 – horní díl, 324 mm",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 236,
+ "ean": "4250269216735",
+ "manufacturer_code": "404273.004",
+ "weight_kg": "",
+ "images": [
+  "images/100951/pant-bocnic-knott-zw-01-320-324-mm-horni-dil-1.jpg",
+  "images/100951/pant-bocnic-knott-zw-01-320-324-mm-horni-dil-rozmery.jpg"
+ ],
+ "description_html": "<p>Horní díl pantu bočnice <strong>KNOTT ZW-01.320</strong> o celkové délce 324 mm. Dodává se bez otvorů, takže si ho s bočnicí svrtáte přesně podle potřeby – klidně i ve více místech. Díky své délce zároveň bočnici vyztuží.</p><ul><li>otvor pro čep o průměru 16 mm</li><li>galvanicky pozinkovaná ocel</li><li>šířka 60 mm</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "404273.004"
+  ],
+  [
+   "Typ",
+   "horní díl pantu bočnice"
+  ],
+  [
+   "Délka",
+   "324 mm"
+  ],
+  [
+   "Šířka",
+   "60 mm"
+  ],
+  [
+   "Průměr otvoru pro čep",
+   "16 mm"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ],
+  [
+   "Montáž",
+   "vrtání dle potřeby (dodáváno nevrtané)"
+  ]
+ ],
+ "notes": "Popis uvádí otvor pro čep 16 mm, výkres ukazuje ø17 – ponecháno 16 mm dle popisu."
+}

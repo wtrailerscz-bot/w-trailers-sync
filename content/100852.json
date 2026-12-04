@@ -1,0 +1,44 @@
+{
+ "code": "100852",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff pant bočnic BSCH 10-12-90 mm – horní díl",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 48,
+ "ean": "4251302406939",
+ "manufacturer_code": "1860141",
+ "weight_kg": "",
+ "images": [
+  "images/100852/pant-bocnic-ww-bsch-10-12-90-mm-horni-dil-1.jpg"
+ ],
+ "description_html": "<p>Krátký horní díl pantu bočnic <strong>Winterhoff BSCH 10</strong> v délce 90 mm. Je vyrobený z pozinkovaného plechu a má dva předvrtané otvory pro přišroubování nebo nanýtování k bočnici.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860141"
+  ],
+  [
+   "Typ",
+   "horní díl pantu bočnic"
+  ],
+  [
+   "Délka",
+   "90 mm"
+  ],
+  [
+   "Otvory pro šrouby",
+   "2 předvrtané"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ]
+ ],
+ "notes": "Zdroj nemá popis – text sestaven z názvu a fotky. Druhá fotka byla téměř shodná s první (duplikát), vynechána."
+}

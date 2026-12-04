@@ -1,0 +1,55 @@
+{
+ "code": "90800",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Opěrná noha trubková Karox TL 48/700",
+ "brand": "W trailers",
+ "category_id": "14884",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrné nohy",
+ "price": 264,
+ "ean": "8594235231343",
+ "manufacturer_code": "SN-PS3",
+ "weight_kg": "",
+ "images": [
+  "images/90800/operna-noha-trubkova-karox-tl-48-700-1.jpg",
+  "images/90800/operna-noha-trubkova-karox-tl-48-700-2.jpg",
+  "images/90800/operna-noha-trubkova-karox-tl-48-700-3.jpg",
+  "images/90800/operna-noha-trubkova-karox-tl-48-700-4.jpg"
+ ],
+ "description_html": "<p>Pevná trubková opěrná noha <strong>Karox TL 48/700</strong> pro držák (klemu) na trubku průměru 48 mm. Nahoře má třmenovou rukojeť, dole kruhovou patku Ø 86 mm.</p><ul><li>délka trubky 700 mm, celkem 763 mm</li><li>průměr trubky 48 mm</li><li>max. statické zatížení 250 kg</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "KAROX"
+  ],
+  [
+   "Kód výrobce",
+   "SN-PS3"
+  ],
+  [
+   "Provedení nohy",
+   "pevné"
+  ],
+  [
+   "Délka trubky",
+   "700 mm"
+  ],
+  [
+   "Celková délka",
+   "763 mm"
+  ],
+  [
+   "Průměr trubky",
+   "48 mm"
+  ],
+  [
+   "Max. statická nosnost",
+   "250 kg"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ]
+ ],
+ "notes": "Patka Ø 86 mm z výkresu."
+}

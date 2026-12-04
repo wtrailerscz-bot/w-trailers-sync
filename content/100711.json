@@ -1,0 +1,40 @@
+{
+ "code": "100711",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff pant bočnic BSCH 30-1, nerozebíratelný",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 145,
+ "ean": "4251302404157",
+ "manufacturer_code": "1860107",
+ "weight_kg": "",
+ "images": [
+  "images/100711/pant-bocnic-ww-bsch-30-1-nerozebiratelny-1.jpg"
+ ],
+ "description_html": "<p>Bočnicový pant <strong>Winterhoff BSCH 30-1</strong> má čep pevně zalisovaný ve spodním dílu, takže ho nelze jednoduše rozebrat. Oceníte ho všude, kde nechcete, aby někdo bočnici či dvířka sundal z pantů – typicky u uzamykatelných nástaveb a skříňových přívěsů.</p><p>Celý pant je galvanicky pozinkovaný a dobře odolává povětrnosti.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860107"
+  ],
+  [
+   "Typ",
+   "pant bočnic, nerozebíratelný"
+  ],
+  [
+   "Provedení",
+   "čep napevno zalisovaný"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ]
+ ],
+ "notes": ""
+}

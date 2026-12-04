@@ -1,0 +1,48 @@
+{
+ "code": "100732",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff čep pantu BSCHG/10/B s pružinovou pojistkou v držáku",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 109,
+ "ean": "",
+ "manufacturer_code": "1860091 + 1860093",
+ "weight_kg": "",
+ "images": [
+  "images/100732/cep-pantu-s-pruzinou-bschg-10-b-v-drzaku-1.jpg"
+ ],
+ "description_html": "<h3>Rozebíratelný spoj bočnicového pantu</h3><p>Sada čepu a držáku pro panty řady BSCH tam, kde je potřeba bočnice často a pohodlně snímat.</p><ul><li>čep z plné kulatiny o průměru <strong>16 mm</strong></li><li>v držáku je čep jištěn pružinou – po jejím odjištění se čep snadno vytáhne a spojení s horním dílem pantu se rozpojí</li><li>oba díly jsou galvanicky pozinkované</li><li>v balení: 1× čep s pružinou, 1× držák čepu</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860091 + 1860093"
+  ],
+  [
+   "Typ",
+   "čep pantu s držákem"
+  ],
+  [
+   "Průměr čepu",
+   "16 mm"
+  ],
+  [
+   "Pojistka čepu",
+   "pružinová"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ],
+  [
+   "Obsah sady",
+   "1× čep s pružinou, 1× držák čepu"
+  ]
+ ],
+ "notes": "Kód výrobce je sada dvou kódů (čep 1860091 + držák 1860093); EAN sady není uveden."
+}

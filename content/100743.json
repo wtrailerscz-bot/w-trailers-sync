@@ -1,0 +1,48 @@
+{
+ "code": "100743",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff čep pantu BSCHG/10/B s pružinovou pojistkou",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 99,
+ "ean": "4251302404102",
+ "manufacturer_code": "1860091",
+ "weight_kg": "",
+ "images": [
+  "images/100743/cep-pantu-bschg-10-b-s-pruzinovou-pojistkou-1.jpg"
+ ],
+ "description_html": "<p>Náhradní čep pro bočnicové panty, zajištěný <strong>pružinovou pojistkou</strong>. Vyrobený je z plné kulatiny Ø 16 mm a galvanicky pozinkovaný.</p><ul><li>celková délka 71 mm (tělo 64 mm + hlava 7 mm)</li><li>balení obsahuje 1 čep s pojistkou</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860091"
+  ],
+  [
+   "Typ",
+   "čep pantu"
+  ],
+  [
+   "Průměr čepu",
+   "16 mm"
+  ],
+  [
+   "Délka",
+   "71 mm (tělo 64 mm + hlava 7 mm)"
+  ],
+  [
+   "Pojistka čepu",
+   "pružinová"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ]
+ ],
+ "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+ "code": "100964",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Čep pantu Winterhoff BSCHG 10-14-E k navaření",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 57,
+ "ean": "4045541068900",
+ "manufacturer_code": "1860105",
+ "weight_kg": "",
+ "images": [
+  "images/100964/cep-pantu-bschg-10-14-e-k-navareni-1.jpg"
+ ],
+ "description_html": "<p>Lomený čep pantu <strong>Winterhoff BSCHG 10-14-E</strong> určený k přivaření na rám nebo bočnici přívěsu. Čep je dodáván bez povrchové úpravy, aby se dal bez problémů svařovat; po navaření ho doporučujeme ošetřit nátěrem. Závlačka není součástí balení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "WINTERHOFF"
+  ],
+  [
+   "Kód výrobce",
+   "1860105"
+  ],
+  [
+   "Typ",
+   "čep pantu"
+  ],
+  [
+   "Montáž",
+   "navaření"
+  ],
+  [
+   "Povrchová úprava",
+   "bez povrchové úpravy"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Spojovací materiál",
+   "bez závlačky"
+  ]
+ ],
+ "notes": "Na fotce je měřítko s nápisy výrobce měřidla (ne VAPP)."
+}

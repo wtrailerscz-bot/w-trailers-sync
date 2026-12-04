@@ -1,0 +1,49 @@
+{
+ "code": "101258",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Pant bočnic 180 mm, otvor 10,5 mm, pozink",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 90,
+ "ean": "",
+ "manufacturer_code": "73010-102300",
+ "weight_kg": "",
+ "images": [
+  "images/101258/pant-bocnic-180-10-5-np-poc-1.jpg",
+  "images/101258/pant-bocnic-180-10-5-np-poc-2.jpg"
+ ],
+ "description_html": "<h3>Náhradní pant čela přívěsu</h3><p>Plochý pant slouží k uchycení a sklápění předního nebo zadního čela přívěsného vozíku. Uplatní se na nebrzděných i brzděných přívěsech Agados řady N a na vozících dalších výrobců se stejným uchycením.</p><ul><li><strong>délka:</strong> 180 mm</li><li><strong>otvor pro čep:</strong> 10,5 mm</li><li><strong>materiál:</strong> pozinkovaná ocel odolná proti korozi</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "73010-102300"
+  ],
+  [
+   "Typ",
+   "pant bočnice"
+  ],
+  [
+   "Délka",
+   "180 mm"
+  ],
+  [
+   "Průměr otvoru pro čep",
+   "10,5 mm"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "pozink"
+  ],
+  [
+   "Určení",
+   "přední / zadní čelo přívěsu"
+  ]
+ ],
+ "notes": "3. fotka byla duplikát 1. – vynechána. 2. fotka je výkres (není označena jako -rozmery). Výrobce neuveden, kód 73010-102300 ponechán jako kód výrobce (Agados díl?) – ověřit."
+}

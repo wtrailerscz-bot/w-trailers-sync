@@ -1,0 +1,30 @@
+{
+ "code": "101345",
+ "status": "review",
+ "prepared": "2026-12-04",
+ "name": "Uložení pantu hliníkových bočnic, otvor 12 mm",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 123,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [],
+ "description_html": "<p>Uložení (pouzdro) pantu pro hliníkové bočnice sklopných přívěsů. Otvor pro čep pantu má průměr <strong>12 mm</strong>.</p>",
+ "params": [
+  [
+   "Typ",
+   "uložení pantu bočnice"
+  ],
+  [
+   "Průměr otvoru pro čep",
+   "12 mm"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Produkt nemá žádnou fotku. Díl je určen pro konkrétní sklopné přívěsy dodavatele (z názvu odstraněny modely) – zvážit, zda nabízet. Materiál „hliník“ odvozen z interního kódu – ověřit."
+}

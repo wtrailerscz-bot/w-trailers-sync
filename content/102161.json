@@ -1,0 +1,63 @@
+{
+ "code": "102161",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Čep pantu SPP UZ-02A s pružinou v držáku",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 116,
+ "ean": "",
+ "manufacturer_code": "UZ-02A V.1",
+ "weight_kg": "",
+ "images": [
+  "images/102161/cep-pantu-spp-uz-02a-s-pruzinou-v-drzaku-1.jpg",
+  "images/102161/cep-pantu-spp-uz-02a-s-pruzinou-v-drzaku-2.jpg",
+  "images/102161/cep-pantu-spp-uz-02a-s-pruzinou-v-drzaku-3.jpg",
+  "images/102161/cep-pantu-spp-uz-02a-s-pruzinou-v-drzaku-rozmery.jpg"
+ ],
+ "description_html": "<p>Pozinkovaný úchyt bočnice se zajištěným čepem pro rychlé vysazení bočnic. Pružina drží čep v držáku, takže ho lze bez nářadí vysunout a zase zasunout – hodí se při servisu i při nakládce, kdy potřebujete bočnici sundat.</p><h3>Technické údaje</h3><ul><li>čep Ø 12 mm, délka 71 mm</li><li>pracovní délka pro pant 55 mm</li><li>délka držáku 150 mm</li><li>rozteč montážních šroubů 22 mm, otvory Ø 9 mm</li><li>galvanicky pozinkovaná ocel</li></ul><p>Odpovídá standardním držákům pantů SPP typu UZ-02A.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "SPP"
+  ],
+  [
+   "Kód výrobce",
+   "UZ-02A V.1"
+  ],
+  [
+   "Typ",
+   "čep pantu s držákem"
+  ],
+  [
+   "Průměr čepu",
+   "12 mm"
+  ],
+  [
+   "Délka",
+   "71 mm (čep)"
+  ],
+  [
+   "Rozteč otvorů",
+   "22 mm"
+  ],
+  [
+   "Průměr otvorů",
+   "9 mm"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ],
+  [
+   "Pojistka čepu",
+   "pružina"
+  ]
+ ],
+ "notes": "EAN 1021611234560 = obj.č. + 123456 (falešný) – nevyplněn. Popis uvádí délku držáku 150 mm a rozteč 22 mm, výkres ukazuje šířku držáku 64/71 mm a rozteč 24,5 mm – délka držáku vynechána z parametrů, rozteč ponechána dle popisu; ověřit."
+}

@@ -1,0 +1,44 @@
+{
+ "code": "100748",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff držák čepu pantu BSCHG/10/B",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 28,
+ "ean": "4251302404119",
+ "manufacturer_code": "1860093",
+ "weight_kg": "",
+ "images": [
+  "images/100748/drzak-cepu-samostatny-bschg-10-b-1.jpg"
+ ],
+ "description_html": "<p>Samostatný držák čepu bočnicového pantu z plechu o síle <strong>4 mm</strong>. Oka jsou vyvrtaná pro čep o průměru 16 mm, povrch je galvanicky zinkovaný. Hodí se jako náhrada poškozeného držáku nebo k samostatně kupovanému čepu.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860093"
+  ],
+  [
+   "Typ",
+   "držák čepu pantu"
+  ],
+  [
+   "Průměr čepu",
+   "16 mm"
+  ],
+  [
+   "Tloušťka plechu",
+   "4 mm"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický zinek"
+  ]
+ ],
+ "notes": ""
+}

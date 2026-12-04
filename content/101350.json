@@ -1,0 +1,49 @@
+{
+ "code": "101350",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Pouzdro pantu bočnic TIRex, nerez",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 131,
+ "ean": "",
+ "manufacturer_code": "2401010150",
+ "weight_kg": "",
+ "images": [
+  "images/101350/pouzdro-pantu-bocnic-tirex-nerez-1.jpg",
+  "images/101350/pouzdro-pantu-bocnic-tirex-nerez-2.jpg"
+ ],
+ "description_html": "<p>Samostatné pouzdro rozebíratelného pantu <strong>TIRex</strong> z nerezové oceli s povrchem Geomet. Na rám přívěsu se přišroubuje dvěma imbusovými šrouby M8×18 se zápustnou hlavou.</p><p>Protikusem je čep pantu TIRex, který nabízíme samostatně, případně je k dispozici celá sada pouzdra, čepu a podložek. Tvar pouzdra umožňuje bočnici po sklopení o 90° jednoduše sejmout – čepy se v této poloze z pouzder vyvléknou.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "2401010150"
+  ],
+  [
+   "Typ",
+   "pouzdro pantu"
+  ],
+  [
+   "Materiál",
+   "nerezová ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "Geomet"
+  ],
+  [
+   "Montáž pouzdra",
+   "2× imbusový šroub M8×18 se zápustnou hlavou"
+  ],
+  [
+   "Protikus",
+   "čep pantu TIRex"
+  ],
+  [
+   "Rozměry",
+   "90 × 24,5 × 30 mm"
+  ]
+ ],
+ "notes": "Rozměry z výkresu."
+}

@@ -1,0 +1,53 @@
+{
+ "code": "100761",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Winterhoff pant bočnic BSCH 30-3, nerozebíratelný",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 150,
+ "ean": "4045541069037",
+ "manufacturer_code": "1860109",
+ "weight_kg": "",
+ "images": [
+  "images/100761/pant-bocnic-ww-bsch-30-3-nerozebiratelny-1.jpg",
+  "images/100761/pant-bocnic-ww-bsch-30-3-nerozebiratelny-2.jpg"
+ ],
+ "description_html": "<h3>Pant, který nejde rozebrat</h3><p>Čep je ve spodní části napevno zalisovaný, takže pant nelze snadno rozpojit. Vhodný je například pro uzamykatelné nástavby přívěsů a všude, kde má být spoj chráněný proti sejmutí.</p><ul><li>rozměry 75 × 60 mm</li><li>4 montážní otvory Ø 6,5 mm v rozteči 54 × 44 mm</li><li>galvanicky pozinkováno</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860109"
+  ],
+  [
+   "Typ",
+   "pant bočnic, nerozebíratelný"
+  ],
+  [
+   "Provedení",
+   "čep napevno zalisovaný"
+  ],
+  [
+   "Rozměry",
+   "75 × 60 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "54 × 44 mm"
+  ],
+  [
+   "Průměr otvorů",
+   "6,5 mm"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ]
+ ],
+ "notes": "Rozměry a otvory převzaty z výkresu."
+}

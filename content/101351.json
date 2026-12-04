@@ -1,0 +1,53 @@
+{
+ "code": "101351",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Čep pantu bočnic TIRex, nerez",
+ "brand": "W trailers",
+ "category_id": "14920",
+ "category_path": "Náhradní díly > Uzávěry a panty",
+ "price": 156,
+ "ean": "",
+ "manufacturer_code": "2401010140",
+ "weight_kg": "",
+ "images": [
+  "images/101351/cep-pantu-bocnic-tirex-nerez-1.jpg",
+  "images/101351/cep-pantu-bocnic-tirex-nerez-2.jpg"
+ ],
+ "description_html": "<p>Nerezový čep rozebíratelného pantu <strong>TIRex</strong> (povrch Geomet) se montuje do profilu hliníkové bočnice.</p><ul><li>uchycení dvěma šrouby M8×16 s vějířovými podložkami</li><li>na jeden čep jsou potřeba dvě destičky s vnitřním závitem vložené do profilu bočnice</li><li>průměr čepu 12 mm</li><li>protikusem je pouzdro pantu TIRex – obojí se prodává samostatně i jako kompletní sada</li></ul>",
+ "params": [
+  [
+   "Kód výrobce",
+   "2401010140"
+  ],
+  [
+   "Typ",
+   "čep pantu"
+  ],
+  [
+   "Materiál",
+   "nerezová ocel"
+  ],
+  [
+   "Povrchová úprava",
+   "Geomet"
+  ],
+  [
+   "Průměr čepu",
+   "12 mm"
+  ],
+  [
+   "Montáž čepu",
+   "2× šroub M8×16 s vějířovou podložkou do profilu bočnice"
+  ],
+  [
+   "Protikus",
+   "pouzdro pantu TIRex"
+  ],
+  [
+   "Rozměry",
+   "90 × 24,5 × 40 mm"
+  ]
+ ],
+ "notes": "Destičky se závitem nejsou součástí. Rozměry z výkresu."
+}
