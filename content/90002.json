@@ -1,0 +1,61 @@
+{
+ "code": "90002",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Buben brzdový KNOTT 200x50 (112x5) včetně ložiska",
+ "brand": "W trailers",
+ "category_id": "14995",
+ "category_path": "Náhradní díly > Díly pro nápravy > Brzdové bubny",
+ "price": 2059,
+ "ean": "",
+ "manufacturer_code": "26980C02",
+ "weight_kg": "",
+ "images": [
+  "images/90002/buben-brzdovy-knott-200x50-112x5-vcetne-loziska-rozmery.jpg",
+  "images/90002/buben-brzdovy-knott-200x50-112x5-vcetne-loziska-3.jpg"
+ ],
+ "description_html": "<p>Originální brzdový buben KNOTT pro kolovou jednotku 20-2425/1 (200 × 50). Nejčastěji ho najdete na nápravách <strong>KNOTT GB13 a VGB13</strong> s nosností 1300 kg.</p><p>Buben má vnitřní průměr 200 mm a je určen pro čelisti šíře 50 mm. Kolový úchyt tvoří 5 otvorů M12 × 1,5 na roztečné kružnici 112 mm. V ceně je dvouřadé kuličkové ložisko s vnitřním průměrem 34 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "26980C02"
+  ],
+  [
+   "Kolová jednotka",
+   "KNOTT 20-2425/1 (200 × 50)"
+  ],
+  [
+   "Vnitřní průměr bubnu",
+   "200 mm"
+  ],
+  [
+   "Šířka brzdných čelistí",
+   "50 mm"
+  ],
+  [
+   "Kolový úchyt",
+   "112 × 5"
+  ],
+  [
+   "Závit šroubů",
+   "M12 × 1,5"
+  ],
+  [
+   "Ložisko",
+   "dvouřadé kuličkové (součástí dodávky)"
+  ],
+  [
+   "Vnitřní průměr ložiska",
+   "34 mm"
+  ],
+  [
+   "Vhodné pro nápravy",
+   "KNOTT GB13, VGB13 (1300 kg)"
+  ]
+ ],
+ "notes": "Dvě fotky dodavatele dostaly stejný název „-rozmery“ (jedna přepsala druhou, v seznamu byla 2×) – ponechána jednou; jde o foto produktu, ne nákres. Vynechána fotka -4 (tabulka objednacích čísel dílů dodavatele)."
+}

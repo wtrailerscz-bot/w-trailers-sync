@@ -1,0 +1,54 @@
+{
+ "code": "101729",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Blatník plast 15\"/240 mm Autoflex černý",
+ "brand": "W trailers",
+ "category_id": "15031",
+ "category_path": "Náhradní díly > Blaníky > Blatníky 14\" a více",
+ "price": 963,
+ "ean": "",
+ "manufacturer_code": "404453.001",
+ "weight_kg": "",
+ "images": [
+  "images/101729/blatnik-plast-15-240-mm-autoflex-cerny-1.jpg",
+  "images/101729/blatnik-plast-15-240-mm-autoflex-cerny-2.jpg",
+  "images/101729/blatnik-plast-15-240-mm-autoflex-cerny-3.jpg"
+ ],
+ "description_html": "<p>Jednoduchý plastový blatník Autoflex pro <strong>15\" kola</strong>. Je vylisovaný z houževnatého plastu o tloušťce 3,5 mm, takže snese i odlétající štěrk a drobné nárazy bez praskání.</p><ul><li>rozměry 800 × 240 × 380 mm (délka × šířka × výška)</li><li>symetrický tvar – hodí se na levou i pravou stranu přívěsu</li><li>v bočnici předlisované otvory: 3× ø 10 mm a 6× ø 8 mm pro přišroubování</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Autoflex"
+  ],
+  [
+   "Kód výrobce",
+   "404453.001"
+  ],
+  [
+   "Velikost kola",
+   "15\""
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "800 × 240 × 380 mm"
+  ],
+  [
+   "Provedení",
+   "jednoduchý (na jedno kolo)"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Tloušťka stěny",
+   "3,5 mm"
+  ],
+  [
+   "Vrtání",
+   "předlisované otvory 3× ø 10 mm a 6× ø 8 mm"
+  ]
+ ],
+ "notes": ""
+}

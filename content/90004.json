@@ -1,0 +1,62 @@
+{
+ "code": "90004",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Buben brzdový KNOTT 250x40 (112x5) včetně ložiska",
+ "brand": "W trailers",
+ "category_id": "14995",
+ "category_path": "Náhradní díly > Díly pro nápravy > Brzdové bubny",
+ "price": 4576,
+ "ean": "",
+ "manufacturer_code": "25655C02",
+ "weight_kg": "",
+ "images": [
+  "images/90004/buben-brzdovy-knott-250x40-112x5-vcetne-loziska-1.jpg",
+  "images/90004/buben-brzdovy-knott-250x40-112x5-vcetne-loziska-2.jpg",
+  "images/90004/buben-brzdovy-knott-250x40-112x5-vcetne-loziska-rozmery.jpg"
+ ],
+ "description_html": "<p>Originální buben KNOTT pro kolovou jednotku <strong>25-2025 (250 × 40)</strong>, nejběžnější na nápravách KNOTT GB 16, GB 18, VGB 16 a VGB 18 s nosností 1600 a 1800 kg.</p><ul><li>vnitřní průměr 250 mm, pro čelisti šíře 40 mm</li><li>5 otvorů M12 × 1,5, roztečná kružnice 112 mm</li><li>včetně dvouřadého kuličkového ložiska 39 mm</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "25655C02"
+  ],
+  [
+   "Kolová jednotka",
+   "KNOTT 25-2025 (250 × 40)"
+  ],
+  [
+   "Vnitřní průměr bubnu",
+   "250 mm"
+  ],
+  [
+   "Šířka brzdných čelistí",
+   "40 mm"
+  ],
+  [
+   "Kolový úchyt",
+   "112 × 5"
+  ],
+  [
+   "Závit šroubů",
+   "M12 × 1,5"
+  ],
+  [
+   "Ložisko",
+   "dvouřadé kuličkové (součástí dodávky)"
+  ],
+  [
+   "Vnitřní průměr ložiska",
+   "39 mm"
+  ],
+  [
+   "Vhodné pro nápravy",
+   "KNOTT GB 16, GB 18, VGB 16, VGB 18 (1600–1800 kg)"
+  ]
+ ],
+ "notes": "Vynechána fotka -3 (tabulka objednacích čísel dílů dodavatele). Fotka „-rozmery“ je ve skutečnosti foto bubnu zezadu, ponechána na konci."
+}

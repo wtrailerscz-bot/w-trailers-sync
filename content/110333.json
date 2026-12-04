@@ -1,0 +1,49 @@
+{
+ "code": "110333",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Blatník tandemový plast š220/v350/d1500 mm DOMAR černý",
+ "brand": "W trailers",
+ "category_id": "15031",
+ "category_path": "Náhradní díly > Blaníky > Blatníky 14\" a více",
+ "price": 766,
+ "ean": "",
+ "manufacturer_code": "D20522",
+ "weight_kg": "",
+ "images": [
+  "images/110333/blatnik-tandemovy-plast-s220-v350-d1500-mm-domar-cerny-1.jpg",
+  "images/110333/blatnik-tandemovy-plast-s220-v350-d1500-mm-domar-cerny-2.jpg"
+ ],
+ "description_html": "<p>Tandemový blatník italské výroby DOMAR z černého polypropylenu pro dvounápravové přívěsy. Materiál je pevný a zároveň pružný a 3 mm silná stěna drží tvar i při nárazech.</p><ul><li>rozměry 1500 × 220 × 350 mm (délka × šířka × výška)</li><li>rovná horní plocha – blatník lze usadit těsně pod podlahu přívěsu</li><li>symetrický, montáž vlevo i vpravo</li><li>dodává se nevrtaný</li></ul><p>Pěkný hladký povrch ocení i majitelé přívěsů s koly vedle ložné plochy, kde je blatník dobře vidět.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "DOMAR"
+  ],
+  [
+   "Kód výrobce",
+   "D20522"
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "1500 × 220 × 350 mm"
+  ],
+  [
+   "Provedení",
+   "tandemový (na dvě kola)"
+  ],
+  [
+   "Materiál",
+   "polypropylen"
+  ],
+  [
+   "Tloušťka stěny",
+   "3 mm"
+  ],
+  [
+   "Vrtání",
+   "nevrtaný"
+  ]
+ ],
+ "notes": "Kód výrobce dodavatel uvádí „D20522 (náhr. D20250)“ – použit D20522. Velikost kola neuvedena, kategorie 14\" a více zvolena podle rozměrů."
+}

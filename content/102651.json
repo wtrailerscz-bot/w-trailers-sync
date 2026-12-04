@@ -1,0 +1,54 @@
+{
+ "code": "102651",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Blatník plast 13\"/180 mm Autoflex černý",
+ "brand": "W trailers",
+ "category_id": "15028",
+ "category_path": "Náhradní díly > Blaníky > Blatníky 13\"",
+ "price": 373,
+ "ean": "",
+ "manufacturer_code": "6A6092.002",
+ "weight_kg": "",
+ "images": [
+  "images/102651/blatnik-plast-13-1.jpg",
+  "images/102651/blatnik-plast-13-2.jpg",
+  "images/102651/blatnik-plast-13-3.jpg"
+ ],
+ "description_html": "<h3>Plastový blatník na 13\" kolo</h3><p>Lehký a pružný blatník Autoflex z plastu tloušťky 3,5 mm. Rozměry 685 × 180 × 330 mm z něj dělají vhodnou volbu pro menší přívěsy s užšími 13\" koly.</p><p>Blatník je souměrný podle příčné osy, proto ho lze namontovat na kteroukoli stranu. K uchycení slouží předlisované otvory v bočnici (3× ø 10 mm, 6× ø 8 mm).</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Autoflex"
+  ],
+  [
+   "Kód výrobce",
+   "6A6092.002"
+  ],
+  [
+   "Velikost kola",
+   "13\""
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "685 × 180 × 330 mm"
+  ],
+  [
+   "Provedení",
+   "jednoduchý (na jedno kolo)"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Tloušťka stěny",
+   "3,5 mm"
+  ],
+  [
+   "Vrtání",
+   "předlisované otvory 3× ø 10 mm a 6× ø 8 mm"
+  ]
+ ],
+ "notes": "Název u dodavatele useknutý („Blatník plast 13\\“), doplněn z URL. Popis dodavatele uváděl 15\" kola – opraveno na 13\" podle názvu a parametrů."
+}

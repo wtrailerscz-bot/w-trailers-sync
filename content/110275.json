@@ -1,0 +1,49 @@
+{
+ "code": "110275",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Blatník plast 14\"/220 mm AL-KO Compact černý",
+ "brand": "W trailers",
+ "category_id": "15031",
+ "category_path": "Náhradní díly > Blaníky > Blatníky 14\" a více",
+ "price": 339,
+ "ean": "",
+ "manufacturer_code": "1257131",
+ "weight_kg": "",
+ "images": [
+  "images/110275/blatnik-plast-14-220-mm-al-ko-compact-cerny-rozmery.jpg",
+  "images/110275/blatnik-plast-14-220-mm-al-ko-compact-cerny-2.jpg"
+ ],
+ "description_html": "<p>Cenově dostupný a přitom kvalitní plastový blatník AL-KO Compact pro <strong>14\" kola</strong> – ideální řešení pro většinu nebrzděných přívěsů.</p><ul><li>rozměry 770 × 220 × 335 mm</li><li>dodává se nevrtaný</li><li>symetrický, pasuje na obě strany přívěsu</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1257131"
+  ],
+  [
+   "Velikost kola",
+   "14\""
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "770 × 220 × 335 mm"
+  ],
+  [
+   "Provedení",
+   "jednoduchý (na jedno kolo)"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Vrtání",
+   "nevrtaný"
+  ]
+ ],
+ "notes": "Fotky prohozené: soubor „-rozmery“ je hlavní foto (dán první), nákres je „-2“."
+}

@@ -1,0 +1,44 @@
+{
+ "code": "110196",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Blatník tandemový plast š240/v400/d1560 mm Autoflex černý",
+ "brand": "W trailers",
+ "category_id": "15031",
+ "category_path": "Náhradní díly > Blaníky > Blatníky 14\" a více",
+ "price": 1127,
+ "ean": "",
+ "manufacturer_code": "6X1506.002",
+ "weight_kg": "",
+ "images": [
+  "images/110196/blatnik-tandemovy-plast-s240-v400-d1550-mm-autoflex-cerny-1.jpg"
+ ],
+ "description_html": "<p><strong>Tandemový plastový blatník Autoflex</strong> zakryje obě kola dvounápravového přívěsu jedním kusem. Díky výšce 400 mm a šířce 240 mm se hodí i pro větší kola.</p><p>Celková délka je 1560 mm. Tvar je souměrný podle příčné osy, takže blatník namontujete na libovolnou stranu; v bočnici jsou připravené předlisované otvory pro uchycení.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Autoflex"
+  ],
+  [
+   "Kód výrobce",
+   "6X1506.002"
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "1560 × 240 × 400 mm"
+  ],
+  [
+   "Provedení",
+   "tandemový (na dvě kola)"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Vrtání",
+   "předlisované otvory"
+  ]
+ ],
+ "notes": "Fotka -2 (nákres s kótami) vynechána – za produktem zůstal červený zbytek vodoznaku dodavatele. Nesoulad délky: název d1550, tabulka i nákres 1560 mm – použito 1560. Velikost kola dodavatel neuvádí, kategorie 14\" a více zvolena podle rozměrů."
+}

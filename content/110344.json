@@ -1,0 +1,49 @@
+{
+ "code": "110344",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Blatník plast 14\"/220 mm AL-KO černý (pro zástěrku BKS EA 220)",
+ "brand": "W trailers",
+ "category_id": "15031",
+ "category_path": "Náhradní díly > Blaníky > Blatníky 14\" a více",
+ "price": 463,
+ "ean": "4251302402573",
+ "manufacturer_code": "1259577",
+ "weight_kg": "",
+ "images": [
+  "images/110344/blatnik-plast-14-rozmery.jpg",
+  "images/110344/blatnik-plast-14-2.jpg"
+ ],
+ "description_html": "<p>Originální blatník AL-KO z pružného černého polypropylenu pro <strong>14\" kola</strong>, velmi odolný proti poškození.</p><ul><li>rozměry 776 × 220 × 350 mm</li><li>souměrný podle příčné osy – na levou i pravou stranu</li><li>oba konce mají zevnitř výstupek pro přesné usazení zástěrky AL-KO BKS EA 220 (prodává se zvlášť); zástěrku lze přivrtat na kterýkoli konec</li><li>v bočnici oválné otvory 8,5 × 11,5 mm pro snadné přišroubování k bočnici přívěsu</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1259577"
+  ],
+  [
+   "Velikost kola",
+   "14\""
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "776 × 220 × 350 mm"
+  ],
+  [
+   "Provedení",
+   "jednoduchý (na jedno kolo)"
+  ],
+  [
+   "Materiál",
+   "polypropylen"
+  ],
+  [
+   "Vrtání",
+   "oválné otvory 8,5 × 11,5 mm"
+  ]
+ ],
+ "notes": "Název u dodavatele useknutý, doplněn z URL. Fotky prohozené: soubor „-rozmery“ je hlavní foto (dán první), nákres je „-2“."
+}

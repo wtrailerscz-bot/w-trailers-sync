@@ -1,0 +1,63 @@
+{
+ "code": "70068",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Buben brzdový KNOTT pro 10\" kola 200x50 (112x5) včetně ložiska",
+ "brand": "W trailers",
+ "category_id": "14995",
+ "category_path": "Náhradní díly > Díly pro nápravy > Brzdové bubny",
+ "price": 3943,
+ "ean": "",
+ "manufacturer_code": "25964C02",
+ "weight_kg": "",
+ "images": [
+  "images/70068/buben-brzdovy-knott-pro-10-kola-200x50-112x5-vcetne-loziska-1.jpg",
+  "images/70068/buben-brzdovy-knott-pro-10-kola-200x50-112x5-vcetne-loziska-2.jpg",
+  "images/70068/buben-brzdovy-knott-pro-10-kola-200x50-112x5-vcetne-loziska-4.jpg",
+  "images/70068/buben-brzdovy-knott-pro-10-kola-200x50-112x5-vcetne-loziska-3.jpg"
+ ],
+ "description_html": "<p>Originální brzdový buben KNOTT pro kolovou jednotku 20-2425/1 (200 × 50). Používá se na speciálních nápravách KNOTT určených pro <strong>kola 6J × 10 ET 0</strong>.</p><p><strong>Pozor:</strong> 10\" kola 6J × 10 ET 0 montují někteří výrobci i na levnější standardní nápravy se standardními bubny – před objednáním si ověřte typ nápravy.</p><ul><li>vnitřní průměr bubnu 200 mm, pro čelisti šíře 50 mm</li><li>kolový úchyt 5 × M12 × 1,5 na roztečné kružnici 112 mm</li><li>dodává se včetně dvouřadého kuličkového ložiska o vnitřním průměru 39 mm</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "25964C02"
+  ],
+  [
+   "Kolová jednotka",
+   "KNOTT 20-2425/1 (200 × 50)"
+  ],
+  [
+   "Vnitřní průměr bubnu",
+   "200 mm"
+  ],
+  [
+   "Šířka brzdných čelistí",
+   "50 mm"
+  ],
+  [
+   "Kolový úchyt",
+   "112 × 5"
+  ],
+  [
+   "Závit šroubů",
+   "M12 × 1,5"
+  ],
+  [
+   "Ložisko",
+   "dvouřadé kuličkové (součástí dodávky)"
+  ],
+  [
+   "Vnitřní průměr ložiska",
+   "39 mm"
+  ],
+  [
+   "Vhodné pro nápravy",
+   "KNOTT pro kola 6J × 10\" ET 0"
+  ]
+ ],
+ "notes": "Nákres (-3) přesunut na konec."
+}

@@ -1,0 +1,45 @@
+{
+ "code": "110123",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Blatník plast 13\"/200 mm černý",
+ "brand": "VAPP",
+ "category_id": "15028",
+ "category_path": "Náhradní díly > Blaníky > Blatníky 13\"",
+ "price": 472,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/110123/blatnik-plast-13-190-mm-vapp-cerny-rozmery.jpg",
+  "images/110123/blatnik-plast-13-190-mm-vapp-cerny-2.jpg"
+ ],
+ "description_html": "<p>Plastový blatník od výrobce VAPP, určený pro lehké přívěsy s <strong>12\" a 13\" koly</strong>. Dodává se nevrtaný, takže otvory si vyvrtáte přesně podle svého rámu nebo bočnice.</p><p>Vnější hrana je zaoblená a tvar je symetrický – stejný kus tedy pasuje vlevo i vpravo. Rozměry: délka 700 mm, šířka 200 mm, výška 295 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Velikost kola",
+   "12\" a 13\""
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "700 × 200 × 295 mm"
+  ],
+  [
+   "Provedení",
+   "jednoduchý (na jedno kolo)"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Vrtání",
+   "nevrtaný"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP, logo vylisované na blatníku). Nesoulad šířky: název dodavatele 190 mm, tabulka i nákres 200 mm – použito 200 mm. Fotka „-rozmery“ je ve skutečnosti hlavní foto (dána první), kóta je na „-2“."
+}

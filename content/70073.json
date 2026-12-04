@@ -1,0 +1,63 @@
+{
+ "code": "70073",
+ "status": "ready",
+ "prepared": "2026-12-04",
+ "name": "Buben brzdový AL-KO PLUS/COMPACT 2051Ab (112x5, čep 39 mm) 750 kg",
+ "brand": "W trailers",
+ "category_id": "14995",
+ "category_path": "Náhradní díly > Díly pro nápravy > Brzdové bubny",
+ "price": 4780,
+ "ean": "4251302461068",
+ "manufacturer_code": "1932110",
+ "weight_kg": "",
+ "images": [
+  "images/70073/buben-brzdovy-al-ko-plus-compact-2051ab-112x5-cep-39-mm-750kg-1.jpg",
+  "images/70073/buben-brzdovy-al-ko-plus-compact-2051ab-112x5-cep-39-mm-750kg-2.jpg",
+  "images/70073/buben-brzdovy-al-ko-plus-compact-2051ab-112x5-cep-39-mm-750kg-4.jpg",
+  "images/70073/buben-brzdovy-al-ko-plus-compact-2051ab-112x5-cep-39-mm-750kg-rozmery.jpg"
+ ],
+ "description_html": "<h3>Originální buben AL-KO 2051 s ložiskem</h3><p>Nejrozšířenější brzdový buben na nápravách AL-KO Compact a Plus typ B 1600 (nosnost nápravy 1500 kg). Na rozdíl od bubnů pro nápravy 1300 kg je opatřen <strong>žebrováním pro lepší odvod tepla</strong>.</p><ul><li>vnitřní průměr bubnu 200 mm, šířka brzdné plochy pro čelisti 50 mm</li><li>kolový úchyt 5 otvorů M12 × 1,5, roztečná kružnice 112 mm</li><li>nalisované ložisko s vnitřním průměrem 39 mm je součástí</li></ul><p>Od března 2023 se buben vyrábí v novém provedení s menším počtem žeber. Starý i nový typ jsou plně zaměnitelné (starší provedení je na poslední fotce). Kód výrobce 1932110, dříve 586450.</p><p>Kompatibilní s ETI: 811955, 811960, 811956, 811609, 811237, 811972, 811268, 811604, 811002, 811834, 811310, 811942, 811596, 811309, 811938, 811773, 811605, 811876, 807020, 807064, 811488, 811695, 811997, 811550, 811566, 811904, 811693, 811135, 811754, 811945, 811565, 811158, 811950, 811742, 811492, 811961, 811969, 811967, 811878, 811984.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1932110"
+  ],
+  [
+   "Kolová jednotka",
+   "AL-KO 2051"
+  ],
+  [
+   "Vnitřní průměr bubnu",
+   "200 mm"
+  ],
+  [
+   "Šířka brzdných čelistí",
+   "50 mm"
+  ],
+  [
+   "Kolový úchyt",
+   "112 × 5"
+  ],
+  [
+   "Závit šroubů",
+   "M12 × 1,5"
+  ],
+  [
+   "Ložisko",
+   "nalisované (součástí dodávky)"
+  ],
+  [
+   "Vnitřní průměr ložiska",
+   "39 mm"
+  ],
+  [
+   "Vhodné pro nápravy",
+   "AL-KO Compact / Plus typ B 1600 (1500 kg)"
+  ]
+ ],
+ "notes": "Kód výrobce u dodavatele „1932110 (dříve 586450)“ – použit 1932110. Fotka „-rozmery“ není nákres, ale starší provedení bubnu s popiskem (bez VAPP) – dána na konec. Tabulka parametrů dodavatele byla neúplná, hodnoty doplněny z popisu."
+}
