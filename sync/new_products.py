@@ -53,7 +53,7 @@ def scrape(url, code):
         desc = re.sub(r'\s+', ' ', unesc(re.sub('<[^>]+>', ' ', m.group(1)))).strip()
     slug_name = url.split('/')[3].rsplit('-p', 1)[0]
     imgs = []
-    for h, idx, fn in re.findall(r'https://cdn\.vapp\.cz/images/0/([0-9a-f]+)/(\d+)/([^"?\\]+\.jpg)', page):
+    for h, idx, fn in re.findall(r'https://cdn\.vapp\.cz/images/0/([0-9a-f]+)/(\d+)/([^"?\\]+\.(?:jpe?g|JPE?G|png|PNG))', page):
         if fn.startswith(slug_name[:25]) or fn.rsplit('.', 1)[0] == slugify(info['name'] if info else '')[:len(fn) - 4]:
             u = f'https://cdn.vapp.cz/images/0/{h}/2/{fn}'
             if u not in imgs:

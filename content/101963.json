@@ -1,6 +1,6 @@
 {
  "code": "101963",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Svítilna přední obrysová LED Jokon PLR 230, 12 V, s odrazkou, na držáku",
  "brand": "W trailers",
@@ -10,7 +10,12 @@
  "ean": "",
  "manufacturer_code": "11.1026.031",
  "weight_kg": "",
- "images": [],
+ "images": [
+  "images/101963/svitilna-predni-obrysova-led-jokon-plr-230-12-v-s-odrazkou-na-drzaku-rozmery.jpg",
+  "images/101963/svitilna-predni-obrysova-led-jokon-plr-230-12-v-s-odrazkou-na-drzaku-2.jpg",
+  "images/101963/svitilna-predni-obrysova-led-jokon-plr-230-12-v-s-odrazkou-na-drzaku-4.jpg",
+  "images/101963/svitilna-predni-obrysova-led-jokon-plr-230-12-v-s-odrazkou-na-drzaku-3.jpg"
+ ],
  "description_html": "<p>Bílá přední obrysová LED svítilna Jokon PLR 230 s integrovanou odrazkou na houževnatém gumovém držáku, který dobře odolá drobným nárazům. Na levou nebo pravou stranu ji připravíte prostým otočením.</p><p><strong>Pozor:</strong> svítilna je určena pouze pro <strong>12 V</strong>. Rozměry 73 × 45 × 20 mm, rozteč otvorů 15 mm, kabel 1 m, homologace E13 35599.</p>",
  "params": [
   [
@@ -78,5 +83,5 @@
    "ne"
   ]
  ],
- "notes": "Produkt nemá žádnou fotku – nutno doplnit."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu)."
 }

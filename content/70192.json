@@ -1,6 +1,6 @@
 {
  "code": "70192",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Držák boxu JUST horizontální 414 mm (sada pro 1 box)",
  "brand": "W trailers",
@@ -10,7 +10,11 @@
  "ean": "",
  "manufacturer_code": "88421",
  "weight_kg": "",
- "images": [],
+ "images": [
+  "images/70192/drzak-boxu-just-horizontalni-414-mm-sada-pro-1-box-1.jpg",
+  "images/70192/drzak-boxu-just-horizontalni-414-mm-sada-pro-1-box-3.jpg",
+  "images/70192/drzak-boxu-just-horizontalni-414-mm-sada-pro-1-box-rozmery.jpg"
+ ],
  "description_html": "<ul><li>horizontální držák Daken, délka 414 mm</li><li>sada pro uchycení jednoho boxu na oj</li><li>pro boxy JUST 500, 500-R, 600, 750, 750-R, 900 a 900-R</li></ul>",
  "params": [
   [
@@ -38,5 +42,5 @@
    "sada pro 1 box"
   ]
  ],
- "notes": "Produkt nemá žádnou fotku. EAN dodavatele 2232536016349 je interní (začíná 2) – nevyplněn."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu). EAN dodavatele 2232536016349 je interní (začíná 2) – nevyplněn."
 }

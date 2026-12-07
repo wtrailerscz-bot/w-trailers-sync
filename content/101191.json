@@ -1,6 +1,6 @@
 {
  "code": "101191",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Opěrné kolečko AL-KO Premium 230 × 80, 300/180 kg, s ukazatelem zatížení",
  "brand": "W trailers",
@@ -10,7 +10,12 @@
  "ean": "4003718035353",
  "manufacturer_code": "1221695",
  "weight_kg": "9.8",
- "images": [],
+ "images": [
+  "images/101191/operne-kolecko-al-ko-premium-230-80-300-180-kg-s-ukazatelem-zatizeni-1.jpg",
+  "images/101191/operne-kolecko-al-ko-premium-230-80-300-180-kg-s-ukazatelem-zatizeni-2.jpg",
+  "images/101191/operne-kolecko-al-ko-premium-230-80-300-180-kg-s-ukazatelem-zatizeni-3.jpg",
+  "images/101191/operne-kolecko-al-ko-premium-230-80-300-180-kg-s-ukazatelem-zatizeni-4.jpg"
+ ],
  "description_html": "<p>Opěrné kolečko <strong>AL-KO Premium</strong> s vestavěným ukazatelem svislého zatížení – zatížení oje odečtete hned při zapojování, bez osobní váhy nebo jiných pomůcek.</p><ul><li>max. statické zatížení <strong>300 kg</strong>, při pojezdu 180 kg</li><li>vidlice s kyvným ramenem usnadní přejezd obrubníku a nerovností</li><li>axiální ložisko pro lehčí točení klikou</li><li>kolo 230 × 80 mm s ocelovým diskem</li><li>trubka Ø 48 mm do držáku (klemy), výška bez kličky 645 mm, vytočení 250 mm</li><li>hmotnost 9,8 kg</li></ul>",
  "params": [
   [
@@ -66,5 +71,5 @@
    "ano"
   ]
  ],
- "notes": "Produkt nemá žádnou fotku – nutno doplnit."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu)."
 }

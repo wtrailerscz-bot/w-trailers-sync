@@ -1,6 +1,6 @@
 {
  "code": "101814",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-07",
  "name": "Svítilna sdružená Aspöck Multipoint IV, pravá, BL/BR/KO/CO/RZ, bajonet 5 pin",
  "brand": "W trailers",
@@ -10,7 +10,12 @@
  "ean": "",
  "manufacturer_code": "24-8610-007",
  "weight_kg": "0.45",
- "images": [],
+ "images": [
+  "images/101814/svitilna-sdruzena-aspock-multipoint-iv-prava-bl-br-ko-co-rz-bajonet-5-pin-1.jpg",
+  "images/101814/svitilna-sdruzena-aspock-multipoint-iv-prava-bl-br-ko-co-rz-bajonet-5-pin-2.jpg",
+  "images/101814/svitilna-sdruzena-aspock-multipoint-iv-prava-bl-br-ko-co-rz-bajonet-5-pin-3.jpg",
+  "images/101814/svitilna-sdruzena-aspock-multipoint-iv-prava-bl-br-ko-co-rz-bajonet-5-pin-4.jpg"
+ ],
  "description_html": "<p>Pravá sdružená svítilna <strong>Aspöck Multipoint IV</strong> s trojúhelníkovou odrazkou. Zajišťuje blinkr, brzdové, obrysové a couvací světlo a osvětlení registrační značky (mlhové světlo nemá).</p><p>Svítilna se připevňuje dvěma šrouby M5 s roztečí 152 mm a připojuje pětipinovým bajonetem. Rozměry 200 × 135 × 54 mm, žárovky 12 V jsou v balení, sklo je vyměnitelné.</p>",
  "params": [
   [
@@ -74,5 +79,5 @@
    "ne"
   ]
  ],
- "notes": "U dodavatele nejsou žádné fotky produktu – produkt nemá obrázek."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu)."
 }

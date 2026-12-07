@@ -10,7 +10,10 @@
  "ean": "",
  "manufacturer_code": "",
  "weight_kg": "",
- "images": [],
+ "images": [
+  "images/101345/ulozeni-pantu-hlinikovych-bocnic-otvor-12-mm-1.jpg",
+  "images/101345/ulozeni-pantu-hlinikovych-bocnic-otvor-12-mm-rozmery.jpg"
+ ],
  "description_html": "<p>Uložení (pouzdro) pantu pro hliníkové bočnice sklopných přívěsů. Otvor pro čep pantu má průměr <strong>12 mm</strong>.</p>",
  "params": [
   [
@@ -26,5 +29,5 @@
    "hliník"
   ]
  ],
- "notes": "Produkt nemá žádnou fotku. Díl je určen pro konkrétní sklopné přívěsy dodavatele (z názvu odstraněny modely) – zvážit, zda nabízet. Materiál „hliník“ odvozen z interního kódu – ověřit."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu). Díl je určen pro konkrétní sklopné přívěsy dodavatele (z názvu odstraněny modely) – zvážit, zda nabízet. Materiál „hliník“ odvozen z interního kódu – ověřit."
 }

@@ -10,7 +10,11 @@
  "ean": "8056446671511",
  "manufacturer_code": "88300",
  "weight_kg": "",
- "images": [],
+ "images": [
+  "images/70193/drzak-boxu-blackit-na-jeklovou-oj-sada-pro-1-box-1.jpg",
+  "images/70193/drzak-boxu-blackit-na-jeklovou-oj-sada-pro-1-box-3.jpg",
+  "images/70193/drzak-boxu-blackit-na-jeklovou-oj-sada-pro-1-box-rozmery.jpg"
+ ],
  "description_html": "<p>Montážní sada Daken pro uchycení jednoho boxu řady <strong>BLACKIT</strong> na oj přívěsu z jeklového profilu.</p>",
  "params": [
   [
@@ -34,5 +38,5 @@
    "sada pro 1 box"
   ]
  ],
- "notes": "Produkt nemá žádnou fotku a dodavatel nemá žádný popis ani parametry (popis sestaven jen z názvu)."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu). Dodavatel nemá žádný popis ani parametry (popis sestaven jen z názvu)."
 }

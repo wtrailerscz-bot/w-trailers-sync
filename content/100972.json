@@ -10,7 +10,12 @@
  "ean": "",
  "manufacturer_code": "",
  "weight_kg": "",
- "images": [],
+ "images": [
+  "images/100972/pojistka-uzaveru-podsypu-karhaku-tristranneho-sklapece-prava-1.jpg",
+  "images/100972/pojistka-uzaveru-podsypu-karhaku-tristranneho-sklapece-prava-2.jpg",
+  "images/100972/pojistka-uzaveru-podsypu-karhaku-tristranneho-sklapece-prava-3.jpg",
+  "images/100972/pojistka-uzaveru-podsypu-karhaku-tristranneho-sklapece-prava-4.jpg"
+ ],
  "description_html": "<p>Samostatná pružinová pojistka ke karháku (uzávěru) podsypu třístranného sklápěcího přívěsu. Provedení pro <strong>pravou stranu</strong> přívěsu.</p>",
  "params": [
   [
@@ -26,5 +31,5 @@
    "třístranné sklápěcí přívěsy"
   ]
  ],
- "notes": "Produkt nemá žádnou fotku a téměř žádná data. Dodavatel ho uvádí jen pro sklápěče své značky a Eurotrailers – bez uvedení značky zákazník nepozná kompatibilitu; zvážit vyřazení."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu). Dodavatel nemá téměř žádná data; díl uvádí jen pro sklápěče své značky a Eurotrailers – bez uvedení značky zákazník nepozná kompatibilitu; zvážit vyřazení."
 }
