@@ -11,9 +11,10 @@
  "manufacturer_code": "3262876201",
  "weight_kg": "",
  "images": [
-  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12v-na-drzaku-qs150-1.jpg",
-  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12v-na-drzaku-qs150-3.jpg",
-  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12v-na-drzaku-qs150-rozmery.jpg"
+  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12-v-na-drzaku-qs150-1.jpg",
+  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12-v-na-drzaku-qs150-3.jpg",
+  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12-v-na-drzaku-qs150-rozmery.jpg",
+  "images/262870/svitilna-predni-obrysova-led-lucidity-26287c-12-v-na-drzaku-qs150-4.jpg"
  ],
  "description_html": "<p>Přední obrysová LED svítilna <strong>Lucidity 26287C</strong> s odrazkou, osazená na pružném gumovém držáku. LED je odolná vůči vibracím i povětrnosti, takže odpadají problémy s uklepanými žárovkami.</p><p>Měkký držák umožňuje montáž z boku na levou nebo pravou stranu i zavěšení zespodu. Ze svítilny vede 50cm kabel s rychlospojkou <strong>QS150</strong> pro snadné napojení na plochý kabel 1,5 mm²; SNAP-IN protikus je v balení (pin „+“ hnědý/černý vodič, pin „−“ modrý/bílý vodič).</p><p><strong>Pozor:</strong> svítilna je pouze pro <strong>12 V</strong>, k vozidlům s 24V instalací ji nepoužívejte.</p>",
  "params": [
@@ -78,5 +79,5 @@
    "SNAP-IN protikus"
   ]
  ],
- "notes": "Fotka označená „-rozmery“ není výkres, ale foto rozsvícené svítilny (dána na konec). Parametr „Součást balení“ je v kategorii nový."
+ "notes": "Parametr „Součást balení“ je v kategorii nový."
 }

@@ -1,6 +1,6 @@
 {
  "code": "100877",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Protikus uzávěru bočnic EXZV 10-1, háček na základové desce",
  "brand": "W trailers",
@@ -11,7 +11,8 @@
  "manufacturer_code": "67200-604000",
  "weight_kg": "",
  "images": [
-  "images/100877/zaver-bocnic-protikus-uzaveru-exzv-10-1-hacek-vareny-na-pasovine-rozmery.jpg"
+  "images/100877/protikus-uzaveru-bocnic-exzv-10-1-hacek-na-zakladove-desce-1.jpg",
+  "images/100877/protikus-uzaveru-bocnic-exzv-10-1-hacek-na-zakladove-desce-rozmery.jpg"
  ],
  "description_html": "<p>Protikus EXZV 10-1 tvoří ohnutý háček z kulatiny Ø 12 mm, přivařený na ocelovou desku 90 × 80 mm o tloušťce 5 mm. Háček vystupuje 29 mm od desky. Deska má čtyři otvory Ø 8,5 mm v rozteči 66 × 50 mm, takže se dá pevně přišroubovat na rám nebo bočnici přívěsu.</p>",
  "params": [
@@ -48,5 +49,5 @@
    "66 × 50 mm"
   ]
  ],
- "notes": "K dispozici je jen rozměrový výkres, žádná fotka produktu. Rozměry převzaty z výkresu. Jen rozměrový výkres, chybí fotka produktu."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu)."
 }

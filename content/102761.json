@@ -13,7 +13,7 @@
  "images": [
   "images/102761/pneu-195-r14-c-108-106n-1170-kg-tr603-security-m-s-1.jpg",
   "images/102761/pneu-195-r14-c-108-106n-1170-kg-tr603-security-m-s-2.jpg",
-  "images/102761/pneu-195-r14-c-108-106n-1170-kg-tr603-security-m-s-3.jpg"
+  "images/102761/pneu-195-r14-c-108-106n-1170-kg-tr603-security-m-s-stitek.jpg"
  ],
  "description_html": "<h3>Celoroční zátěžová pneumatika pro přívěsy</h3><p>Security TR603 v rozměru <strong>195 R14 C</strong> je pneumatika s plným profilem a zesílenou konstrukcí C, vhodná pro přívěsy s vyšší nosností. Díky označení M+S ji lze používat po celý rok.</p><ul><li>index nosnosti 108 (1000 kg), index rychlosti N (140 km/h)</li><li>max. huštění 450 kPa</li><li>EU štítek: palivová účinnost D, přilnavost za mokra C, hluk 72 dB (třída B)</li></ul><p>Pro co nejlepší přilnavost a nízký valivý odpor pravidelně kontrolujte tlak v pneumatikách.</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
  "params": [
@@ -70,5 +70,5 @@
    "72 dB (B)"
   ]
  ],
- "notes": "Nesoulad nosnosti: název u dodavatele „108/106N (1170 kg)“, tabulka 108 = 1000 kg, EU štítek na fotce uvádí 195R14C 106/104 R (TR603-16). Ověřit správné indexy a štítek (fotka -3) před zveřejněním."
+ "notes": "Nesoulad nosnosti: název u dodavatele „108/106N (1170 kg)“, tabulka 108 = 1000 kg, EU štítek na fotce uvádí 195R14C 106/104 R (TR603-16). Ověřit správné indexy a štítek (fotka -3) před zveřejněním. EU štítek nahrazen 7. 12. verzí bez loga a úprav (-stitek)."
 }

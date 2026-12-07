@@ -11,8 +11,10 @@
  "manufacturer_code": "296BC-J0.5",
  "weight_kg": "",
  "images": [
-  "images/100920/svitilna-doplnkova-obrysova-led-was-296bc-12-24v-p-l-78-mm-qs150-2.jpg",
-  "images/100920/svitilna-doplnkova-obrysova-led-was-296bc-12-24v-p-l-78-mm-qs150-1.jpg"
+  "images/100920/svitilna-doplnkova-obrysova-led-was-296bc-1224-v-l-p-78-mm-qs150-1.jpg",
+  "images/100920/svitilna-doplnkova-obrysova-led-was-296bc-1224-v-l-p-78-mm-qs150-3.jpg",
+  "images/100920/svitilna-doplnkova-obrysova-led-was-296bc-1224-v-l-p-78-mm-qs150-4.jpg",
+  "images/100920/svitilna-doplnkova-obrysova-led-was-296bc-1224-v-l-p-78-mm-qs150-rozmery.jpg"
  ],
  "description_html": "<p>Malá obrysová LED svítilna WAS 296BC na gumovém držáku svítí <strong>dopředu bíle a dozadu červeně</strong>. Barevné moduly si svou barvu drží i po zhasnutí, takže svítilna vypadá upraveně i ve dne.</p><ul><li>široký rozsah napětí 12–24 V – použitelná za 12V i 24V vozidlem bez úprav</li><li>LED bez žárovek, odolná proti otřesům</li><li>připojení konektorem QS150 (SNAP-IN): „+“ hnědý (příp. černý), „−“ modrý (příp. bílý) vodič</li><li>rozměry 78 × 97 × 49 mm, spotřeba 0,8 W</li></ul>",
  "params": [
@@ -73,5 +75,5 @@
    "ne"
   ]
  ],
- "notes": "Pořadí fotek prohozeno – hlavní je fotka svítilny na přívěsu, nákres je druhý."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu)."
 }

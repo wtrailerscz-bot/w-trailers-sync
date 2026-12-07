@@ -12,8 +12,8 @@
  "weight_kg": "",
  "images": [
   "images/102817/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-1.jpg",
-  "images/102817/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-3.jpg",
-  "images/102817/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-rozmery.jpg"
+  "images/102817/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-rozmery.jpg",
+  "images/102817/pneu-165-r13-c-96-94n-security-tr603-710-kg-m-s-stitek.jpg"
  ],
  "description_html": "<p>Zátěžová pneumatika <strong>Security TR603 165 R13 C</strong> s celoročním označením M+S. Plný profil a konstrukce C (8PR) z ní dělají spolehlivou volbu pro přívěsy s 13\" koly.</p><p>Index nosnosti 96 odpovídá <strong>710 kg</strong> na pneumatiku, index rychlosti N povoluje 140 km/h. Maximální huštění je 450 kPa. Podle EU štítku má pneumatika třídu palivové účinnosti D, přilnavost za mokra C a vnější hluk 72 dB (třída B).</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
  "params": [
@@ -70,5 +70,5 @@
    "72 dB (B)"
   ]
  ],
- "notes": "Fotka „-rozmery“ je ve skutečnosti pohled na pneumatiku zepředu (ne výkres). Třetí fotka je EU štítek (s logem)."
+ "notes": "Fotka „-rozmery“ je ve skutečnosti pohled na pneumatiku zepředu (ne výkres). Třetí fotka je EU štítek (s logem). EU štítek nahrazen 7. 12. verzí bez loga a úprav (-stitek)."
 }

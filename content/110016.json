@@ -11,7 +11,9 @@
  "manufacturer_code": "249804",
  "weight_kg": "",
  "images": [
-  "images/110016/drzak-operneho-kolecka-48-mm-sklopna-klicka-al-ko-1.jpg"
+  "images/110016/drzak-operneho-kolecka-al-ko-48-mm-se-sklopnou-klickou-1.jpg",
+  "images/110016/drzak-operneho-kolecka-al-ko-48-mm-se-sklopnou-klickou-2.jpg",
+  "images/110016/drzak-operneho-kolecka-al-ko-48-mm-se-sklopnou-klickou-3.jpg"
  ],
  "description_html": "<p>Držák (klema) AL-KO pro opěrná kolečka a opěrné nohy s trubkou o průměru <strong>48 mm</strong>. Litinová základna má otvory rozmístěné tak, že držák lze přišroubovat dvěma, třemi nebo čtyřmi šrouby M10 – podle toho, kolik místa na oji je.</p><p>Sklopná (překlápěcí) klička umožní držák pevně dotáhnout i tam, kde se běžná klička neotočí. Maximální statické zatížení je <strong>300 kg</strong>. Kompatibilní s AL-KO ETI 807110, 807111, 811028 a 807068.</p>",
  "params": [
@@ -44,5 +46,5 @@
    "300 kg"
   ]
  ],
- "notes": "Jediná fotka je technický nákres, skutečné foto chybí."
+ "notes": "Fotky doplněny 7. 12. (dříve chyběly kvůli chybě ve skriptu)."
 }

@@ -11,7 +11,8 @@
  "manufacturer_code": "721683.001",
  "weight_kg": "",
  "images": [
-  "images/90101/drzak-tlumice-naprav-knott-a8-5-mm-sroubovaci-1.jpg"
+  "images/90101/drzak-tlumice-pro-napravy-knott-a8-5-mm-sroubovaci-1.jpg",
+  "images/90101/drzak-tlumice-pro-napravy-knott-a8-5-mm-sroubovaci-2.jpg"
  ],
  "description_html": "<p>Šroubovací držák tlumiče pro nápravy KNOTT. Ocelová destička se dvěma montážními otvory se přišroubuje k nápravě a do třetího otvoru se uchytí oko tlumiče. Hodí se jako náhradní díl při výměně nebo dodatečné montáži tlumičů.</p>",
  "params": [
@@ -40,5 +41,5 @@
    "KNOTT"
   ]
  ],
- "notes": "Dodavatel nemá popis ani parametry; význam „A8,5 mm“ v názvu není jasný (pravděpodobně tloušťka/otvor), ponecháno v názvu bez výkladu. Jen jedna fotka."
+ "notes": "Dodavatel nemá popis ani parametry; význam „A8,5 mm“ v názvu není jasný, ponecháno v názvu bez výkladu. Fotka na nápravě doplněna 7. 12."
 }

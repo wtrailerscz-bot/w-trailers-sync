@@ -11,8 +11,9 @@
  "manufacturer_code": "26980C02",
  "weight_kg": "",
  "images": [
-  "images/90002/buben-brzdovy-knott-200x50-112x5-vcetne-loziska-rozmery.jpg",
-  "images/90002/buben-brzdovy-knott-200x50-112x5-vcetne-loziska-3.jpg"
+  "images/90002/buben-brzdovy-knott-200x50-112x5-vcetne-loziska-1.jpg",
+  "images/90002/buben-brzdovy-knott-200x50-112x5-vcetne-loziska-rozmery-4.jpg",
+  "images/90002/buben-brzdovy-knott-200x50-112x5-vcetne-loziska-rozmery.jpg"
  ],
  "description_html": "<p>Originální brzdový buben KNOTT pro kolovou jednotku 20-2425/1 (200 × 50). Nejčastěji ho najdete na nápravách <strong>KNOTT GB13 a VGB13</strong> s nosností 1300 kg.</p><p>Buben má vnitřní průměr 200 mm a je určen pro čelisti šíře 50 mm. Kolový úchyt tvoří 5 otvorů M12 × 1,5 na roztečné kružnici 112 mm. V ceně je dvouřadé kuličkové ložisko s vnitřním průměrem 34 mm.</p>",
  "params": [
@@ -57,5 +58,5 @@
    "KNOTT GB13, VGB13 (1300 kg)"
   ]
  ],
- "notes": "Dvě fotky dodavatele dostaly stejný název „-rozmery“ (jedna přepsala druhou, v seznamu byla 2×) – ponechána jednou; jde o foto produktu, ne nákres. Vynechána fotka -4 (tabulka objednacích čísel dílů dodavatele)."
+ "notes": ""
 }

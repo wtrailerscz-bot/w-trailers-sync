@@ -1,6 +1,6 @@
 {
  "code": "100241",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Svítilna sdružená Fristom FT-130 LED 12–36 V, levá/pravá, BL/BR/KO/CO/RZ, bajonet 5 pin",
  "brand": "W trailers",
@@ -11,9 +11,9 @@
  "manufacturer_code": "FT-130 COF LED BAJONET",
  "weight_kg": "",
  "images": [
-  "images/100241/svitilna-fristom-ft-130-sdruzena-led-12-24v-l-p-bl-br-ko-co-rz-baj5-1.jpg",
-  "images/100241/svitilna-fristom-ft-130-sdruzena-led-12-24v-l-p-bl-br-ko-co-rz-baj5-2.jpg",
-  "images/100241/svitilna-fristom-ft-130-sdruzena-led-12-24v-l-p-bl-br-ko-co-rz-baj5-3.jpg"
+  "images/100241/svitilna-sdruzena-fristom-ft-130-led-1236-v-leva-prava-bl-br-ko-co-rz-bajonet-5--1.jpg",
+  "images/100241/svitilna-sdruzena-fristom-ft-130-led-1236-v-leva-prava-bl-br-ko-co-rz-bajonet-5--2.jpg",
+  "images/100241/svitilna-sdruzena-fristom-ft-130-led-1236-v-leva-prava-bl-br-ko-co-rz-bajonet-5--rozmery.jpg"
  ],
  "description_html": "<p>Moderní LED svítilna <strong>Fristom FT-130</strong> se stylovým obrysovým světlem s neonovým efektem. Sdružuje integrovanou odrazku, koncové a brzdové světlo, blinkr, couvačku i osvětlení SPZ a hodí se na levou i pravou stranu.</p><p>Elektronika se sama přizpůsobí napětí <strong>12 až 36 V</strong>, takže svítilnu lze použít na osobních i nákladních soupravách bez výměny žárovek. LED technologie má velmi nízkou spotřebu a dobře snáší otřesy. Připojení přes 5pinový bajonetový konektor.</p><p><strong>Upozornění:</strong> některé automobily s kontrolou světel přívěsu rozpoznají jen žárovkové svítilny a při připojení LED s nízkým odběrem mohou hlásit chybu nebo svítilnu nerozsvítit.</p><ul><li>rozměry 220 × 100 × 59,5 mm</li><li>rozteč upevňovacích šroubů M6: 150 mm</li><li>sklo není vyměnitelné</li></ul>",
  "params": [
@@ -70,5 +70,5 @@
    "2× šroub M6, rozteč 150 mm"
   ]
  ],
- "notes": "Hlavní fotka je malý rozměrový nákres se zbytky dlaždicového vodoznaku VAPP v pozadí; zbylé 2 fotky jsou jen noční snímky rozsvíceného obrysu – chybí normální fotka svítilny. Napětí: název VAPP uvádí 12-24V, parametry i popis 12–36 V – použito 12–36 V."
+ "notes": "Fotky doplněny 7. 12.; nákres se zbytky vodoznaku vynechán."
 }

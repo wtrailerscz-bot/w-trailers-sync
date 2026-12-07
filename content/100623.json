@@ -11,7 +11,8 @@
  "manufacturer_code": "FT-088 PPM Bajonet",
  "weight_kg": "",
  "images": [
-  "images/100623/svitilna-fristom-ft-088-sdruzena-p-bl-br-ko-ml-rz-baj5-1.jpg"
+  "images/100623/svitilna-sdruzena-fristom-ft-088-prava-bl-br-ko-ml-rz-bajonet-5-pin-1.jpg",
+  "images/100623/svitilna-sdruzena-fristom-ft-088-prava-bl-br-ko-ml-rz-bajonet-5-pin-rozmery.jpg"
  ],
  "description_html": "<p>Pravá zadní sdružená svítilna Fristom FT-088 PPM s integrovanou <strong>trojúhelníkovou odrazkou</strong>. Plní funkci brzdového, směrového, koncového obrysového a mlhového světla a umí osvětlit registrační značku.</p><p>V balení najdete jak sklíčko pro osvětlení SPZ, tak <strong>záslepku</strong>, kterou ho můžete nahradit, pokud osvětlení značky na této straně nepotřebujete. Připojuje se 5pólovým bajonetovým konektorem, sklo je vyměnitelné a žárovky (12 V) jsou součástí dodávky.</p>",
  "params": [
@@ -68,5 +69,5 @@
    "sklíčko osvětlení SPZ, záslepka"
   ]
  ],
- "notes": "Vynechána fotka -2 (zadní strana) – přes černé těleso je vidět zbytek opakovaného vodoznaku VAPP. Zůstává jen jedna fotka."
+ "notes": "Vynechána fotka zadní strany – zbytek vodoznaku přes černé těleso."
 }

@@ -81,6 +81,8 @@ def process_photos(src, slug):
         drawing = finish.is_drawing(cleaned)
         im = finish.finish(cleaned, seed=int(re.sub(r'\D', '', src['code']) or 0) * 10 + i, drawing=drawing)
         name = f'{slug}-rozmery.jpg' if drawing else f'{slug}-{i}.jpg'
+        if drawing and os.path.exists(os.path.join(out_dir, name)):
+            name = f'{slug}-rozmery-{i}.jpg'
         finish.save_jpg(im, os.path.join(out_dir, name))
         results.append(dict(file=f'images/{src["code"]}/{name}', drawing=drawing, **info,
                             suspicious=info['residual'] > RESIDUAL_LIMIT))

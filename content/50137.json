@@ -1,6 +1,6 @@
 {
  "code": "50137",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Pneu 155/80 R13 84N Kenda Kargotrail 3G M+S",
  "brand": "W trailers",
@@ -11,7 +11,8 @@
  "manufacturer_code": "674469",
  "weight_kg": "",
  "images": [
-  "images/50137/pneu-155-80-r13-84n-kenda-kargotrail-3g-m-s-1.jpg"
+  "images/50137/pneu-155-80-r13-84n-kenda-kargotrail-3g-m-s-rozmery.jpg",
+  "images/50137/pneu-155-80-r13-84n-kenda-kargotrail-3g-m-s-stitek.jpg"
  ],
  "description_html": "<p>Celoroční pneumatika <strong>Kenda Kargotrail 3G</strong> v rozměru 155/80 R13 s označením M+S, vhodná pro přívěsy a lehká vozidla.</p><ul><li>index nosnosti 84 – až 500 kg na kolo</li><li>index rychlosti N – do 140 km/h</li><li>maximální tlak huštění 340 kPa</li><li>EU štítek: palivová účinnost C, přilnavost za mokra D, hluk 69 dB (třída B)</li></ul><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
  "params": [
@@ -72,5 +73,5 @@
    "69 dB (B)"
   ]
  ],
- "notes": "Jediná fotka je EU štítek (s logem a variací) – chybí fotka pneumatiky; štítek by měl být originál z EPREL bez loga. Data uvádí přilnavost za mokra E, štítek D – použito D."
+ "notes": "Fotka pneumatiky doplněna 7. 12., EU štítek uložen bez loga a úprav (-stitek). Data uvádí přilnavost za mokra E, štítek D – použito D."
 }
