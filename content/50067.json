@@ -1,0 +1,32 @@
+{
+ "code": "50067",
+ "status": "ready",
+ "prepared": "2026-12-07",
+ "name": "Čepička ventilku V-52, kovová, vroubkovaná",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 7,
+ "ean": "",
+ "manufacturer_code": "11.112",
+ "weight_kg": "",
+ "images": [
+  "images/50067/cepicka-ventilku-kovova-v-52-1.jpg"
+ ],
+ "description_html": "<p>Kovová krytka na standardní autoventilky. Vroubkovaný obvod usnadňuje povolení i utažení rukou.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "11.112"
+  ],
+  [
+   "Typ",
+   "čepička ventilku V-52"
+  ],
+  [
+   "Materiál",
+   "kov"
+  ]
+ ],
+ "notes": ""
+}

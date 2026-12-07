@@ -1,0 +1,36 @@
+{
+ "code": "50064",
+ "status": "ready",
+ "prepared": "2026-12-07",
+ "name": "Čepička ventilku GP3-04 (V-51), kovová, s nástavcem na vložku",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 6,
+ "ean": "",
+ "manufacturer_code": "11.02",
+ "weight_kg": "",
+ "images": [
+  "images/50064/cepicka-ventilku-kovova-gp3-04-v-51-1.jpg"
+ ],
+ "description_html": "<p>Celokovová šroubovací <strong>čepička ventilku GP3-04 (V-51)</strong> s pružným těsnicím kroužkem. Horní nástavec slouží jako klíček – snadno s ním vyšroubujete nebo dotáhnete vložku autoventilku a zabráníte úniku tlaku z pneumatiky. Vyplatí se mít ji na rezervě nebo v nářadí přívěsu.</p>",
+ "params": [
+  [
+   "Kód výrobce",
+   "11.02"
+  ],
+  [
+   "Typ",
+   "čepička ventilku GP3-04 (V-51) s klíčkem"
+  ],
+  [
+   "Materiál",
+   "kov"
+  ],
+  [
+   "Těsnění",
+   "ano"
+  ]
+ ],
+ "notes": ""
+}

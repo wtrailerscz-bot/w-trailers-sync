@@ -1,0 +1,86 @@
+{
+ "code": "100320",
+ "status": "review",
+ "prepared": "2026-12-07",
+ "name": "Svítilna doplňková obrysová LED WAS W49/241L, 12–24 V, levá, 135 mm",
+ "brand": "W trailers",
+ "category_id": "14980",
+ "category_path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+ "price": 427,
+ "ean": "",
+ "manufacturer_code": "241L",
+ "weight_kg": "",
+ "images": [
+  "images/100320/svitilna-doplnkova-obrysova-led-was-w49-241l-12-24v-leva-135-mm-1.jpg",
+  "images/100320/svitilna-doplnkova-obrysova-led-was-w49-241l-12-24v-leva-135-mm-3.jpg",
+  "images/100320/svitilna-doplnkova-obrysova-led-was-w49-241l-12-24v-leva-135-mm-4.jpg"
+ ],
+ "description_html": "<p>Levá doplňková <strong>LED obrysová svítilna WAS W49</strong> na gumové noze plní najednou tři funkce – svítí dopředu bíle, dozadu červeně a do boku oranžově. Uplatní se na přívěsech, nákladních autech i zemědělské technice.</p><ul><li>napájení 12–24 V, spotřeba jen 1,2 W</li><li>krytí IP66/IP68 – odolná proti prachu i tlakové vodě</li><li>pružná gumová noha, rozteč montážních otvorů 79 mm</li><li>rozměry 135 × 114 × 37 mm, homologace E20</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "WAS"
+  ],
+  [
+   "Kód výrobce",
+   "241L"
+  ],
+  [
+   "Funkce",
+   "přední, zadní a boční obrysové světlo"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "135 × 114 × 37 mm"
+  ],
+  [
+   "Uchycení",
+   "gumová noha"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "79 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E20 91R 000867"
+  ],
+  [
+   "Materiál",
+   "guma, plast"
+  ],
+  [
+   "Spotřeba",
+   "1,2 W"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Krytí",
+   "IP66/IP68"
+  ]
+ ],
+ "notes": "Nesoulad u dodavatele: název uvádí 241L (levá), popis 241P; fotky míchají levou i pravou variantu (vynechána duplicitní fotka). Na fotce -4 vpravo dole slabý zbytek diagonálního vodoznaku. Ověřit stranu a fotky."
+}

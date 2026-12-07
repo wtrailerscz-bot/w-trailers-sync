@@ -1,0 +1,56 @@
+{
+ "code": "90035",
+ "status": "ready",
+ "prepared": "2026-12-07",
+ "name": "Lanovod brzdový KNOTT nerez 830/1040 mm, závit M8",
+ "brand": "W trailers",
+ "category_id": "15001",
+ "category_path": "Náhradní díly > Díly pro nápravy > Lanovody",
+ "price": 440,
+ "ean": "",
+ "manufacturer_code": "37086.07",
+ "weight_kg": "",
+ "images": [
+  "images/90035/lanovod-brzdovy-knott-nerez-830-1040-mm-zavit-m8-1.jpg"
+ ],
+ "description_html": "<p>Originální brzdový lanovod <strong>KNOTT s nerezovým lankem</strong>, teflonovou kluznou vložkou a tukovými zátkami. Chodí lehce a s minimálním odporem, takže se hodí do náročných podmínek, na lodní přívěsy i na přívěsy, které dlouho stojí a u běžných lan by hrozila koroze.</p><ul><li>délka bovdenu 830 mm, délka lana 1040 mm</li><li>u vahadla zakončení závitem M8 – vhodné i pro starší vahadla bez průřezu pro rychlomontážní lana a umožňuje přesné seřízení</li><li>u kolové jednotky zátisk, nátrubek ø 22 mm (vnitřní 18,5 mm)</li><li>pro nápravy KNOTT GB/VGB do 1800 kg (GB8–GB18, VGB8–VGB18)</li><li>kolové jednotky KNOTT 16-1365, 16-1369/1, 20-2425/1, 20-2426/1, 20-4320, 20.32-1647, 25-2025, 25-2026</li></ul><p>Kulová matice M8 a samojistná kontramatice nejsou součástí balení. Pozor na neoriginální napodobeniny v podobné modré bužírce – nemají nerezové lanko.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "37086.07"
+  ],
+  [
+   "Zakončení u vahadla",
+   "závit M8"
+  ],
+  [
+   "Délka bovdenu",
+   "830 mm"
+  ],
+  [
+   "Délka lana",
+   "1040 mm"
+  ],
+  [
+   "Koncovka u kolové jednotky",
+   "zátisk, ø 22/18,5 mm"
+  ],
+  [
+   "Nápravy",
+   "KNOTT GB/VGB do 1800 kg"
+  ],
+  [
+   "Provedení",
+   "nerezové lanko, teflonová vložka"
+  ],
+  [
+   "Kolové jednotky",
+   "KNOTT 16-1365, 16-1369/1, 20-2425/1, 20-2426/1, 20-4320, 20.32-1647, 25-2025, 25-2026"
+  ]
+ ],
+ "notes": "Dodavatel má 4× stejnou fotku – ponechána jedna."
+}
