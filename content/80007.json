@@ -1,6 +1,6 @@
 {
  "code": "80007",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Tažná spojka Winterhoff WW 220 R-A, 2200 kg, 45 mm, H12V12",
  "brand": "W trailers",
@@ -11,8 +11,6 @@
  "manufacturer_code": "1861584",
  "weight_kg": "",
  "images": [
-  "images/80007/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-1.jpg",
-  "images/80007/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-2.jpg",
   "images/80007/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-3.jpg",
   "images/80007/tazna-spojka-winterhoff-ww-220-r-a-2200-kg-45-mm-h12v12-rozmery.jpg"
  ],
@@ -83,5 +81,5 @@
    "ne"
   ]
  ],
- "notes": "Na produktových fotkách je spojka nasazená na šedém podstavci s vyřezaným nápisem VAPP – nutno retušovat nebo nahradit fotky. Výkres (-rozmery) je v pořádku."
+ "notes": "Schváleno majitelem 7. 12.; fotky s nápisem/vodoznakem VAPP vyřazeny."
 }

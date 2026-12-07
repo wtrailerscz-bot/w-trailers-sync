@@ -1,6 +1,6 @@
 {
  "code": "100042",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Svítilna přední obrysová Jokon/AJ.BA PLR 1007 s odrazkou",
  "brand": "W trailers",
@@ -11,9 +11,7 @@
  "manufacturer_code": "11.1007.001",
  "weight_kg": "",
  "images": [
-  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-1.jpg",
-  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-2.jpg",
-  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-3.jpg"
+  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-1.jpg"
  ],
  "description_html": "<p>Bílá přední obrysová svítilna Jokon PLR 1007 s <strong>integrovanou odrazkou</strong>, takže na čelo přívěsu už není nutné montovat samostatnou bílou odrazku. Svítilna je žárovková pro palubní napětí 12 V a má vyměnitelné sklo.</p><ul><li>rozměry 110 × 42 × 24 mm</li><li>uchycení dvěma otvory Ø 5 mm s roztečí 45 mm</li><li>přívod kabelu průchodkou</li><li>v balení je i držák z pevného plastu (rozměry viz nákres)</li><li>použitelná vlevo i vpravo, homologovaná</li></ul><p>Žárovka není součástí balení.</p>",
  "params": [
@@ -82,5 +80,5 @@
    "ne"
   ]
  ],
- "notes": "Na fotkách -2 a -3 (nákresy svítilny a držáku) zůstal výrazný červený diagonální vodoznak VAPP – nutno opravit nebo vyřadit (pak zbývá jen fotka -1). Dodavatel uvádí dva kódy výrobce „11.1007.001, 8001013“ – použit Jokon 11.1007.001."
+ "notes": "Schváleno majitelem 7. 12.; fotky s nápisem/vodoznakem VAPP vyřazeny."
 }

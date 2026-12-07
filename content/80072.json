@@ -1,6 +1,6 @@
 {
  "code": "80072",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-07",
  "name": "Tažná spojka KNOTT K14-C, 1400 kg, trubka 70 mm, V12",
  "brand": "W trailers",
@@ -11,9 +11,6 @@
  "manufacturer_code": "8802449X",
  "weight_kg": "",
  "images": [
-  "images/80072/tazna-spojka-knott-k14-c-1400-kg-trubka-70-mm-v12-1.jpg",
-  "images/80072/tazna-spojka-knott-k14-c-1400-kg-trubka-70-mm-v12-2.jpg",
-  "images/80072/tazna-spojka-knott-k14-c-1400-kg-trubka-70-mm-v12-3.jpg",
   "images/80072/tazna-spojka-knott-k14-c-1400-kg-trubka-70-mm-v12-4.jpg"
  ],
  "description_html": "<p>Tažná kulová spojka <strong>KNOTT K14-C</strong> pro nebržděné přívěsy do 1400 kg. Nasazuje se na trubku oje o průměru 70 mm a upevňuje dvěma svislými šrouby M12 s roztečí 90 mm.</p><ul><li>pro kouli 50 mm, svislé zatížení max. 100 kg</li><li>hodnota D 13,2 kN, homologace E1 55R</li><li>lisovaný ocelový plech, zámek není součástí</li></ul>",
@@ -79,5 +76,5 @@
    "ne"
   ]
  ],
- "notes": "Na všech fotkách stojí spojka na podstavci s vyřezaným nápisem VAPP – fotky nelze použít, je třeba je retušovat nebo nafotit vlastní."
+ "notes": "Schváleno majitelem 7. 12.; fotky s nápisem/vodoznakem VAPP vyřazeny – zůstal jen nákres, doplnit vlastní fotku."
 }

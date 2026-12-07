@@ -1,6 +1,6 @@
 {
  "code": "100702",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Tažná spojka AL-KO AK 7-C, 750 kg, 70 mm, V12",
  "brand": "W trailers",
@@ -11,8 +11,6 @@
  "manufacturer_code": "1367025",
  "weight_kg": "",
  "images": [
-  "images/100702/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-1.jpg",
-  "images/100702/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-2.jpg",
   "images/100702/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-3.jpg",
   "images/100702/tazna-spojka-al-ko-ak-7-c-750-kg-70-mm-v12-rozmery.jpg"
  ],
@@ -87,5 +85,5 @@
    "ne"
   ]
  ],
- "notes": "Na fotkách -1 a -2 je pod spojkou šedý podstavec s vylisovaným nápisem VAPP (na -3 podstavec bez čitelného nápisu) – fotky je potřeba vyměnit/upravit."
+ "notes": "Schváleno majitelem 7. 12.; fotky s nápisem/vodoznakem VAPP vyřazeny."
 }

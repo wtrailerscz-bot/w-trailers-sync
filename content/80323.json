@@ -1,6 +1,6 @@
 {
  "code": "80323",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-04",
  "name": "Tažná spojka KNOTT K35-A, 3500 kg, 50 mm, H14V14",
  "brand": "W trailers",
@@ -11,9 +11,6 @@
  "manufacturer_code": "8802539X",
  "weight_kg": "",
  "images": [
-  "images/80323/tazna-spojka-knott-k35-a-3500-kg-50-mm-h14v14-1.jpg",
-  "images/80323/tazna-spojka-knott-k35-a-3500-kg-50-mm-h14v14-2.jpg",
-  "images/80323/tazna-spojka-knott-k35-a-3500-kg-50-mm-h14v14-3.jpg",
   "images/80323/tazna-spojka-knott-k35-a-3500-kg-50-mm-h14v14-4.jpg"
  ],
  "description_html": "<ul><li><strong>Bržděné přívěsy do 3500 kg</strong>, nájezdové brzdy KNOTT s tažnou trubkou Ø 50 mm</li><li>uchycení do kříže šrouby M14 (1× horizontálně, 1× vertikálně), rozteč otvorů 40 mm</li><li>max. svislé zatížení 250 kg, hodnota D 31 kN</li><li>litinové tělo, koule Ø 50 mm</li><li>homologace E1 55R-02 00212101</li></ul><p>Litinová spojka KNOTT K35-A se dodává bez zámku.</p>",
@@ -83,5 +80,5 @@
    "ne"
   ]
  ],
- "notes": "Na produktových fotkách je spojka nasazená na šedém podstavci s vyřezaným nápisem VAPP – nutno retušovat nebo nahradit fotky. Fotka -4 je výkres, ale není pojmenovaná -rozmery."
+ "notes": "Schváleno majitelem 7. 12.; fotky s nápisem/vodoznakem VAPP vyřazeny – zůstal jen nákres, doplnit vlastní fotku."
 }

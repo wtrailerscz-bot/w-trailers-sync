@@ -1,6 +1,6 @@
 {
  "code": "100320",
- "status": "review",
+ "status": "ready",
  "prepared": "2026-12-07",
  "name": "Svítilna doplňková obrysová LED WAS W49/241L, 12–24 V, levá, 135 mm",
  "brand": "W trailers",
@@ -12,8 +12,7 @@
  "weight_kg": "",
  "images": [
   "images/100320/svitilna-doplnkova-obrysova-led-was-w49-241l-12-24v-leva-135-mm-1.jpg",
-  "images/100320/svitilna-doplnkova-obrysova-led-was-w49-241l-12-24v-leva-135-mm-3.jpg",
-  "images/100320/svitilna-doplnkova-obrysova-led-was-w49-241l-12-24v-leva-135-mm-4.jpg"
+  "images/100320/svitilna-doplnkova-obrysova-led-was-w49-241l-12-24v-leva-135-mm-3.jpg"
  ],
  "description_html": "<p>Levá doplňková <strong>LED obrysová svítilna WAS W49</strong> na gumové noze plní najednou tři funkce – svítí dopředu bíle, dozadu červeně a do boku oranžově. Uplatní se na přívěsech, nákladních autech i zemědělské technice.</p><ul><li>napájení 12–24 V, spotřeba jen 1,2 W</li><li>krytí IP66/IP68 – odolná proti prachu i tlakové vodě</li><li>pružná gumová noha, rozteč montážních otvorů 79 mm</li><li>rozměry 135 × 114 × 37 mm, homologace E20</li></ul>",
  "params": [
@@ -82,5 +81,5 @@
    "IP66/IP68"
   ]
  ],
- "notes": "Nesoulad u dodavatele: název uvádí 241L (levá), popis 241P; fotky míchají levou i pravou variantu (vynechána duplicitní fotka). Na fotce -4 vpravo dole slabý zbytek diagonálního vodoznaku. Ověřit stranu a fotky."
+ "notes": "Schváleno majitelem 7. 12.; fotky s nápisem/vodoznakem VAPP vyřazeny."
 }

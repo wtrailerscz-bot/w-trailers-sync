@@ -22,7 +22,7 @@ def item(p):
          f'      <DEFAULT_CATEGORY id="{p["category_id"]}">{escape(p["category_path"])}</DEFAULT_CATEGORY>',
          '    </CATEGORIES>', '    <IMAGES>']
     for i, f in enumerate(p['images'], 1):
-        x.append(f'      <IMAGE description="{escape(p["name"])} {i}">{RAW}{f}</IMAGE>')
+        x.append(f'      <IMAGE description="{escape(p["name"], {chr(34): "&quot;"})} {i}">{RAW}{f}</IMAGE>')
     x.append('    </IMAGES>')
     if p.get('params'):
         x.append('    <TEXT_PROPERTIES>')
