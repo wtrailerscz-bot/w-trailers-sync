@@ -11,7 +11,9 @@
  "manufacturer_code": "11.1007.001",
  "weight_kg": "",
  "images": [
-  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-1.jpg"
+  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-1.jpg",
+  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-rozmery.jpg",
+  "images/100042/svitilna-predni-obrysova-jokon-aj-ba-plr-1007-s-odrazkou-rozmery-drzak.jpg"
  ],
  "description_html": "<p>Bílá přední obrysová svítilna Jokon PLR 1007 s <strong>integrovanou odrazkou</strong>, takže na čelo přívěsu už není nutné montovat samostatnou bílou odrazku. Svítilna je žárovková pro palubní napětí 12 V a má vyměnitelné sklo.</p><ul><li>rozměry 110 × 42 × 24 mm</li><li>uchycení dvěma otvory Ø 5 mm s roztečí 45 mm</li><li>přívod kabelu průchodkou</li><li>v balení je i držák z pevného plastu (rozměry viz nákres)</li><li>použitelná vlevo i vpravo, homologovaná</li></ul><p>Žárovka není součástí balení.</p>",
  "params": [
@@ -80,5 +82,5 @@
    "ne"
   ]
  ],
- "notes": "Schváleno majitelem 7. 12.; fotky s nápisem/vodoznakem VAPP vyřazeny."
+ "notes": "Schváleno majitelem 7. 12. Nákresy svítilny a držáku vyčištěny od červeného vodoznaku VAPP."
 }

@@ -11,7 +11,8 @@
  "manufacturer_code": "487",
  "weight_kg": "",
  "images": [
-  "images/100445/svitilna-was-w072ud-487-sdruzena-led-12-24v-l-p-bl-br-ko-1.jpg"
+  "images/100445/svitilna-was-w072ud-487-sdruzena-led-12-24v-l-p-bl-br-ko-1.jpg",
+  "images/100445/svitilna-was-w072ud-487-sdruzena-led-12-24v-l-p-bl-br-ko-rozmery.jpg"
  ],
  "description_html": "<h3>Kompaktní zadní LED svítilna</h3><p>Jednoduchá sdružená svítilna WAS W072UD v sobě spojuje <strong>obrysové, brzdové a směrové světlo</strong>. Pracuje v rozsahu 12–24 V, je zalitá s krytím IP66/IP68 a lze ji osadit vlevo i vpravo. Dodává se s 2 m kabelu.</p><p><strong>Zapojení vodičů:</strong> bílý – kostra, žlutý – blinkr, červený – brzda, černý – obrys.</p><p>Upozornění: LED svítilny mají velmi malý odběr proudu. Některé novější vozy s kontrolou osvětlení přívěsu je proto nemusí rozpoznat a mohou hlásit vadnou žárovku.</p>",
  "params": [
@@ -60,5 +61,5 @@
    "ne"
   ]
  ],
- "notes": "Schváleno majitelem 7. 12.; fotky s nápisem/vodoznakem VAPP vyřazeny."
+ "notes": "Schváleno majitelem 7. 12. Fotky -2 a -3 vyřazeny (velký vodoznak VAPP nešel čistě odstranit), nákres vyčištěn od vodoznaku."
 }
