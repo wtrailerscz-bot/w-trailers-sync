@@ -1,0 +1,44 @@
+{
+ "code": "100289",
+ "status": "ready",
+ "prepared": "2026-12-09",
+ "name": "AL-KO pojistné lanko 1005 mm pro nájezdovou brzdu 2,8VB",
+ "brand": "W trailers",
+ "category_id": "15016",
+ "category_path": "Náhradní díly > Pojistná lanka",
+ "price": 379,
+ "ean": "4003718026122",
+ "manufacturer_code": "209385",
+ "weight_kg": "",
+ "images": [
+  "images/100289/lanko-pojistne-al-ko-1005-mm-pro-2-8vb-1.jpg"
+ ],
+ "description_html": "<p>Originální pojistné lanko AL-KO pro nájezdovou brzdu <strong>AL-KO 2,8VB</strong>, délka 1005 mm. Na jednom konci má háček, který se provlékne otvorem v páce ruční brzdy a zajistí se ohnutím silnými kleštěmi, na druhém karabinu pro zaháknutí do oka u tažného zařízení vozidla.</p><p>Když se přívěs za jízdy nečekaně odpojí, lanko zatáhne ruční brzdu a pak se samo přetrhne (případně se rozevře karabina), aby neovladatelný přívěs nezůstal spojený s autem.</p><p><strong>Upozornění:</strong> lanko není určené k jištění ani tažení nebrzděných přívěsů – je dimenzované jen na sílu potřebnou k zatažení ruční brzdy.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "209385"
+  ],
+  [
+   "Délka",
+   "1005 mm"
+  ],
+  [
+   "Zakončení u brzdy",
+   "háček (zajištění ohnutím)"
+  ],
+  [
+   "Zakončení u vozidla",
+   "karabina"
+  ],
+  [
+   "Určeno pro",
+   "nájezdová brzda AL-KO 2,8VB"
+  ]
+ ],
+ "notes": "Nákres z podkladů uváděl délku cca 1660 mm (neodpovídá názvu 1005 mm) – vyřazen, zůstala jedna fotka."
+}

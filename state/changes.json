@@ -29,11 +29,11 @@
    "vapp": "Obvykle 25 dnů"
   },
   {
-   "code": "101197",
-   "name": "AL-KO UK 53 K-2 klín zakládací žlutý, plastový",
+   "code": "100756",
+   "name": "Závěr bočnic – přezka BV 70-1 (bez protikusu, bez pojistky)",
    "new": "Na dotaz",
    "old": "Skladem",
-   "vapp": "Obvykle 21 dnů"
+   "vapp": "Očekáváme čtvrtek 28.1."
   },
   {
    "code": "101333",
@@ -71,11 +71,11 @@
    "vapp": "Obvykle 25 dnů"
   },
   {
-   "code": "367022",
-   "name": "Tažná spojka AL-KO AK 7-A, 750 kg, 35 mm, V12",
+   "code": "40051",
+   "name": "Popruh k navijáku 45 mm/7 m (včetně háku, do 850 kg)",
    "new": "Na dotaz",
    "old": "Skladem",
-   "vapp": "Obvykle 35 dnů"
+   "vapp": "Obvykle 21 dnů"
   },
   {
    "code": "90327",
@@ -99,7 +99,7 @@
    "vapp_code": "110109"
   }
  ],
- "date": "2026-12-07",
+ "date": "2026-12-09",
  "low": [
   {
    "code": "100034",
@@ -124,12 +124,12 @@
   {
    "code": "100176",
    "name": "Svítilna Fristom FT-130 sdružená LED 12-24V, L/P-BL/BR/KO/ML/RZ, baj5",
-   "vapp": "Skladem 6 ks"
+   "vapp": "Skladem 5 ks"
   },
   {
    "code": "100258",
    "name": "Svítilna doplňková obrysová LED WAS W21.7RF 299BC, 12-24V, pravá 108 mm",
-   "vapp": "Skladem 8 ks"
+   "vapp": "Skladem 7 ks"
   },
   {
    "code": "100393",
@@ -157,13 +157,13 @@
    "vapp": "Skladem 4 ks"
   },
   {
-   "code": "100756",
-   "name": "Závěr bočnic – přezka BV 70-1 (bez protikusu, bez pojistky)",
-   "vapp": "Skladem 10 ks"
-  },
-  {
    "code": "100807",
    "name": "Svítilna Fristom FT-130 sdružená LED 12-24V, L/P-BL/BR/KO/ML, baj5",
+   "vapp": "Skladem 6 ks"
+  },
+  {
+   "code": "100826",
+   "name": "Třmen se závitem M10 Winterhoff ZBF 30-PO, vnitřní rozměr 70 × 50 mm",
    "vapp": "Skladem 6 ks"
   },
   {
@@ -177,6 +177,16 @@
    "vapp": "Skladem posledních > 10 ks"
   },
   {
+   "code": "101153",
+   "name": "Svítilna přední obrysová LED Dobplast DPT15, 12-24V, s odrazkou, QS75",
+   "vapp": "Skladem 7 ks"
+  },
+  {
+   "code": "101197",
+   "name": "AL-KO UK 53 K-2 klín zakládací žlutý, plastový",
+   "vapp": "Skladem 2 ks"
+  },
+  {
    "code": "101420",
    "name": "Opěrné kolečko automatické Winterhoff VK 60-BH-200 VBB, 250 kg",
    "vapp": "Skladem 8 ks"
@@ -185,6 +195,11 @@
    "code": "101561",
    "name": "Lanovod brzdový KNOTT 630/840 mm, závit M8",
    "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "101725",
+   "name": "ALR 050-20 Nájezd hliníkový 2000/300 mm (2100 kg na pár)",
+   "vapp": "Skladem 9 ks"
   },
   {
    "code": "101731",
@@ -242,6 +257,11 @@
    "vapp": "Skladem 8 ks"
   },
   {
+   "code": "110034",
+   "name": "Opěrné kolečko AL-KO 60, 200×50 mm, 500/300 kg",
+   "vapp": "Skladem 10 ks"
+  },
+  {
    "code": "110414",
    "name": "Opěrná noha WW ST 48-120 (600 mm s výsuvem 220 mm) 150 kg",
    "vapp": "Skladem 8 ks"
@@ -297,19 +317,19 @@
    "vapp": "Skladem 8 ks"
   },
   {
-   "code": "40051",
-   "name": "Popruh k navijáku 45 mm/7 m (včetně háku, do 850 kg)",
-   "vapp": "Skladem 5 ks"
+   "code": "500019",
+   "name": "Disk 5,5Jx13 H2 ET30 (112x5)",
+   "vapp": "Skladem 9 ks"
   },
   {
    "code": "50017",
    "name": "Kolo 5,0-10 C 79M Kenda, 3,5B, ET0, 100x4",
-   "vapp": "Skladem 7 ks"
+   "vapp": "Skladem 6 ks"
   },
   {
    "code": "50031",
    "name": "Pneu 155 R13 C 91/89N Kargomax ST-6000 M+S",
-   "vapp": "Skladem 8 ks"
+   "vapp": "Skladem 7 ks"
   },
   {
    "code": "70013",
@@ -317,14 +337,14 @@
    "vapp": "Skladem 9 ks"
   },
   {
-   "code": "70138",
-   "name": "Ložisko do bubnu AL-KO 2361 EURO PLUS (80x42/h42) v setu, originál",
-   "vapp": "Skladem 6 ks"
+   "code": "70197",
+   "name": "Krytka náboje AL-KO-Optima, plastová",
+   "vapp": "Skladem 1 ks"
   },
   {
    "code": "82140",
    "name": "Svítilna AJ.BA RL82 sdružená, P-BL/BR/KO/ML/RZ, baj5A/baj4A",
-   "vapp": "Skladem 10 ks"
+   "vapp": "Skladem 9 ks"
   },
   {
    "code": "90125",
@@ -337,39 +357,18 @@
    "vapp": "Skladem 8 ks"
   },
   {
+   "code": "90340",
+   "name": "Lanovod brzdový KNOTT nerez 730/920 mm, rychlomont. (s čočkou)",
+   "vapp": "Skladem 10 ks"
+  },
+  {
    "code": "90380",
    "name": "Krytka náboje BPW pr. 50,3 mm",
    "vapp": "Skladem 7 ks"
   }
  ],
  "missing": [],
- "price": [
-  {
-   "code": "100606",
-   "name": "Prodlužovací kabel o délce 3,2 m spirálový, 2x zástrčka 7 pól 12V",
-   "new": 664,
-   "old": 639,
-   "pct": 3.9
-  }
- ],
+ "price": [],
  "price_guarded": [],
- "removed": [],
- "published": [
-  "100629",
-  "100831",
-  "100920",
-  "101191",
-  "101550",
-  "101814",
-  "101963",
-  "110122",
-  "160700",
-  "160701",
-  "50064",
-  "50067",
-  "70191",
-  "70192",
-  "70195",
-  "90035"
- ]
+ "removed": []
 }

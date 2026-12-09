@@ -1,0 +1,71 @@
+{
+ "code": "110658",
+ "status": "ready",
+ "prepared": "2026-12-09",
+ "name": "AL-KO opěrné kolečko 48 mm drážkované s pojistkou, 200×50, 300/180 kg",
+ "brand": "W trailers",
+ "category_id": "14875",
+ "category_path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm",
+ "price": 2068,
+ "ean": "4003718044607",
+ "manufacturer_code": "1223614",
+ "weight_kg": "8",
+ "images": [
+  "images/110658/kolecko-operne-drazkovane-s-pojistkou-al-ko-48-200x50-300-180-kg-1.jpg",
+  "images/110658/kolecko-operne-drazkovane-s-pojistkou-al-ko-48-200x50-300-180-kg-2.jpg",
+  "images/110658/kolecko-operne-drazkovane-s-pojistkou-al-ko-48-200x50-300-180-kg-3.jpg",
+  "images/110658/kolecko-operne-drazkovane-s-pojistkou-al-ko-48-200x50-300-180-kg-4.jpg"
+ ],
+ "description_html": "<h3>Žárově zinkované kolečko s drážkovanou trubkou</h3><ul><li>trubka Ø 48 mm do držáku (klemy) na oji</li><li>statická nosnost 300 kg, při pojezdu 180 kg</li><li>ocelový disk kolečka 200 × 50 mm</li><li>drážkování trubky a aretace kličky brání samovolnému uvolnění za jízdy</li><li>vysunutá část se otáčí kolem svislé osy, takže se s přívěsem snadno manévruje</li></ul><p>Bezpečný výsuv je 250 mm. Nad 270 mm hrozí vypadnutí vnitřní trubky, proto kolečko víc nevytáčejte.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1223614"
+  ],
+  [
+   "Max. povolené statické zatížení",
+   "300 kg"
+  ],
+  [
+   "Max. zatížení při pojezdu",
+   "180 kg"
+  ],
+  [
+   "Montáž",
+   "do držáku, průměr 48 mm"
+  ],
+  [
+   "Průměr trubky",
+   "48 mm"
+  ],
+  [
+   "Průměr kolečka",
+   "200 mm"
+  ],
+  [
+   "Šířka kolečka",
+   "50 mm"
+  ],
+  [
+   "Materiál disku",
+   "ocel"
+  ],
+  [
+   "Výška (bez kličky)",
+   "640 mm"
+  ],
+  [
+   "Délka vytočení",
+   "250 mm"
+  ],
+  [
+   "Hmotnost",
+   "8 kg"
+  ]
+ ],
+ "notes": ""
+}

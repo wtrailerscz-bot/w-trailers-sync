@@ -1,0 +1,61 @@
+{
+ "code": "70079",
+ "status": "ready",
+ "prepared": "2026-12-09",
+ "name": "AL-KO brzdový buben 2051 Plus, 112×5, čep 39 mm",
+ "brand": "W trailers",
+ "category_id": "14995",
+ "category_path": "Náhradní díly > Díly pro nápravy > Brzdové bubny",
+ "price": 3168,
+ "ean": "",
+ "manufacturer_code": "1932108",
+ "weight_kg": "",
+ "images": [
+  "images/70079/buben-brzdovy-al-ko-plus-2051-112x5-cep-39-mm-2.jpg",
+  "images/70079/buben-brzdovy-al-ko-plus-2051-112x5-cep-39-mm-4.jpg"
+ ],
+ "description_html": "<p>Originální brzdový buben AL-KO pro kolovou jednotku <strong>2051 Plus</strong> s čepem Ø 39 mm. Jde o nejčastější buben na nápravách AL-KO Plus typ B 1200 (náprava 1300 kg).</p><p>Kolový úchyt má 5 otvorů se závitem M12×1,5 na roztečné kružnici 112 mm, vnitřní průměr bubnu je 200 mm a brzdná plocha je pro čelisti šíře 50 mm. Dvouřadé kuličkové ložisko je součástí dodávky.</p><p>Kompatibilní s ETI: 811294, 811962, 811945, 811710, 811002, 811135, 811947, 811237.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1932108"
+  ],
+  [
+   "Kolová jednotka",
+   "AL-KO 2051 (čep 39 mm)"
+  ],
+  [
+   "Vnitřní průměr bubnu",
+   "200 mm"
+  ],
+  [
+   "Šířka brzdných čelistí",
+   "50 mm"
+  ],
+  [
+   "Kolový úchyt",
+   "112x5"
+  ],
+  [
+   "Závit šroubů",
+   "M12x1,5"
+  ],
+  [
+   "Ložisko",
+   "1× dvouřadé kuličkové (součástí dodávky)"
+  ],
+  [
+   "Vnitřní průměr ložiska",
+   "39 mm"
+  ],
+  [
+   "Vhodné pro nápravy",
+   "AL-KO Plus B 1200"
+  ]
+ ],
+ "notes": "Kód výrobce 1932108 (dříve 573193). Dvě fotky ukazovaly čtyřšroubovou verzi 100x4 – vyřazeny."
+}

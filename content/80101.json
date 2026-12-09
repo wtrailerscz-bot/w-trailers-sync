@@ -1,0 +1,91 @@
+{
+ "code": "80101",
+ "status": "ready",
+ "prepared": "2026-12-09",
+ "name": "AL-KO Profi AK 301 tažná spojka 3000 kg, 50/45 mm, M12 + Soft Dock",
+ "brand": "W trailers",
+ "category_id": "14950",
+ "category_path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy",
+ "price": 3067,
+ "ean": "",
+ "manufacturer_code": "1223715",
+ "weight_kg": "",
+ "images": [
+  "images/80101/tazna-spojka-al-ko-profi-ak-301-3000-kg-50-45-mm-h12v12-softdock-1.jpg",
+  "images/80101/tazna-spojka-al-ko-profi-ak-301-3000-kg-50-45-mm-h12v12-softdock-2.jpg",
+  "images/80101/tazna-spojka-al-ko-profi-ak-301-3000-kg-50-45-mm-h12v12-softdock-3.jpg",
+  "images/80101/tazna-spojka-al-ko-profi-ak-301-3000-kg-50-45-mm-h12v12-softdock-4.jpg"
+ ],
+ "description_html": "<p>AK 301 z řady AL-KO Premium Profi nahrazuje již nevyráběnou spojku AK 300. Má robustnější litinové tělo s přípravou pro integrovaný zámek, vylepšený uzávěr a madlo se stiskací pojistkou. Vpředu je <strong>indikátor správného nasazení</strong> na kouli a ukazatel opotřebení kulového spoje.</p><p>Spojka je určená pro bržděné přívěsy do 3000 kg a trubku nájezdové brzdy Ø 50 mm (např. AL-KO 251S, 251G, 200V, Profi V 3000); na trubku Ø 45 mm se montuje s přiloženými redukčními vložkami. Uchycuje se dvěma šrouby M12 horizontálně v rozteči 50 mm, nebo do kříže (přední šroub horizontálně, zadní vertikálně 40 mm za ním).</p><h3>Obsah balení</h3><ul><li>tažná spojka s indikátorem zapojení a ukazatelem opotřebení</li><li>pryžový chránič přední hrany Soft Dock</li><li>redukční vložky na trubku 45 mm</li><li>šrouby M12 s maticemi pro oba způsoby uchycení</li><li>montážní váleček pro výměnu bez demontáže tlumiče brzdy</li></ul><p>Šachta pro zámek je krytá plastovou záslepkou, <strong>zámek není součástí dodávky</strong>.</p><h3>Ukazatel opotřebení</h3><p>Ukazatel hodnotí celý kulový spoj. Ryska v červeném poli „−“ znamená opotřebenou spojku, kouli, nebo obojí – kouli přeměřte měrkou či posuvným měřítkem a vyměňte opotřebený díl (výměna jen jednoho z opotřebených dílů není bezpečná). Příčinou může být i špatně uzavřený či poškozený uzávěr, typicky kvůli nedostatečnému mazání – pak doporučujeme servis. Kouli i vnitřek spojky pravidelně čistěte a mažte čistou vazelínou.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "AL-KO"
+  ],
+  [
+   "Kód výrobce",
+   "1223715"
+  ],
+  [
+   "Pro přívěsy",
+   "brzděné"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "3000 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "325 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "26,9 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Profil",
+   "trubka"
+  ],
+  [
+   "Montáž na",
+   "trubka 50 mm, 45 mm (s vložkami)"
+  ],
+  [
+   "Rozteč otvorů",
+   "50 mm (horizontálně), 40 mm (do kříže)"
+  ],
+  [
+   "Horizontální šrouby",
+   "M12"
+  ],
+  [
+   "Vertikální šrouby",
+   "M12"
+  ],
+  [
+   "Otvory pro uchycení",
+   "2× horizontálně, do kříže (1× horizontálně + 1× vertikálně)"
+  ],
+  [
+   "Materiál",
+   "litina"
+  ],
+  [
+   "Homologace",
+   "E1 55R-01 1594"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ],
+  [
+   "Utahovací moment",
+   "75 Nm"
+  ]
+ ],
+ "notes": "Na fotkách je nápis VAPP na podstavci – u spojek schváleno majitelem 7. 12."
+}
