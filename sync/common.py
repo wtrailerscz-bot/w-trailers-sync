@@ -78,6 +78,9 @@ def vapp_listing(page):
     return out, int(total.group(1)) if total else None
 
 
+HIDDEN = 'Skryto'   # stav produktu na e-shopu, který VAPP nemá skladem (ve feedu VISIBILITY hidden)
+
+
 def stock_class(avail):
     """'gt10' | 'low' (1–10 ks) | 'clearance' (posledních/doprodej) | 'out' (není skladem) | 'unknown'"""
     a = avail or ''

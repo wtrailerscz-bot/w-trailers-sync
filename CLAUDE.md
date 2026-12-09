@@ -7,7 +7,9 @@ s dodavatelem VAPP (vapp.cz). Majitel: Dzejby. Komunikace česky, stručně.
 - Na produkty z jiných feedů (Ahprofi, Alsap, vyzbroj-vystroj) se nikdy nesahá. Feedy obsahují jen produkty z VAPP.
 - V textech ani na fotkách nesmí být poznat VAPP (výjimka: výrobky VAPP – viz docs/postup-zpracovani-produktu.md bod 5).
 - Do Shoptetu se nikdy nepřihlašuj, hesla nezadávej. Vše jde přes XML feedy, které si Shoptet stahuje sám.
-- Dostupnost: VAPP skladem → „Skladem“, VAPP nemá skladem → „Na dotaz“.
+- Dostupnost: VAPP skladem → „Skladem“ (viditelný). VAPP nemá skladem → produkt se ve feedu **skryje** (VISIBILITY hidden,
+  pokyn majitele 9. 12. – „Na dotaz“ se na web nepropisovalo); po naskladnění u VAPP se sám znovu zobrazí.
+  Skryté produkty nejsou ve výpisu e-shopu, proto se vedou ve state/hidden.json.
 - Nové produkty zakládej jen ty, které má VAPP skladem **nad 10 ks** (ne doprodej / „posledních“).
 - Cena = cena VAPP s DPH. Změna nad ±20 % se neprovede sama (čeká na schválení v state/approved_prices.json).
 - Produkt, který na VAPP chybí 3 noci po sobě, se ve feedu skryje a v reportu označí ke smazání.
@@ -50,4 +52,4 @@ s dodavatelem VAPP (vapp.cz). Majitel: Dzejby. Komunikace česky, stručně.
 - sync/report.py – přehledová stránka
 - photos/wm.py – odstranění vodoznaku, photos/finish.py – finální úprava fotky (plátno, variace, stín, logo 12 %)
 - state/ – vapp_map.json (URL produktů na VAPP, ruční výjimky, změněné kódy), category_map.json (kategorie VAPP → e-shop),
-  approved_prices.json, rejected.json, history/
+  approved_prices.json, rejected.json, hidden.json (skryté – VAPP nemá skladem), history/

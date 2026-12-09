@@ -43,9 +43,11 @@ def main():
     up = sum(1 for r in price if r['new'] > r['old'])
     date = ch.get('date', '')
     d = datetime.date.fromisoformat(date).strftime('%-d. %-m. %Y') if date else ''
-    finding = f'{len(price)} změn cen, {len(av)} změn dostupnosti, {sum(1 for p in new if p.get("status") == "ready")} nových produktů'
+    nhide = sum(1 for r in av if r['new'] == 'Skryto')
+    nshow = len(av) - nhide
+    finding = f'{len(price)} změn cen, {nhide} skryto, {nshow} znovu zobrazeno, {sum(1 for p in new if p.get("status") == "ready")} nových produktů'
     figs = [(len(shop), 'produktů v Náhradních dílech'), (len(price), f'změn cen ({up}× dráž)'),
-            (len(av), 'změn dostupnosti'), (sum(1 for p in new if p.get('status') == 'ready'), 'nových produktů'),
+            (nhide, 'skryto (není skladem)'), (nshow, 'znovu zobrazeno'), (sum(1 for p in new if p.get('status') == 'ready'), 'nových produktů'),
             (len(guarded), 'cen čeká na schválení'), (len(removed), 'stažených z VAPP')]
     pilot = load('pilot.json', {'enabled': False, 'codes': []})
     if pilot.get('enabled'):
@@ -78,7 +80,7 @@ def main():
                     ['Kód', 'Produkt', 'Cena Kč', 'Změna']),
         guarded=table([[E(r['code']), E(r['name']), pr(r), pct(r)] for r in guarded], ['Kód', 'Produkt', 'Cena Kč', 'Změna']),
         avail=table([[E(r['code']), E(r['name']), f'{E(r["old"])} → <b>{E(r["new"])}</b>', E(r['vapp'])] for r in av],
-                    ['Kód', 'Produkt', 'Dostupnost', 'Stav u dodavatele']),
+                    ['Kód', 'Produkt', 'Na e-shopu', 'Stav u dodavatele']),
         removed=table([[E(r['code']), E(r['name']), 'skryto, ke smazání'] for r in removed] +
                       [[E(r['code']), E(r['name']), f'chybí {r["runs"]}. noc – zatím beze změny'] for r in missing],
                       ['Kód', 'Produkt', 'Stav']),
@@ -142,9 +144,9 @@ details summary{{cursor:pointer;font:700 20px "Inter Tight",sans-serif}}
 </style>
 <header class="band"><div class="wrap"><h1>Noc {date}: {finding}</h1><p>Automatická kontrola náhradních dílů proti dodavateli a feed pro Shoptet</p><div class="figs">{figs}</div></div></header>
 <section class="band"><div class="wrap"><h2>Nové produkty</h2><div class="grid">{cards}</div></div></section>
-<section class="band"><div class="wrap two"><div><h2>Změny cen</h2>{price}</div><div><h2>Změny dostupnosti</h2>{avail}</div></div></section>
+<section class="band"><div class="wrap two"><div><h2>Změny cen</h2>{price}</div><div><h2>Skryté a znovu zobrazené (podle skladu dodavatele)</h2>{avail}</div></div></section>
 <section class="band"><div class="wrap two"><div><h2>Čeká na tvé schválení (změna nad 20 %)</h2>{guarded}</div><div><h2>Staženo u dodavatele</h2>{removed}</div></div></section>
-<section class="band"><div class="wrap"><h2>Posledních 30 nocí</h2><div class="hist">{bars}</div><div class="legend"><span><i style="background:#00463c"></i>změny cen</span><span><i style="background:#7fb69a"></i>změny dostupnosti</span><span><i style="background:#ff6f59"></i>nové produkty</span></div></div></section>
+<section class="band"><div class="wrap"><h2>Posledních 30 nocí</h2><div class="hist">{bars}</div><div class="legend"><span><i style="background:#00463c"></i>změny cen</span><span><i style="background:#7fb69a"></i>skryto / znovu zobrazeno</span><span><i style="background:#ff6f59"></i>nové produkty</span></div></div></section>
 <section class="band"><div class="wrap"><details><summary>Nízký stav nebo doprodej u dodavatele ({nlow})</summary>{low}</details></div></section>
 '''
 

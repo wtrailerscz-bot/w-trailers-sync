@@ -8,7 +8,7 @@ Výstupy:
 Spuštění: python3 sync/check.py   (běží cca 25–30 min kvůli šetrnému tempu vůči VAPP)
 """
 import datetime, re, sys
-from common import (SHOP, SHOP_ROOT_CATEGORY, fetch, load, save, shop_listing, stock_class,
+from common import (HIDDEN, SHOP, SHOP_ROOT_CATEGORY, fetch, load, save, shop_listing, stock_class,
                     vapp_listing, vapp_product)
 
 PRICE_GUARD = 0.20          # změna ceny nad ±20 % se neprovede sama, jen se nahlásí
@@ -60,6 +60,11 @@ def main():
     cat_map = load('category_map.json', {})
 
     shop = crawl_shop()
+    # skryté produkty (VAPP je nemá skladem) ve výpisu e-shopu nejsou – doplnit je z hidden.json
+    hidden = load('hidden.json', {})
+    for c, h in hidden.items():
+        if c not in shop:
+            shop[c] = dict(h, avail=HIDDEN)
     save('shop.json', shop)
 
     codes = [c for c in sorted(shop) if c not in vmap['manual']]
@@ -121,7 +126,7 @@ def main():
         cls = stock_class(v['avail'])
         if cls in ('low', 'clearance'):
             changes['low'].append(dict(code=c, name=s['name'], vapp=v['avail']))
-        target_av = {'out': 'Na dotaz'}.get(cls, 'Skladem' if cls != 'unknown' else s['avail'])
+        target_av = {'out': HIDDEN}.get(cls, 'Skladem' if cls != 'unknown' else s['avail'])
         if target_av != s['avail']:
             changes['availability'].append(dict(code=c, name=s['name'], old=s['avail'], new=target_av, vapp=v['avail']))
         if s['price'] and v['price'] != s['price']:
@@ -131,6 +136,11 @@ def main():
     for c, a in vmap['aliases'].items():
         if c in shop:
             changes['code'].append(dict(code=c, name=shop[c]['name'], vapp_code=a))
+    # seznam skrytých produktů pro příští běh
+    target = {r['code']: r['new'] for r in changes['availability']}
+    hidden = {c: {k: shop[c][k] for k in ('name', 'url', 'price') if k in shop[c]}
+              for c in codes if target.get(c, shop[c]['avail']) == HIDDEN}
+    save('hidden.json', hidden)
     save('vapp.json', vapp)
     save('changes.json', changes)
     log('hotovo:', {k: len(v) for k, v in changes.items() if isinstance(v, list)})

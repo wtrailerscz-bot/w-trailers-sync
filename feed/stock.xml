@@ -429,7 +429,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová GMAK G17 s odrazkou</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>100398</CODE>
     <PRICE_VAT>139</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -499,7 +499,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna doplňková obrysová LED Fristom FT-038 I (12-36V) na držáku</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>100486</CODE>
     <PRICE_VAT>243</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -513,7 +513,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED GMAK G17, 12-24V, s odrazkou, QS150</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>100523</CODE>
     <PRICE_VAT>329</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -555,7 +555,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová Jokon PLR 130-WP, s odrazkou, držák, levá</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>100573</CODE>
     <PRICE_VAT>186</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -737,7 +737,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Závěr bočnic – přezka BV 70-1 (bez protikusu, bez pojistky)</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>100756</CODE>
     <PRICE_VAT>116</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -982,7 +982,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Upínací popruh s ráčnou VAPP 35 mm, délka 6 m, nosnost 2 t, dvojité háky</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>101333</CODE>
     <PRICE_VAT>231</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -1290,7 +1290,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>ALR 065-25 Nájezd hliníkový 2500/300 mm (2600 kg na pár)</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>101737</CODE>
     <PRICE_VAT>6160</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -1493,7 +1493,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Disk 5Jx13 ET30 (112x5)</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>102029</CODE>
     <PRICE_VAT>1006</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -1661,7 +1661,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolo 155/70 R13 74N Kenda Kargotrail 3G (375 kg), 4J, ET30, 100x4 M+S</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>102542</CODE>
     <PRICE_VAT>1540</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -2242,7 +2242,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED Fristom MD-013, 12-36V, s odrazkou</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>110434</CODE>
     <PRICE_VAT>155</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -2781,7 +2781,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Popruh k navijáku 45 mm/7 m (včetně háku, do 850 kg)</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>40051</CODE>
     <PRICE_VAT>341</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
@@ -3649,14 +3649,14 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Lanovod brzdový KNOTT nerez 1030/1220 mm, rychlomont. (s čočkou)</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>90327</CODE>
     <PRICE_VAT>446</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Lanovod brzdový KNOTT nerez 1430/1620 mm, rychlomont. (s čočkou)</NAME>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <CODE>90328</CODE>
     <PRICE_VAT>496</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
