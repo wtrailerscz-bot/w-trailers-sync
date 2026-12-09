@@ -370,5 +370,11 @@
  "missing": [],
  "price": [],
  "price_guarded": [],
+ "published": [
+  "100289",
+  "110658",
+  "70079",
+  "80101"
+ ],
  "removed": []
 }
