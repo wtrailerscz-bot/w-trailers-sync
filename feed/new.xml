@@ -4948,6 +4948,79 @@
     <EXTERNAL_CODE>01193170</EXTERNAL_CODE>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Pneu 4.80/4.00-8 6PR JOURNEY P811 71M (345 kg) pro kola Sportjacht</NAME>
+    <DESCRIPTION><![CDATA[<h3>Náhrada za původní pneu Mitas S 03 / S 04</h3><p>Pneumatika JOURNEY P811 v rozměru 4.80/4.00-8 je vhodnou náhradou za již nevyráběné pneumatiky Mitas S 03 a S 04, které se montovaly na řadu přívěsů <strong>Sportjacht</strong>.</p><ul><li>nosnost <strong>345 kg</strong> (index 71), rychlost do 130 km/h (M)</li><li>6PR, maximální huštění 620 kPa</li><li>bezdušové provedení (TL)</li></ul><p><strong>Pozor u dělených disků:</strong> disky Sportjacht sešroubované ze dvou polovin samy tlak neudrží, proto je s nimi nutné použít duši (prodává se samostatně).</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY id="14905">Náhradní díly &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
+      <DEFAULT_CATEGORY id="14905">Náhradní díly &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Pneu 4.80/4.00-8 6PR JOURNEY P811 71M (345 kg) pro kola Sportjacht 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102956/pneu-4-80-4-00-8-6pr-p811-71m-345kg-journey-pro-kola-sportjacht-1.jpg</IMAGE>
+      <IMAGE description="Pneu 4.80/4.00-8 6PR JOURNEY P811 71M (345 kg) pro kola Sportjacht 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102956/pneu-4-80-4-00-8-6pr-p811-71m-345kg-journey-pro-kola-sportjacht-2.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce pneumatiky</NAME><VALUE>JOURNEY</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Dezén</NAME><VALUE>P811</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměr pneumatiky</NAME><VALUE>4.80/4.00-8</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka pneu</NAME><VALUE>120 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Profilové číslo</NAME><VALUE>90</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr ráfku</NAME><VALUE>8"</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index nosnosti</NAME><VALUE>71 (345 kg)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index rychlosti</NAME><VALUE>M (130 km/h)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. povolené huštění</NAME><VALUE>620 kPa</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Sezóna</NAME><VALUE>letní</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Plátnovost</NAME><VALUE>6PR</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>bezdušová (TL)</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>102956</CODE>
+    <EAN>8594235232067</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>759</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Pneu 195 R14 C 106/104Q JOURNEY WR082, M+S</NAME>
+    <DESCRIPTION><![CDATA[<p>Celoroční zátěžová pneumatika <strong>JOURNEY WR082 195 R14 C</strong> se značením M+S je určená pro přívěsy a lehká užitková vozidla se 14" koly. Plný profil a C konstrukce zvládnou vysoké zatížení.</p><p>Index nosnosti 106 znamená <strong>950 kg</strong> na pneumatiku (104 = 900 kg při montáži do dvojmontáže), index rychlosti Q dovoluje 160 km/h. Maximální huštění 450 kPa. EU štítek: palivová účinnost D, přilnavost za mokra C, vnější hluk 70 dB (třída B).</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY id="14905">Náhradní díly &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
+      <DEFAULT_CATEGORY id="14905">Náhradní díly &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Pneu 195 R14 C 106/104Q JOURNEY WR082, M+S 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102959/pneu-195-r14-c-106-104q-900-kg-journey-wr082-m-s-1.jpg</IMAGE>
+      <IMAGE description="Pneu 195 R14 C 106/104Q JOURNEY WR082, M+S 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102959/pneu-195-r14-c-106-104q-900-kg-journey-wr082-m-s-rozmery.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce pneumatiky</NAME><VALUE>JOURNEY</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Dezén</NAME><VALUE>WR082</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměr pneumatiky</NAME><VALUE>195 R14 C</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka pneu</NAME><VALUE>195 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Profilové číslo</NAME><VALUE>plný profil</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr ráfku</NAME><VALUE>14"</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index nosnosti</NAME><VALUE>106 (950 kg)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index rychlosti</NAME><VALUE>Q (160 km/h)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. povolené huštění</NAME><VALUE>450 kPa</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Sezóna</NAME><VALUE>celoroční M+S</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Třída palivové účinnosti</NAME><VALUE>D</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Třída přilnavosti za mokra</NAME><VALUE>C</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vnější hluk odvalování</NAME><VALUE>70 dB (B)</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>102959</CODE>
+    <EAN>8594235232050</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>1764</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Držák opěrného kolečka AL-KO 48 mm se sklopnou kličkou</NAME>
     <DESCRIPTION><![CDATA[<p>Držák (klema) AL-KO pro opěrná kolečka a opěrné nohy s trubkou o průměru <strong>48 mm</strong>. Litinová základna má otvory rozmístěné tak, že držák lze přišroubovat dvěma, třemi nebo čtyřmi šrouby M10 – podle toho, kolik místa na oji je.</p><p>Sklopná (překlápěcí) klička umožní držák pevně dotáhnout i tam, kde se běžná klička neotočí. Maximální statické zatížení je <strong>300 kg</strong>. Kompatibilní s AL-KO ETI 807110, 807111, 811028 a 807068.</p>]]></DESCRIPTION>
     <MANUFACTURER>W trailers</MANUFACTURER>

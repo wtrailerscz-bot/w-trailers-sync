@@ -1,0 +1,69 @@
+{
+ "code": "102956",
+ "status": "ready",
+ "prepared": "2026-12-11",
+ "name": "Pneu 4.80/4.00-8 6PR JOURNEY P811 71M (345 kg) pro kola Sportjacht",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 759,
+ "ean": "8594235232067",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/102956/pneu-4-80-4-00-8-6pr-p811-71m-345kg-journey-pro-kola-sportjacht-1.jpg",
+  "images/102956/pneu-4-80-4-00-8-6pr-p811-71m-345kg-journey-pro-kola-sportjacht-2.jpg"
+ ],
+ "description_html": "<h3>Náhrada za původní pneu Mitas S 03 / S 04</h3><p>Pneumatika JOURNEY P811 v rozměru 4.80/4.00-8 je vhodnou náhradou za již nevyráběné pneumatiky Mitas S 03 a S 04, které se montovaly na řadu přívěsů <strong>Sportjacht</strong>.</p><ul><li>nosnost <strong>345 kg</strong> (index 71), rychlost do 130 km/h (M)</li><li>6PR, maximální huštění 620 kPa</li><li>bezdušové provedení (TL)</li></ul><p><strong>Pozor u dělených disků:</strong> disky Sportjacht sešroubované ze dvou polovin samy tlak neudrží, proto je s nimi nutné použít duši (prodává se samostatně).</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
+ "params": [
+  [
+   "Výrobce pneumatiky",
+   "JOURNEY"
+  ],
+  [
+   "Dezén",
+   "P811"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "4.80/4.00-8"
+  ],
+  [
+   "Šířka pneu",
+   "120 mm"
+  ],
+  [
+   "Profilové číslo",
+   "90"
+  ],
+  [
+   "Průměr ráfku",
+   "8\""
+  ],
+  [
+   "Index nosnosti",
+   "71 (345 kg)"
+  ],
+  [
+   "Index rychlosti",
+   "M (130 km/h)"
+  ],
+  [
+   "Max. povolené huštění",
+   "620 kPa"
+  ],
+  [
+   "Sezóna",
+   "letní"
+  ],
+  [
+   "Plátnovost",
+   "6PR"
+  ],
+  [
+   "Provedení",
+   "bezdušová (TL)"
+  ]
+ ],
+ "notes": ""
+}

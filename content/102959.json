@@ -1,0 +1,73 @@
+{
+ "code": "102959",
+ "status": "ready",
+ "prepared": "2026-12-11",
+ "name": "Pneu 195 R14 C 106/104Q JOURNEY WR082, M+S",
+ "brand": "W trailers",
+ "category_id": "14905",
+ "category_path": "Náhradní díly > Pneu, disky, kola > Pneu",
+ "price": 1764,
+ "ean": "8594235232050",
+ "manufacturer_code": "",
+ "weight_kg": "",
+ "images": [
+  "images/102959/pneu-195-r14-c-106-104q-900-kg-journey-wr082-m-s-1.jpg",
+  "images/102959/pneu-195-r14-c-106-104q-900-kg-journey-wr082-m-s-rozmery.jpg"
+ ],
+ "description_html": "<p>Celoroční zátěžová pneumatika <strong>JOURNEY WR082 195 R14 C</strong> se značením M+S je určená pro přívěsy a lehká užitková vozidla se 14\" koly. Plný profil a C konstrukce zvládnou vysoké zatížení.</p><p>Index nosnosti 106 znamená <strong>950 kg</strong> na pneumatiku (104 = 900 kg při montáži do dvojmontáže), index rychlosti Q dovoluje 160 km/h. Maximální huštění 450 kPa. EU štítek: palivová účinnost D, přilnavost za mokra C, vnější hluk 70 dB (třída B).</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
+ "params": [
+  [
+   "Výrobce pneumatiky",
+   "JOURNEY"
+  ],
+  [
+   "Dezén",
+   "WR082"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "195 R14 C"
+  ],
+  [
+   "Šířka pneu",
+   "195 mm"
+  ],
+  [
+   "Profilové číslo",
+   "plný profil"
+  ],
+  [
+   "Průměr ráfku",
+   "14\""
+  ],
+  [
+   "Index nosnosti",
+   "106 (950 kg)"
+  ],
+  [
+   "Index rychlosti",
+   "Q (160 km/h)"
+  ],
+  [
+   "Max. povolené huštění",
+   "450 kPa"
+  ],
+  [
+   "Sezóna",
+   "celoroční M+S"
+  ],
+  [
+   "Třída palivové účinnosti",
+   "D"
+  ],
+  [
+   "Třída přilnavosti za mokra",
+   "C"
+  ],
+  [
+   "Vnější hluk odvalování",
+   "70 dB (B)"
+  ]
+ ],
+ "notes": "Fotka „-rozmery“ je pohled zepředu, ne výkres. EU štítek chybí – stáhnout z EPREL (EAN 8594235232050) jako doplňkový úkol."
+}
