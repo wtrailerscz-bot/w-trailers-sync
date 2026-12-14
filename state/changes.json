@@ -1,8 +1,8 @@
 {
  "availability": [
   {
-   "code": "70197",
-   "name": "Krytka náboje AL-KO-Optima, plastová",
+   "code": "50017",
+   "name": "Kolo 5,0-10 C 79M Kenda, 3,5B, ET0, 100x4",
    "new": "Skryto",
    "old": "Skladem",
    "vapp": "Obvykle 21 dnů"
@@ -15,7 +15,7 @@
    "vapp_code": "110109"
   }
  ],
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "low": [
   {
    "code": "100034",
@@ -63,9 +63,19 @@
    "vapp": "Skladem 4 ks"
   },
   {
+   "code": "100456",
+   "name": "Svítilna doplňková obrysová LED WAS W23rf, 12-24V, závěsná, QS150",
+   "vapp": "Skladem 8 ks"
+  },
+  {
    "code": "100530",
    "name": "Svítilna Fristom FT-088 sdružená, L-BL/BR/KO/ML/RZ",
-   "vapp": "Skladem 10 ks"
+   "vapp": "Skladem 9 ks"
+  },
+  {
+   "code": "100554",
+   "name": "Svítilna přední obrysová LED WAS W97.1, 12-24V, plochá",
+   "vapp": "Skladem 7 ks"
   },
   {
    "code": "100617",
@@ -75,7 +85,7 @@
   {
    "code": "100706",
    "name": "Tažná spojka Winterhoff WW 8-B, 800 kg, 60 mm, V10",
-   "vapp": "Skladem 4 ks"
+   "vapp": "Skladem 1 ks"
   },
   {
    "code": "100807",
@@ -86,6 +96,16 @@
    "code": "100826",
    "name": "Třmen se závitem M10 Winterhoff ZBF 30-PO, vnitřní rozměr 70 × 50 mm",
    "vapp": "Skladem 6 ks"
+  },
+  {
+   "code": "100839",
+   "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Levá, 12-36V s kabelem",
+   "vapp": "Skladem 2 ks"
+  },
+  {
+   "code": "100840",
+   "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Pravá, 12-36V s kabelem",
+   "vapp": "Skladem 5 ks"
   },
   {
    "code": "100905",
@@ -100,7 +120,7 @@
   {
    "code": "100950",
    "name": "Svítilna boční obrysová LED Fristom FT-004 Z, s odrazkou, QS150",
-   "vapp": "Skladem 9 ks"
+   "vapp": "Skladem 5 ks"
   },
   {
    "code": "101153",
@@ -163,6 +183,11 @@
    "vapp": "Skladem 3 ks"
   },
   {
+   "code": "101875",
+   "name": "Svítilna boční obrysová LED WAS W189N/1341, 12-24V, plochá, neon ef.",
+   "vapp": "Skladem 1 ks"
+  },
+  {
    "code": "102577",
    "name": "Svítilna Aspöck Multiled IV sdružená, L-BL/BR/KO/ML/RZ, baj5",
    "vapp": "Skladem 9 ks"
@@ -185,7 +210,7 @@
   {
    "code": "110034",
    "name": "Opěrné kolečko AL-KO 60, 200×50 mm, 500/300 kg",
-   "vapp": "Skladem 10 ks"
+   "vapp": "Skladem 9 ks"
   },
   {
    "code": "110396",
@@ -210,12 +235,7 @@
   {
    "code": "188302",
    "name": "Držák boxu univerzální na V oj (sada pro 1 box)",
-   "vapp": "Skladem 9 bal"
-  },
-  {
-   "code": "30166",
-   "name": "Nájezd pro motocykl 2070/190 mm (300 kg) pozink",
-   "vapp": "Skladem 8 ks"
+   "vapp": "Skladem 8 bal"
   },
   {
    "code": "30352",
@@ -253,13 +273,13 @@
    "vapp": "Skladem 9 ks"
   },
   {
-   "code": "50017",
-   "name": "Kolo 5,0-10 C 79M Kenda, 3,5B, ET0, 100x4",
-   "vapp": "Skladem 6 ks"
-  },
-  {
    "code": "50031",
    "name": "Pneu 155 R13 C 91/89N Kargomax ST-6000 M+S",
+   "vapp": "Skladem 3 ks"
+  },
+  {
+   "code": "50164",
+   "name": "Disk 4,5Jx12 ET20 (112x5) Kenda",
    "vapp": "Skladem 7 ks"
   },
   {
@@ -293,26 +313,19 @@
    "vapp": "Skladem 10 ks"
   },
   {
-   "code": "90380",
-   "name": "Krytka náboje BPW pr. 50,3 mm",
-   "vapp": "Skladem 7 ks"
+   "code": "90361",
+   "name": "Ložisko kuličkové FBJ 6205-2RS (52x25/h15) pro náboj Sportjacht Z201",
+   "vapp": "Skladem 10 ks"
   }
  ],
  "missing": [],
  "price": [
   {
-   "code": "101690",
-   "name": "Pneu 4.00-8 Kenda 6PR K371 TL 71M",
-   "new": 893,
-   "old": 870,
-   "pct": 2.6
-  },
-  {
-   "code": "102727",
-   "name": "Zásuvka 7 pól 12V plast rovné boky s odpojováním mlhovky, B.O.",
-   "new": 91,
-   "old": 76,
-   "pct": 19.7
+   "code": "70136",
+   "name": "Ložisko do bubnu AL-KO 2051 EURO PLUS (72x39/h37) v setu, originál",
+   "new": 869,
+   "old": 1079,
+   "pct": -19.5
   }
  ],
  "price_guarded": [
@@ -322,11 +335,14 @@
    "new": 647,
    "old": 882,
    "pct": -26.6
+  },
+  {
+   "code": "70134",
+   "name": "Ložisko do bubnu AL-KO 2051 Compact (64x34/h37) v setu, originál",
+   "new": 732,
+   "old": 978,
+   "pct": -25.2
   }
  ],
- "removed": [],
- "published": [
-  "102956",
-  "102959"
- ]
+ "removed": []
 }
