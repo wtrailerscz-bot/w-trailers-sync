@@ -6270,6 +6270,71 @@
     <EXTERNAL_CODE>3262876201</EXTERNAL_CODE>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Držák motocyklu VAPP 2495/190 mm, pozink</NAME>
+    <DESCRIPTION><![CDATA[<p>Jednoduchý a odolný <strong>držák motocyklu</strong> pro převoz motorky na přívěsu. Tvoří ho dlouhé koryto o délce <strong>2495 mm</strong> s vnitřní šířkou 190 mm a přední opěra, do které se zapře přední kolo.</p><p>Celý držák je vyrobený z <strong>pozinkovaného plechu tloušťky 2 mm</strong>, takže snese pravidelné používání i pobyt venku. Řada otvorů v korytu usnadňuje přišroubování na ložnou plochu i nastavení opěry podle velikosti kola.</p>]]></DESCRIPTION>
+    <MANUFACTURER>VAPP</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY id="15043">Náhradní díly &gt; Držáky pro motocykly</CATEGORY>
+      <DEFAULT_CATEGORY id="15043">Náhradní díly &gt; Držáky pro motocykly</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Držák motocyklu VAPP 2495/190 mm, pozink 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/300001/drzak-motocyklu-vapp-2495-190-mm-pozink-1.jpg</IMAGE>
+      <IMAGE description="Držák motocyklu VAPP 2495/190 mm, pozink 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/300001/drzak-motocyklu-vapp-2495-190-mm-pozink-2.jpg</IMAGE>
+      <IMAGE description="Držák motocyklu VAPP 2495/190 mm, pozink 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/300001/drzak-motocyklu-vapp-2495-190-mm-pozink-3.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>VAPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Typ</NAME><VALUE>držák motocyklu s přední opěrou</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Délka</NAME><VALUE>2495 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vnitřní šířka koryta</NAME><VALUE>190 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>pozinkovaný plech 2 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Povrchová úprava</NAME><VALUE>pozink</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>300001</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>2461</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink</NAME>
+    <DESCRIPTION><![CDATA[<h3>Motorka stojí sama hned po najetí</h3><p>Držák s <strong>automatickou aretací</strong> zachytí přední kolo ve chvíli, kdy přes aretační kolébku přejedete. Motocykl pak drží ve svislé poloze bez stojanu i bez druhé osoby – v klidu dojdete pro popruhy a motorku upnete sami.</p><ul><li>délka koryta 2495 mm, vnitřní šířka 190 mm</li><li>polohu kolébky v korytu lze měnit v širokém rozsahu, takže poslouží pro malá i velká kola</li><li>v balení: koryto s přední opěrou, aretační kolébka a spojovací materiál</li><li>pozinkovaný plech o síle 2 mm, hmotnost 16,9 kg</li></ul><p>Dodává se rozložený, montáž zvládnete běžným nářadím.</p>]]></DESCRIPTION>
+    <MANUFACTURER>VAPP</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY id="15043">Náhradní díly &gt; Držáky pro motocykly</CATEGORY>
+      <DEFAULT_CATEGORY id="15043">Náhradní díly &gt; Držáky pro motocykly</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/300004/drzak-motocyklu-s-automatickym-zajistenim-vapp-2495-190-mm-pozink-1.jpg</IMAGE>
+      <IMAGE description="Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/300004/drzak-motocyklu-s-automatickym-zajistenim-vapp-2495-190-mm-pozink-2.jpg</IMAGE>
+      <IMAGE description="Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/300004/drzak-motocyklu-s-automatickym-zajistenim-vapp-2495-190-mm-pozink-3.jpg</IMAGE>
+      <IMAGE description="Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink 4">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/300004/drzak-motocyklu-s-automatickym-zajistenim-vapp-2495-190-mm-pozink-4.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>VAPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Typ</NAME><VALUE>držák motocyklu s automatickou aretací</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Délka</NAME><VALUE>2495 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vnitřní šířka koryta</NAME><VALUE>190 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>pozinkovaný plech 2 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Povrchová úprava</NAME><VALUE>pozink</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Hmotnost</NAME><VALUE>16,9 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Stav při dodání</NAME><VALUE>rozložený</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Balení</NAME><VALUE>koryto s přední opěrou, aretační kolébka, spojovací materiál</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>300004</CODE>
+    <LOGISTIC><WEIGHT>16.9</WEIGHT></LOGISTIC>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>3199</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Klín šroubovací dorazový na ložnou plochu</NAME>
     <DESCRIPTION><![CDATA[<p>Ocelový dorazový klín, který se <strong>přišroubuje na ložnou plochu</strong> a slouží jako pevná zarážka pro kola nakládaného vozidla. Jde o díl pro starší přívěsy vyrobené přibližně před rokem 2000; novější přívěsy mají místo něj rychloupínací klíny.</p><p>Základna klínu měří 306 × 172 mm, výška je 109 mm. Povrch je žárově pozinkovaný.</p>]]></DESCRIPTION>
     <MANUFACTURER>VAPP</MANUFACTURER>
@@ -6324,6 +6389,35 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21</VAT>
     <PRICE_VAT>247</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Koryto držáku motocyklu VAPP 2495/190 mm, pozink</NAME>
+    <DESCRIPTION><![CDATA[<p><strong>Náhradní koryto</strong> k držáku motocyklu – délka 2495 mm, vnitřní šířka 190 mm, pozinkovaný plech 2 mm.</p><ul><li>ve dně jsou předlisované otvory pro přišroubování na ložnou plochu přívěsu</li><li>boční stěny mají otvory pro uchycení přední opěry nebo aretační kolébky</li></ul><p>Hodí se jako náhrada poškozeného koryta nebo pro sestavení vlastního držáku.</p>]]></DESCRIPTION>
+    <MANUFACTURER>VAPP</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY id="15043">Náhradní díly &gt; Držáky pro motocykly</CATEGORY>
+      <DEFAULT_CATEGORY id="15043">Náhradní díly &gt; Držáky pro motocykly</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Koryto držáku motocyklu VAPP 2495/190 mm, pozink 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/30173/koryto-drzaku-motocyklu-vapp-2495-190-mm-pozink-3.jpg</IMAGE>
+      <IMAGE description="Koryto držáku motocyklu VAPP 2495/190 mm, pozink 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/30173/koryto-drzaku-motocyklu-vapp-2495-190-mm-pozink-1.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>VAPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Typ</NAME><VALUE>koryto držáku motocyklu</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Délka</NAME><VALUE>2495 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vnitřní šířka koryta</NAME><VALUE>190 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>pozinkovaný plech 2 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Povrchová úprava</NAME><VALUE>pozink</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>30173</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>1989</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
