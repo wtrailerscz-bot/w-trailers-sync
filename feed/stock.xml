@@ -23,10 +23,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Tažná spojka AL-KO AK 7-D, 750 kg, 50x50 mm, H10V10</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100015</CODE>
     <PRICE_VAT>323</PRICE_VAT>
@@ -55,10 +51,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff přezka litinová EXZV 10-2 se stavitelným třmenem (bez protikusu)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100037</CODE>
     <PRICE_VAT>497</PRICE_VAT>
@@ -94,10 +86,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Fristom MD-2, levá/pravá, BL/BR/KO/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100052</CODE>
     <PRICE_VAT>113</PRICE_VAT>
@@ -112,10 +100,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená PROMOT LT70, levá/pravá, BL/BR/KO/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100054</CODE>
     <PRICE_VAT>184</PRICE_VAT>
@@ -123,10 +107,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zástrčka 7pól 12 V kovová, Jokon</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100060</CODE>
     <PRICE_VAT>102</PRICE_VAT>
@@ -176,10 +156,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Lanko pojistné KNOTT 1700 mm s vidlicí</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pojistná lanka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pojistná lanka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100104</CODE>
     <PRICE_VAT>306</PRICE_VAT>
@@ -292,10 +268,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená AJ.BA FP11, levá/pravá, BL/BR/KO/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100171</CODE>
     <PRICE_VAT>129</PRICE_VAT>
@@ -310,10 +282,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Jokon 610, levá, BL/BR/KO/CO/ML, bajonet 6 pin</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100191</CODE>
     <PRICE_VAT>742</PRICE_VAT>
@@ -342,10 +310,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Jokon 2002, levá, BL/BR/KO/ML/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100199</CODE>
     <PRICE_VAT>424</PRICE_VAT>
@@ -416,10 +380,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Jokon 2002, pravá, BL/BR/KO/CO/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100236</CODE>
     <PRICE_VAT>424</PRICE_VAT>
@@ -427,10 +387,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Fristom FT-130 LED 12–36 V, levá/pravá, BL/BR/KO/CO/RZ, bajonet 5 pin</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100241</CODE>
     <PRICE_VAT>1163</PRICE_VAT>
@@ -494,10 +450,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pojistka uzávěru bočnic (karháku) na plastové šňůře</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100263</CODE>
     <PRICE_VAT>48</PRICE_VAT>
@@ -526,10 +478,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Podložka upínacího třmenu Winterhoff ZBF 20-PO, 2 otvory 12 mm, rozteč 50 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100271</CODE>
     <PRICE_VAT>22</PRICE_VAT>
@@ -544,10 +492,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>AL-KO pojistné lanko 1005 mm pro nájezdovou brzdu 2,8VB</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pojistná lanka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pojistná lanka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100289</CODE>
     <PRICE_VAT>379</PRICE_VAT>
@@ -569,10 +513,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna doplňková obrysová LED WAS W49/241L, 12–24 V, levá, 135 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100320</CODE>
     <PRICE_VAT>427</PRICE_VAT>
@@ -594,10 +534,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená LED WAS W18UD, 12–24 V, levá/pravá, BL/BR/KO</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100334</CODE>
     <PRICE_VAT>593</PRICE_VAT>
@@ -605,10 +541,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED WAS W64 s odrazkou, 12–24 V, QS150</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100343</CODE>
     <PRICE_VAT>240</PRICE_VAT>
@@ -644,10 +576,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Bužírka smršťovací WAPRO 3:1 (12/4 mm), černá, metráž</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100382</CODE>
     <PRICE_VAT>93</PRICE_VAT>
@@ -655,10 +583,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová GMAK G02</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100391</CODE>
     <PRICE_VAT>120</PRICE_VAT>
@@ -684,13 +608,6 @@
     <CODE>100397</CODE>
     <PRICE_VAT>322</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Svítilna boční obrysová GMAK G17 s odrazkou</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>100398</CODE>
-    <PRICE_VAT>139</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna Fristom FT-270 sdružená LED 12V, L-BL/BR/KO/ML, int. kontrolbox, baj5, IP68</NAME>
@@ -722,10 +639,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová LED WAS W64, 12–24 V, eliptická na držáku</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100426</CODE>
     <PRICE_VAT>212</PRICE_VAT>
@@ -740,10 +653,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená LED WAS W072UD (487), 12–24 V, levá/pravá, BL/BR/KO</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100445</CODE>
     <PRICE_VAT>564</PRICE_VAT>
@@ -778,25 +687,11 @@
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Svítilna doplňková obrysová LED Fristom FT-038 I (12-36V) na držáku</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>100486</CODE>
-    <PRICE_VAT>243</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Svítilna doplňková obrysová LED Fristom FT-038 II (12-36V) na držáku, kabel QS75</NAME>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100487</CODE>
     <PRICE_VAT>243</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Svítilna přední obrysová LED GMAK G17, 12-24V, s odrazkou, QS150</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>100523</CODE>
-    <PRICE_VAT>329</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna Fristom FT-088 sdružená, L-BL/BR/KO/ML/RZ</NAME>
@@ -814,10 +709,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Fristom MD-16, levá/pravá, BL/BR/KO/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100549</CODE>
     <PRICE_VAT>283</PRICE_VAT>
@@ -825,10 +716,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Fristom MD-16, levá/pravá, BL/BR/KO</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100550</CODE>
     <PRICE_VAT>283</PRICE_VAT>
@@ -836,10 +723,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená LED Fristom FT-121, 12–36 V, levá/pravá, BL/BR/KO, bajonet 5 pin</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100552</CODE>
     <PRICE_VAT>647</PRICE_VAT>
@@ -847,10 +730,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová LED WAS W97.1, 12–24 V, plochá</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100553</CODE>
     <PRICE_VAT>138</PRICE_VAT>
@@ -865,10 +744,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna zadní obrysová LED WAS W97.1, 12–24 V, plochá</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Zadní obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Zadní obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>hidden</VISIBILITY>
     <CODE>100558</CODE>
     <PRICE_VAT>138</PRICE_VAT>
@@ -883,10 +758,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová Jokon PL 115</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100570</CODE>
     <PRICE_VAT>108</PRICE_VAT>
@@ -900,13 +771,6 @@
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Svítilna přední obrysová Jokon PLR 130-WP, s odrazkou, držák, levá</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>100573</CODE>
-    <PRICE_VAT>186</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Svítilna přední obrysová Jokon PLR 272, s odrazkou</NAME>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100574</CODE>
@@ -915,10 +779,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna doplňková obrysová Jokon SPL 115</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100577</CODE>
     <PRICE_VAT>188</PRICE_VAT>
@@ -926,10 +786,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zásuvka 15pól 24 V, Tesat</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100580</CODE>
     <PRICE_VAT>852</PRICE_VAT>
@@ -951,10 +807,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Prodlužovací spirálový kabel 3,2 m, zástrčka + zásuvka 7pól 12 V</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100608</CODE>
     <PRICE_VAT>680</PRICE_VAT>
@@ -990,10 +842,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Fristom FT-088, pravá, BL/BR/KO/ML/RZ, bajonet 5 pin</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100623</CODE>
     <PRICE_VAT>404</PRICE_VAT>
@@ -1015,10 +863,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zástrčka 7pól 12 V kovová, BEO</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100629</CODE>
     <PRICE_VAT>113</PRICE_VAT>
@@ -1033,10 +877,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zásuvka 7pól 12 V kovová, zadní vývod, B.O.</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100631</CODE>
     <PRICE_VAT>115</PRICE_VAT>
@@ -1051,10 +891,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zásuvka 7pól 12 V plastová kulatá, B.O.</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100635</CODE>
     <PRICE_VAT>76</PRICE_VAT>
@@ -1062,10 +898,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová LED WAS W44 (217Z), 12–24 V, s odrazkou, na držáku</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100676</CODE>
     <PRICE_VAT>171</PRICE_VAT>
@@ -1087,10 +919,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Tažná spojka AL-KO AK 7-C, 750 kg, 70 mm, V12</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100702</CODE>
     <PRICE_VAT>586</PRICE_VAT>
@@ -1133,10 +961,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff pant bočnic BSCH 30-1, nerozebíratelný</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100711</CODE>
     <PRICE_VAT>145</PRICE_VAT>
@@ -1144,10 +968,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová GMAK G05/2</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100715</CODE>
     <PRICE_VAT>127</PRICE_VAT>
@@ -1155,10 +975,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Tažná spojka Winterhoff WW 30-D2, 3000 kg, 45 mm, H12V12</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro bržděné přívěsy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro bržděné přívěsy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100716</CODE>
     <PRICE_VAT>1573</PRICE_VAT>
@@ -1180,10 +996,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff protikus závěru bočnic BVG 20-B, vyhnutý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100729</CODE>
     <PRICE_VAT>48</PRICE_VAT>
@@ -1191,10 +1003,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff protikus závěru bočnic BVG 60-A, malý rovný</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100730</CODE>
     <PRICE_VAT>29</PRICE_VAT>
@@ -1202,10 +1010,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff čep pantu BSCHG/10/B s pružinovou pojistkou v držáku</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100732</CODE>
     <PRICE_VAT>109</PRICE_VAT>
@@ -1213,10 +1017,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff pant bočnic BSCH 10-220 mm – horní díl</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100736</CODE>
     <PRICE_VAT>150</PRICE_VAT>
@@ -1224,10 +1024,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff pant bočnic BSCH 10-270 mm – horní díl</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100737</CODE>
     <PRICE_VAT>171</PRICE_VAT>
@@ -1263,10 +1059,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff čep pantu BSCHG/10/B s pružinovou pojistkou</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100743</CODE>
     <PRICE_VAT>99</PRICE_VAT>
@@ -1274,10 +1066,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff držák čepu pantu BSCHG/10/B</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100748</CODE>
     <PRICE_VAT>28</PRICE_VAT>
@@ -1292,10 +1080,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff pant BSCHG 50-8-A – čep s plochým úchytem</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100751</CODE>
     <PRICE_VAT>42</PRICE_VAT>
@@ -1303,10 +1087,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff pant BSCH 50-8-1 – pouzdro s plochým úchytem</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100752</CODE>
     <PRICE_VAT>38</PRICE_VAT>
@@ -1314,10 +1094,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Uzávěr bočnic – přezka se závlačkou</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100753</CODE>
     <PRICE_VAT>185</PRICE_VAT>
@@ -1325,21 +1101,10 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Protikus k uzávěru bočnic, rovný, 58 × 25 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100754</CODE>
     <PRICE_VAT>28</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Závěr bočnic – přezka BV 70-1 (bez protikusu, bez pojistky)</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>100756</CODE>
-    <PRICE_VAT>116</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Závěr bočnic – protikus BVG 70-A</NAME>
@@ -1350,10 +1115,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff pant bočnic BSCH 10-17-170 mm – horní díl</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100760</CODE>
     <PRICE_VAT>134</PRICE_VAT>
@@ -1361,10 +1122,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff pant bočnic BSCH 30-3, nerozebíratelný</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100761</CODE>
     <PRICE_VAT>150</PRICE_VAT>
@@ -1379,10 +1136,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED WAS W64, 12–24 V, eliptická, na držáku, QS150</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100770</CODE>
     <PRICE_VAT>247</PRICE_VAT>
@@ -1425,10 +1178,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Aspöck Multipoint III, levá, BL/BR/KO/ML/RZ, bajonet 5 pin</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100831</CODE>
     <PRICE_VAT>603</PRICE_VAT>
@@ -1457,10 +1206,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Propojovací kabel 0,5 m s konektorem QS150 (Snap-In), Tesat</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100842</CODE>
     <PRICE_VAT>80</PRICE_VAT>
@@ -1468,10 +1213,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Winterhoff pant bočnic BSCH 10-12-90 mm – horní díl</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100852</CODE>
     <PRICE_VAT>48</PRICE_VAT>
@@ -1479,10 +1220,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Přezka litinová Sindby se stavitelným třmenem, jemný závit (bez protikusu)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100854</CODE>
     <PRICE_VAT>620</PRICE_VAT>
@@ -1504,10 +1241,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Protikus uzávěru bočnic EXZV 10-1, háček na základové desce</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100877</CODE>
     <PRICE_VAT>177</PRICE_VAT>
@@ -1529,10 +1262,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna doplňková obrysová LED WAS 296BC, 12–24 V, L/P, 78 mm, QS150</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100920</CODE>
     <PRICE_VAT>348</PRICE_VAT>
@@ -1540,10 +1269,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zásuvka 7pól 12 V plastová s podložkou, boční vývod pravý, Dunaj</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100925</CODE>
     <PRICE_VAT>296</PRICE_VAT>
@@ -1558,10 +1283,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>AL-KO UK 46 klín zakládací, pozink</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Klíny a držáky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Klíny a držáky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100932</CODE>
     <PRICE_VAT>502</PRICE_VAT>
@@ -1576,10 +1297,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>KNOTT přezka bočnic bez protikusu, plochý třmen se šestihranem</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100941</CODE>
     <PRICE_VAT>167</PRICE_VAT>
@@ -1601,10 +1318,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pant bočnic KNOTT ZW-01.320 – horní díl, 324 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100951</CODE>
     <PRICE_VAT>236</PRICE_VAT>
@@ -1619,10 +1332,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Spirálový kabel 7žilový 3,2 m</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100959</CODE>
     <PRICE_VAT>552</PRICE_VAT>
@@ -1630,10 +1339,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Čep pantu Winterhoff BSCHG 10-14-E k navaření</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100964</CODE>
     <PRICE_VAT>57</PRICE_VAT>
@@ -1641,10 +1346,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Spirálový kabel 8žilový 3,2 m</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>100995</CODE>
     <PRICE_VAT>609</PRICE_VAT>
@@ -1652,10 +1353,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>KNOTT protikus závěru bočnic 39 × 28 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101013</CODE>
     <PRICE_VAT>69</PRICE_VAT>
@@ -1663,10 +1360,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna doplňková obrysová LED Fristom FT-009 C, 12–36 V, 133 mm, QS150</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101086</CODE>
     <PRICE_VAT>290</PRICE_VAT>
@@ -1674,10 +1367,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Propojovací kabel 0,5 m s konektorem QS75 (Snap-In), Fristom</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101142</CODE>
     <PRICE_VAT>71</PRICE_VAT>
@@ -1734,10 +1423,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová LED WAS W198, 12–24 V, eliptická, neon efekt, na držáku</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101166</CODE>
     <PRICE_VAT>214</PRICE_VAT>
@@ -1745,10 +1430,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Opěrné kolečko AL-KO Premium 230 × 80, 300/180 kg, s ukazatelem zatížení</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Kolečka do klemy, průměr 48 mm</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Kolečka do klemy, průměr 48 mm</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101191</CODE>
     <PRICE_VAT>3669</PRICE_VAT>
@@ -1777,10 +1458,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Fristom FT-222 LED 12 V, levá/pravá, BL/BR/KO</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101246</CODE>
     <PRICE_VAT>449</PRICE_VAT>
@@ -1788,10 +1465,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Tažná spojka Winterhoff WW 30-D3, 3000 kg, 50 mm, šrouby M12/M12</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro bržděné přívěsy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro bržděné přívěsy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101250</CODE>
     <PRICE_VAT>1574</PRICE_VAT>
@@ -1806,10 +1479,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pant bočnic 180 mm, otvor 10,5 mm, pozink</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101258</CODE>
     <PRICE_VAT>90</PRICE_VAT>
@@ -1824,10 +1493,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Třmen s okem RT, nosnost 1500 kg</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101291</CODE>
     <PRICE_VAT>120</PRICE_VAT>
@@ -1853,13 +1518,6 @@
     <CODE>101332</CODE>
     <PRICE_VAT>189</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Upínací popruh s ráčnou VAPP 35 mm, délka 6 m, nosnost 2 t, dvojité háky</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>101333</CODE>
-    <PRICE_VAT>231</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Upínací popruh s ráčnou VAPP 50 mm, délka 4 m, nosnost 5 t, dvojité háky</NAME>
@@ -1891,10 +1549,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pouzdro pantu bočnic TIRex, nerez</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101350</CODE>
     <PRICE_VAT>131</PRICE_VAT>
@@ -1902,10 +1556,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Čep pantu bočnic TIRex, nerez</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101351</CODE>
     <PRICE_VAT>156</PRICE_VAT>
@@ -1983,10 +1633,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Aspöck Multipoint V, levá, BL/BR/KO/ML/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101500</CODE>
     <PRICE_VAT>540</PRICE_VAT>
@@ -2022,10 +1668,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Aspöck Multipoint V, pravá, BL/BR/KO/CO/ML/RZ, bajonet 8 pin</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101550</CODE>
     <PRICE_VAT>534</PRICE_VAT>
@@ -2138,10 +1780,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Fristom FT-222 T LED 12 V, levá/pravá, BL/BR/KO/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101659</CODE>
     <PRICE_VAT>461</PRICE_VAT>
@@ -2149,10 +1787,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna doplňková obrysová LED Jokon SPL 2025, 9–32 V, 176 mm, pravá</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101668</CODE>
     <PRICE_VAT>575</PRICE_VAT>
@@ -2209,10 +1843,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový ALR 050-30, 3000/300 mm (1100 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101728</CODE>
     <PRICE_VAT>6737</PRICE_VAT>
@@ -2220,10 +1850,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník plast 15"/240 mm Autoflex černý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101729</CODE>
     <PRICE_VAT>963</PRICE_VAT>
@@ -2249,13 +1875,6 @@
     <CODE>101736</CODE>
     <PRICE_VAT>7040</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>ALR 065-25 Nájezd hliníkový 2500/300 mm (2600 kg na pár)</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>101737</CODE>
-    <PRICE_VAT>6160</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>ALR 065-30 Nájezd hliníkový 3000/300 mm (1900 kg na pár)</NAME>
@@ -2287,10 +1906,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový ALR 075-20, 2000/300 mm (4450 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101744</CODE>
     <PRICE_VAT>5197</PRICE_VAT>
@@ -2305,10 +1920,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový ALR 087-24, 2400/350 mm (3380 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101748</CODE>
     <PRICE_VAT>7161</PRICE_VAT>
@@ -2316,10 +1927,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový ALR 100-25, 2500/350 mm (2950 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101749</CODE>
     <PRICE_VAT>6820</PRICE_VAT>
@@ -2376,10 +1983,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED Lucidity 26251, QS150</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101787</CODE>
     <PRICE_VAT>154</PRICE_VAT>
@@ -2401,10 +2004,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Aspöck Multipoint IV, pravá, BL/BR/KO/CO/RZ, bajonet 5 pin</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101814</CODE>
     <PRICE_VAT>486</PRICE_VAT>
@@ -2454,10 +2053,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Disk 6Jx15 H2 ET30 112x5 (2. jakost)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101856</CODE>
     <PRICE_VAT>1263</PRICE_VAT>
@@ -2493,10 +2088,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Karox SP50L klip prodloužený na upínací popruh 50 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101887</CODE>
     <PRICE_VAT>65</PRICE_VAT>
@@ -2504,10 +2095,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová LED WAS W199, 12–24 V, na držáku, neon efekt</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101888</CODE>
     <PRICE_VAT>224</PRICE_VAT>
@@ -2515,10 +2102,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Karox SP50 klip na upínací popruh 50 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101890</CODE>
     <PRICE_VAT>54</PRICE_VAT>
@@ -2540,10 +2123,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Karox SP35 klip na upínací popruh 35 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101902</CODE>
     <PRICE_VAT>41</PRICE_VAT>
@@ -2551,10 +2130,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová Aspöck Flexipoint I, s odrazkou, na držáku</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101907</CODE>
     <PRICE_VAT>177</PRICE_VAT>
@@ -2562,10 +2137,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kryt na plechové disky STEMA, rozteč 100x4</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101947</CODE>
     <PRICE_VAT>303</PRICE_VAT>
@@ -2580,10 +2151,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED Jokon PLR 230, 12 V, s odrazkou, na držáku</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101963</CODE>
     <PRICE_VAT>247</PRICE_VAT>
@@ -2598,10 +2165,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kryt na plechové disky STEMA, rozteč 112x5</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101967</CODE>
     <PRICE_VAT>303</PRICE_VAT>
@@ -2609,10 +2172,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd skládací hliníkový MRP-01, 2130/230 mm (680 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101980</CODE>
     <PRICE_VAT>2490</PRICE_VAT>
@@ -2620,10 +2179,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd skládací hliníkový MRP-03, 2130/230 mm (680 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101981</CODE>
     <PRICE_VAT>2490</PRICE_VAT>
@@ -2631,10 +2186,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Alu disk 5,5Jx14 H2 ET30 112x5 Black Diamond</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>101990</CODE>
     <PRICE_VAT>3491</PRICE_VAT>
@@ -2642,10 +2193,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Karox SP25 klip na upínací popruh 25 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102001</CODE>
     <PRICE_VAT>19</PRICE_VAT>
@@ -2653,21 +2200,10 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolový šroub M12x1,5x28, kulová dosedací plocha, 10.9, pro alu disky</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102026</CODE>
     <PRICE_VAT>64</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Disk 5Jx13 ET30 (112x5)</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>102029</CODE>
-    <PRICE_VAT>1006</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolečko opěrné DTR prům. 48, 150 kg</NAME>
@@ -2692,10 +2228,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolečko opěrné automat DTR 60, 200x60, 500 kg</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrná kolečka s přírubou</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrná kolečka s přírubou</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102037</CODE>
     <PRICE_VAT>1906</PRICE_VAT>
@@ -2724,10 +2256,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový NH-415, rovný 1500 mm (400 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102070</CODE>
     <PRICE_VAT>1269</PRICE_VAT>
@@ -2735,10 +2263,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový NH-420, rovný 2000 mm (400 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102072</CODE>
     <PRICE_VAT>1641</PRICE_VAT>
@@ -2746,10 +2270,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový NHP-420, prohnutý 2000 mm (400 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102073</CODE>
     <PRICE_VAT>1632</PRICE_VAT>
@@ -2757,10 +2277,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový NH-1020, rovný 2000 mm (1000 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102074</CODE>
     <PRICE_VAT>3134</PRICE_VAT>
@@ -2768,10 +2284,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový NHP-1020, prohnutý 2000 mm (1000 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102075</CODE>
     <PRICE_VAT>2963</PRICE_VAT>
@@ -2779,10 +2291,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezd hliníkový NH-1025, rovný 2500 mm (1000 kg na pár)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102076</CODE>
     <PRICE_VAT>3544</PRICE_VAT>
@@ -2790,10 +2298,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Bužírka smršťovací WAPRO 3:1 (19,1/6 mm), černá, metráž</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102089</CODE>
     <PRICE_VAT>163</PRICE_VAT>
@@ -2801,10 +2305,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Řetízek s karabinou k přezce BV 40-1</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102092</CODE>
     <PRICE_VAT>30</PRICE_VAT>
@@ -2819,10 +2319,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Tažná spojka KNOTT K 7,5-H, 750 kg, 50 × 50 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102134</CODE>
     <PRICE_VAT>386</PRICE_VAT>
@@ -2872,10 +2368,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>SPP protikus závěru bočnic Z-11</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102151</CODE>
     <PRICE_VAT>24</PRICE_VAT>
@@ -2890,10 +2382,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Čep pantu SPP UZ-02A s pružinou v držáku</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102161</CODE>
     <PRICE_VAT>116</PRICE_VAT>
@@ -2901,10 +2389,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pant bočnic SPP ZW-07.98A, pozink</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102162</CODE>
     <PRICE_VAT>133</PRICE_VAT>
@@ -2912,10 +2396,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Čep pantu SPP SW-02 KPL s pružinovou pojistkou, ø 12 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102163</CODE>
     <PRICE_VAT>85</PRICE_VAT>
@@ -2937,10 +2417,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Ložisko kuželíkové FBJ 30206 (62 × 30 × 17,25 mm)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Díly pro nápravy &gt; Ložiska</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Díly pro nápravy &gt; Ložiska</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102189</CODE>
     <PRICE_VAT>195</PRICE_VAT>
@@ -2955,10 +2431,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna sdružená Aspöck Midipoint II, levá/pravá, BL/BR/KO/ML/RZ</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102191</CODE>
     <PRICE_VAT>443</PRICE_VAT>
@@ -2980,10 +2452,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zásuvka 13pólová 12 V kovová, Karox ZKS-1312</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102210</CODE>
     <PRICE_VAT>180</PRICE_VAT>
@@ -3012,10 +2480,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová Aspöck Flexipoint I, s odrazkou</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102239</CODE>
     <PRICE_VAT>92</PRICE_VAT>
@@ -3030,28 +2494,13 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolo 185 R14C 104/102N Kenda MasterTrail 3G M+S, disk 5,5Jx14 ET30 112x5</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Kola</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Kola</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>hidden</VISIBILITY>
     <CODE>102258</CODE>
     <PRICE_VAT>2695</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Kolo 155/70 R13 74N Kenda Kargotrail 3G (375 kg), 4J, ET30, 100x4 M+S</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>102542</CODE>
-    <PRICE_VAT>1540</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Uzávěr bočnic KLEVER C 350 mm s lemem, pravý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102561</CODE>
     <PRICE_VAT>669</PRICE_VAT>
@@ -3059,10 +2508,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Uzávěr bočnic KLEVER C 350 mm s lemem, levý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102565</CODE>
     <PRICE_VAT>669</PRICE_VAT>
@@ -3168,10 +2613,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník plast 13"/180 mm Autoflex černý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 13"</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 13"</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102651</CODE>
     <PRICE_VAT>373</PRICE_VAT>
@@ -3179,10 +2620,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Podložka pod třmen s okem, 2 otvory Ø 6,5 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102657</CODE>
     <PRICE_VAT>36</PRICE_VAT>
@@ -3190,10 +2627,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Nájezdová rampa Karox NR-1030, 3000 × 970 mm (1000 kg)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102685</CODE>
     <PRICE_VAT>19398</PRICE_VAT>
@@ -3271,10 +2704,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Disk 6,00Ix10 H2 ET-4, 5×112, Kenda</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102751</CODE>
     <PRICE_VAT>1198</PRICE_VAT>
@@ -3289,10 +2718,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pneu 195 R14 C 108/106N Security TR603, M+S</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102761</CODE>
     <PRICE_VAT>2505</PRICE_VAT>
@@ -3300,10 +2725,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolečko opěrné automat AK60-500, trubka 60 mm, 500 kg, 200x60</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrná kolečka s přírubou</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrná kolečka s přírubou</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102762</CODE>
     <PRICE_VAT>1552</PRICE_VAT>
@@ -3311,10 +2732,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pneu 165 R13 C 96/94N Security TR603, M+S</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102817</CODE>
     <PRICE_VAT>2097</PRICE_VAT>
@@ -3322,10 +2739,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Ochranná ohebná trubka (krkavice) na kabely, 16,6/21,2 mm, černá, metráž</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Zásuvky a zástrčky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102919</CODE>
     <PRICE_VAT>139</PRICE_VAT>
@@ -3333,10 +2746,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pneu 4.80/4.00-8 6PR JOURNEY P811 71M (345 kg) pro kola Sportjacht</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102956</CODE>
     <PRICE_VAT>759</PRICE_VAT>
@@ -3344,10 +2753,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pneu 195 R14 C 106/104Q JOURNEY WR082, M+S</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>102959</CODE>
     <PRICE_VAT>1764</PRICE_VAT>
@@ -3376,10 +2781,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Držák opěrného kolečka AL-KO 48 mm se sklopnou kličkou</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Držáky a klemy &gt; Držáky průměr 48mm</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Držáky a klemy &gt; Držáky průměr 48mm</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110016</CODE>
     <PRICE_VAT>659</PRICE_VAT>
@@ -3387,10 +2788,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Držák opěrného kolečka AL-KO 60 mm se sklopnou kličkou</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Držáky a klemy &gt; Držáky průměr 60mm</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Držáky a klemy &gt; Držáky průměr 60mm</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110017</CODE>
     <PRICE_VAT>721</PRICE_VAT>
@@ -3440,10 +2837,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kotevní miska TT1500 zápustná, 145 × 100 mm, 800 daN</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110053</CODE>
     <PRICE_VAT>173</PRICE_VAT>
@@ -3500,10 +2893,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kotevní miska kulatá Ø 97 mm nezápustná, 250 daN</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110068</CODE>
     <PRICE_VAT>165</PRICE_VAT>
@@ -3511,10 +2900,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zajišťovací gumotah nájezdů 36 cm, Ø 8 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110074</CODE>
     <PRICE_VAT>123</PRICE_VAT>
@@ -3522,10 +2907,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Šroub M10×47 s plastovou růžicí</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110081</CODE>
     <PRICE_VAT>79</PRICE_VAT>
@@ -3533,10 +2914,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolečko opěrné automat AL-KO 60, 230x80, 500/300 kg</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrná kolečka s přírubou</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrná kolečka s přírubou</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110084</CODE>
     <PRICE_VAT>3388</PRICE_VAT>
@@ -3558,10 +2935,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník plast 13"/200 mm černý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 13"</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 13"</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110123</CODE>
     <PRICE_VAT>472</PRICE_VAT>
@@ -3590,10 +2963,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Držák gumový k zajištění nájezdu Agados Adam</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110133</CODE>
     <PRICE_VAT>62</PRICE_VAT>
@@ -3601,10 +2970,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Destička pantu bočnic TIRex, pozink, 1 ks</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110134</CODE>
     <PRICE_VAT>19</PRICE_VAT>
@@ -3633,10 +2998,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník plast 14"/215 mm Autoflex černý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110195</CODE>
     <PRICE_VAT>394</PRICE_VAT>
@@ -3644,10 +3005,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník tandemový plast š240/v400/d1560 mm Autoflex černý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110196</CODE>
     <PRICE_VAT>1127</PRICE_VAT>
@@ -3739,10 +3096,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník plast 14"/220 mm AL-KO Compact černý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110275</CODE>
     <PRICE_VAT>339</PRICE_VAT>
@@ -3792,10 +3145,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník tandemový plast š220/v350/d1500 mm DOMAR černý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110333</CODE>
     <PRICE_VAT>766</PRICE_VAT>
@@ -3803,10 +3152,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník tandemový plast š240/v350/d1500 mm DOMAR černý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110334</CODE>
     <PRICE_VAT>835</PRICE_VAT>
@@ -3828,10 +3173,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Zajišťovací gumotah nájezdů 46 cm, Ø 8 mm</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110338</CODE>
     <PRICE_VAT>126</PRICE_VAT>
@@ -3839,10 +3180,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník plast 14"/220 mm AL-KO černý (pro zástěrku BKS EA 220)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110344</CODE>
     <PRICE_VAT>463</PRICE_VAT>
@@ -3850,10 +3187,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník plast 15"/240 mm AL-KO černý (pro zástěrku BKS EA 240)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Blatníky &gt; Blatníky 14" a více</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110345</CODE>
     <PRICE_VAT>512</PRICE_VAT>
@@ -3868,10 +3201,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Klín zakládací plastový Karox, 800 kg</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Klíny a držáky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Klíny a držáky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110365</CODE>
     <PRICE_VAT>91</PRICE_VAT>
@@ -3893,10 +3222,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Opěrná noha výklopná Winterhoff ADS 460V</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrné nohy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrné nohy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110370</CODE>
     <PRICE_VAT>1231</PRICE_VAT>
@@ -3932,10 +3257,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Třmen s okem KNOTT, 250 daN</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110409</CODE>
     <PRICE_VAT>65</PRICE_VAT>
@@ -3971,10 +3292,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Uzávěr bočnic EUROCLIP 350 mm s lemem, levý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110424</CODE>
     <PRICE_VAT>801</PRICE_VAT>
@@ -3982,10 +3299,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Uzávěr bočnic EUROCLIP 350 mm s lemem, pravý</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110425</CODE>
     <PRICE_VAT>801</PRICE_VAT>
@@ -4007,21 +3320,10 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Šroub M10×67 s plastovou růžicí k uchycení nájezdu</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Ocelové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Ocelové nájezdy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110428</CODE>
     <PRICE_VAT>79</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Svítilna přední obrysová LED Fristom MD-013, 12-36V, s odrazkou</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>110434</CODE>
-    <PRICE_VAT>155</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Blatník plast 13''/190 mm AL-KO černý</NAME>
@@ -4032,10 +3334,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Třmen s okem KNOTT 250 daN – sada s podložkou a šrouby M6</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací oka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110441</CODE>
     <PRICE_VAT>85</PRICE_VAT>
@@ -4043,10 +3341,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Pouzdro pantu bočnic TIR BSCHG 40, litina</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110493</CODE>
     <PRICE_VAT>93</PRICE_VAT>
@@ -4075,10 +3369,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolečko opěrné Winterhoff ST 48-200 V (plastový disk), 150 kg</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Kolečka do klemy, průměr 48 mm</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Kolečka do klemy, průměr 48 mm</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110542</CODE>
     <PRICE_VAT>702</PRICE_VAT>
@@ -4114,10 +3404,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>AL-KO opěrné kolečko 48 mm drážkované s pojistkou, 200×50, 300/180 kg</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Kolečka do klemy, průměr 48 mm</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Kolečka do klemy, průměr 48 mm</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110658</CODE>
     <PRICE_VAT>2068</PRICE_VAT>
@@ -4139,10 +3425,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Destička pantu bočnic TIR BSCHG 40</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110731</CODE>
     <PRICE_VAT>28</PRICE_VAT>
@@ -4150,10 +3432,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Čep pantu bočnic TIR BSCHG 40, litina</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>110858</CODE>
     <PRICE_VAT>105</PRICE_VAT>
@@ -4210,10 +3488,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Upínací souprava 35 mm / 6 m (0,3 + 5,7 m), 2 t, dvojité háky</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>130102</CODE>
     <PRICE_VAT>411</PRICE_VAT>
@@ -4228,10 +3502,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Upínací souprava 50 mm / 10 m, 5 t, dvojité háky, ERGO ráčna</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Zabezpečení nákladu &gt; Upínací systémy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>130114</CODE>
     <PRICE_VAT>580</PRICE_VAT>
@@ -4253,10 +3523,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Šroub kolový M12×1,5×24, kulový, 8.8</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>150158</CODE>
     <PRICE_VAT>35</PRICE_VAT>
@@ -4264,10 +3530,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Šroub kolový M12×1,5×24, kuželový, 8.8</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>150159</CODE>
     <PRICE_VAT>35</PRICE_VAT>
@@ -4296,10 +3558,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED Fristom FT-076, 12–36 V, kabel QS75</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>160700</CODE>
     <PRICE_VAT>139</PRICE_VAT>
@@ -4307,10 +3565,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna boční obrysová LED Fristom FT-076, 12–36 V, kabel QS75</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>160701</CODE>
     <PRICE_VAT>139</PRICE_VAT>
@@ -4395,10 +3649,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED Lucidity BONE 26279, 12–24 V, s odrazkou, QS150</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>262792</CODE>
     <PRICE_VAT>332</PRICE_VAT>
@@ -4406,10 +3656,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová LED Lucidity 26287C, 12 V, na držáku, QS150</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>262870</CODE>
     <PRICE_VAT>204</PRICE_VAT>
@@ -4473,10 +3719,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Držák motocyklu VAPP 2495/190 mm, pozink</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Držáky pro motocykly</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Držáky pro motocykly</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>300001</CODE>
     <PRICE_VAT>2461</PRICE_VAT>
@@ -4498,10 +3740,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Držáky pro motocykly</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Držáky pro motocykly</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>300004</CODE>
     <PRICE_VAT>3199</PRICE_VAT>
@@ -4774,13 +4012,6 @@
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Popruh k navijáku 45 mm/7 m (včetně háku, do 850 kg)</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>40051</CODE>
-    <PRICE_VAT>341</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Pneu 195/50 R13 C 104N Kenda MasterTrail 3G, M+S</NAME>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>40055</CODE>
@@ -4793,13 +4024,6 @@
     <CODE>500019</CODE>
     <PRICE_VAT>811</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Kolo 5,0-10 C 79M Kenda, 3,5B, ET0, 100x4</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>50017</CODE>
-    <PRICE_VAT>1869</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Kolo 4,5-10 76M Kenda, 3,5B, ET0, 100x4</NAME>
@@ -5027,10 +4251,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Disk 6Jx13 ET30 5×112, nosnost 950 kg</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>hidden</VISIBILITY>
     <CODE>600050</CODE>
     <PRICE_VAT>941</PRICE_VAT>
@@ -5045,10 +4265,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Seřizovací kroužek pro tlumič s pružinou, náprava Sportjacht</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Díly pro nápravy &gt; Tlumiče pro nápravy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Díly pro nápravy &gt; Tlumiče pro nápravy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>600425</CODE>
     <PRICE_VAT>44</PRICE_VAT>
@@ -5385,10 +4601,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Držák boxu BLACKIT na jeklovou oj (sada pro 1 box)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Boxy a držáky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Boxy a držáky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>70193</CODE>
     <PRICE_VAT>569</PRICE_VAT>
@@ -5403,21 +4615,10 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Držák boxu BLACKIT horizontální 273 mm (sada pro 1 box)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Boxy a držáky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Boxy a držáky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>70195</CODE>
     <PRICE_VAT>964</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Krytka náboje AL-KO-Optima, plastová</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>70197</CODE>
-    <PRICE_VAT>146</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Tažná spojka Winterhoff WW 220 R-A, 2200 kg, 45 mm, H12V12</NAME>
@@ -5582,10 +4783,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Svítilna přední obrysová AJ.BA FA09</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>809010</CODE>
     <PRICE_VAT>127</PRICE_VAT>
@@ -5677,10 +4874,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Lanko pojistné KNOTT 1055 mm s kroužkem</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pojistná lanka</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pojistná lanka</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>90027</CODE>
     <PRICE_VAT>197</PRICE_VAT>
@@ -6017,10 +5210,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Matice kolová kulová BPW M12×1,5 R12, klíč 17</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Disky</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>90267</CODE>
     <PRICE_VAT>80</PRICE_VAT>
@@ -6028,10 +5217,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Lanovod brzdový KNOTT 1100/1400 mm, závit M8 (kompatibilní s BPW)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Díly pro nápravy &gt; Lanovody</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Díly pro nápravy &gt; Lanovody</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>90268</CODE>
     <PRICE_VAT>672</PRICE_VAT>
@@ -6066,20 +5251,6 @@
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Lanovod brzdový KNOTT nerez 1030/1220 mm, rychlomont. (s čočkou)</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>90327</CODE>
-    <PRICE_VAT>446</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Lanovod brzdový KNOTT nerez 1430/1620 mm, rychlomont. (s čočkou)</NAME>
-    <VISIBILITY>hidden</VISIBILITY>
-    <CODE>90328</CODE>
-    <PRICE_VAT>496</PRICE_VAT>
-    <AVAILABILITY_IN_STOCK>Na dotaz</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Lanovod brzdový KNOTT nerez 1530/1720 mm, rychlomont. (s čočkou)</NAME>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>90333</CODE>
@@ -6088,10 +5259,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Lanovod brzdový KNOTT nerez 1630/1820 mm, rychlomontážní (s čočkou)</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Díly pro nápravy &gt; Lanovody</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Díly pro nápravy &gt; Lanovody</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>90334</CODE>
     <PRICE_VAT>536</PRICE_VAT>
@@ -6183,10 +5350,6 @@
   </SHOPITEM>
   <SHOPITEM>
     <NAME>Opěrná noha trubková Karox TL 48/700</NAME>
-    <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrné nohy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Opěrná kolečka, nohy a držáky &gt; Opěrné nohy</DEFAULT_CATEGORY>
-    </CATEGORIES>
     <VISIBILITY>visible</VISIBILITY>
     <CODE>90800</CODE>
     <PRICE_VAT>264</PRICE_VAT>
