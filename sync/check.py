@@ -8,7 +8,7 @@ Výstupy:
 Spuštění: python3 sync/check.py   (běží cca 25–30 min kvůli šetrnému tempu vůči VAPP)
 """
 import datetime, re, sys
-from common import (HIDDEN, SHOP, SHOP_ROOT_CATEGORY, fetch, load, save, shop_listing, stock_class,
+from common import (unesc, HIDDEN, SHOP, SHOP_ROOT_CATEGORY, fetch, load, save, shop_listing, stock_class,
                     vapp_listing, vapp_product)
 
 PRICE_GUARD = 0.20          # změna ceny nad ±20 % se neprovede sama, jen se nahlásí
@@ -20,17 +20,41 @@ def log(*a):
     print(datetime.datetime.now().strftime('%H:%M:%S'), *a, flush=True)
 
 
+DUP_ROOT = '/nahradni-dily/'   # duplicitní větev „Náhradní díly“ vzniklá importem (12/2026) – produkty z ní se přesouvají
+
+
 def crawl_shop():
-    shop, n = {}, 1
-    while True:
-        url = SHOP + SHOP_ROOT_CATEGORY + ('' if n == 1 else f'strana-{n}/')
-        page = fetch(url, min_size=5000)
-        items = shop_listing(page or '')
-        new = {k: v for k, v in items.items() if k not in shop}
-        if not new:
-            break
-        shop.update(new)
-        n += 1
+    """Všechny produkty kategorie Náhradní díly pro přívěsy včetně všech podkategorií (rekurzivně)
+    + produkty v duplicitní větvi „Náhradní díly“. U produktu se uloží nejhlubší kategorie (cesta názvů)."""
+    shop, queue, seen = {}, [SHOP_ROOT_CATEGORY, DUP_ROOT], set()
+    while queue:
+        cat = queue.pop(0)
+        if cat in seen:
+            continue
+        seen.add(cat)
+        n, path, got = 1, '', set()
+        while True:
+            page = fetch(SHOP + cat + ('' if n == 1 else f'strana-{n}/'), min_size=5000) or ''
+            if n == 1:
+                bc = re.search(r'breadcrumbs.*?</div>', page, re.S)
+                names = [unesc(x) for x in re.findall(r'href="[^"]+"[^>]*>\s*(?:<[^>]+>\s*)*([^<]+)', bc.group(0))][1:] if bc else []
+                h1 = unesc(re.sub('<[^>]+>', '', (re.findall(r'<h1[^>]*>(.*?)</h1>', page, re.S) or [''])[0]))
+                path = ' > '.join(names + [h1])
+                sub = re.search(r'<ul class="subcategories[^"]*">(.*?)</ul>', page, re.S)
+                if sub:
+                    queue += [h for h in re.findall(r'href="(/[^"]+/)"', sub.group(1)) if h not in seen]
+            items = shop_listing(page)
+            new = {k: v for k, v in items.items() if k not in got}
+            if not new:
+                break
+            got.update(new)
+            for k, v in new.items():
+                if k not in shop:
+                    shop[k] = v
+                if path.count(' > ') >= shop[k].get('category', '').count(' > '):
+                    shop[k]['category'] = path
+            n += 1
+    log('kategorie e-shopu:', len(seen))
     log('e-shop:', len(shop), 'produktů')
     return shop
 

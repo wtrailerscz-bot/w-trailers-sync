@@ -18,8 +18,8 @@ def item(p):
          f'    <MANUFACTURER>{escape(p.get("brand") or "W trailers")}</MANUFACTURER>',
          '    <SUPPLIER>W trailers</SUPPLIER>',
          '    <CATEGORIES>',
-         f'      <CATEGORY id="{p["category_id"]}">{escape(p["category_path"])}</CATEGORY>',
-         f'      <DEFAULT_CATEGORY id="{p["category_id"]}">{escape(p["category_path"])}</DEFAULT_CATEGORY>',
+         f'      <CATEGORY>{escape(p["category_path"])}</CATEGORY>',
+         f'      <DEFAULT_CATEGORY>{escape(p["category_path"])}</DEFAULT_CATEGORY>',
          '    </CATEGORIES>', '    <IMAGES>']
     for i, f in enumerate(p['images'], 1):
         x.append(f'      <IMAGE description="{escape(p["name"], {chr(34): "&quot;"})} {i}">{RAW}{f}</IMAGE>')

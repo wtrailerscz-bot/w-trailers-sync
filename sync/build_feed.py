@@ -38,7 +38,13 @@ def main():
         vis = 'hidden' if c in removed or avail == HIDDEN else 'visible'
         if avail == HIDDEN:
             avail = AVAIL_OUT
-        items.append(f'  <SHOPITEM>\n    <NAME>{escape(s["name"])}</NAME>\n    <VISIBILITY>{vis}</VISIBILITY>\n'
+        cat = ''
+        if s.get('category', '').startswith('Náhradní díly >'):   # duplicitní větev → přesun do správné
+            fixed = 'Náhradní díly pro přívěsy > ' + s['category'][len('Náhradní díly > '):]
+            fixed = fixed.replace(' > Blaníky', ' > Blatníky')
+            cat = (f'    <CATEGORIES>\n      <CATEGORY>{escape(fixed)}</CATEGORY>\n'
+                   f'      <DEFAULT_CATEGORY>{escape(fixed)}</DEFAULT_CATEGORY>\n    </CATEGORIES>\n')
+        items.append(f'  <SHOPITEM>\n    <NAME>{escape(s["name"])}</NAME>\n{cat}    <VISIBILITY>{vis}</VISIBILITY>\n'
                      f'    <CODE>{escape(c)}</CODE>\n    <PRICE_VAT>{price}</PRICE_VAT>\n'
                      f'    <AVAILABILITY_IN_STOCK>{escape(avail)}</AVAILABILITY_IN_STOCK>\n  </SHOPITEM>\n')
     os.makedirs(os.path.join(ROOT, 'feed'), exist_ok=True)

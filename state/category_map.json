@@ -3,8 +3,7 @@
   "vapp_name": "Držáky motocyklů",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Držáky pro motocykly",
-    "id": "15043"
+    "path": "Náhradní díly pro přívěsy > Držáky pro motocykly"
    }
   ]
  },
@@ -12,8 +11,7 @@
   "vapp_name": "Zakládací klíny",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Klíny a držáky",
-    "id": "15040"
+    "path": "Náhradní díly pro přívěsy > Klíny a držáky"
    }
   ]
  },
@@ -21,8 +19,7 @@
   "vapp_name": "Držáky zakládacích klínů",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Klíny a držáky",
-    "id": "15040"
+    "path": "Náhradní díly pro přívěsy > Klíny a držáky"
    }
   ]
  },
@@ -30,8 +27,7 @@
   "vapp_name": "Klíny na ložnou plochu",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Klíny a držáky",
-    "id": "15040"
+    "path": "Náhradní díly pro přívěsy > Klíny a držáky"
    }
   ]
  },
@@ -39,8 +35,7 @@
   "vapp_name": "Držáky blatníků",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Blaníky > Držáky blatníků",
-    "id": "15037"
+    "path": "Náhradní díly pro přívěsy > Blatníky > Držáky blatníků"
    }
   ]
  },
@@ -48,8 +43,7 @@
   "vapp_name": "Zástěrky a příslušenství",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Blaníky > Zástěrky blatníků",
-    "id": "15034"
+    "path": "Náhradní díly pro přívěsy > Blatníky > Zástěrky blatníků"
    }
   ]
  },
@@ -57,20 +51,16 @@
   "vapp_name": "Blatníky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Blaníky > Blatníky 13\"",
-    "id": "15028"
+    "path": "Náhradní díly pro přívěsy > Blatníky > Blatníky 13\""
    },
    {
-    "path": "Náhradní díly > Blaníky > Blatníky 14\" a více",
-    "id": "15031"
+    "path": "Náhradní díly pro přívěsy > Blatníky > Blatníky 14\" a více"
    },
    {
-    "path": "Náhradní díly > Blaníky > Blatníky 10\"",
-    "id": "15025"
+    "path": "Náhradní díly pro přívěsy > Blatníky > Blatníky 10\""
    },
    {
-    "path": "Náhradní díly > Blaníky > Blatníky 8\"",
-    "id": "15022"
+    "path": "Náhradní díly pro přívěsy > Blatníky > Blatníky 8\""
    }
   ]
  },
@@ -78,8 +68,7 @@
   "vapp_name": "Lanka pojistná",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Pojistná lanka",
-    "id": "15016"
+    "path": "Náhradní díly pro přívěsy > Pojistná lanka"
    }
   ]
  },
@@ -87,8 +76,7 @@
   "vapp_name": "Tlumiče náprav a držáky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Díly pro nápravy > Tlumiče pro nápravy",
-    "id": "15013"
+    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Tlumiče pro nápravy"
    }
   ]
  },
@@ -96,8 +84,7 @@
   "vapp_name": "Nebrzděné náboje",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Díly pro nápravy > Nebržděné náboje",
-    "id": "15010"
+    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Nebržděné náboje"
    }
   ]
  },
@@ -105,8 +92,7 @@
   "vapp_name": "Krytky náboje",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Díly pro nápravy > Krytky náboje",
-    "id": "15007"
+    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Krytky náboje"
    }
   ]
  },
@@ -114,8 +100,7 @@
   "vapp_name": "Jednotlivá ložiska",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Díly pro nápravy > Ložiska",
-    "id": "15004"
+    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Ložiska"
    }
   ]
  },
@@ -123,8 +108,7 @@
   "vapp_name": "Ložiska",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Díly pro nápravy > Ložiska",
-    "id": "15004"
+    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Ložiska"
    }
   ]
  },
@@ -132,8 +116,7 @@
   "vapp_name": "Lanovody",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Díly pro nápravy > Lanovody",
-    "id": "15001"
+    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Lanovody"
    }
   ]
  },
@@ -141,8 +124,7 @@
   "vapp_name": "Brzdové čelisti",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Díly pro nápravy > Brzdové čelisti",
-    "id": "14998"
+    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Brzdové čelisti"
    }
   ]
  },
@@ -150,8 +132,7 @@
   "vapp_name": "Brzdové bubny",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Díly pro nápravy > Brzdové bubny",
-    "id": "14995"
+    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Brzdové bubny"
    }
   ]
  },
@@ -159,8 +140,7 @@
   "vapp_name": "Zástrčky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
-    "id": "14989"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Zásuvky a zástrčky"
    }
   ]
  },
@@ -168,8 +148,7 @@
   "vapp_name": "Zátěže, kontrolboxy",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
-    "id": "14989"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Zásuvky a zástrčky"
    }
   ]
  },
@@ -177,8 +156,7 @@
   "vapp_name": "Zásuvky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
-    "id": "14989"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Zásuvky a zástrčky"
    }
   ]
  },
@@ -186,8 +164,7 @@
   "vapp_name": "Propojovací kabely a příslušenství",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
-    "id": "14989"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Zásuvky a zástrčky"
    }
   ]
  },
@@ -195,8 +172,7 @@
   "vapp_name": "Redukce",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Svítilny a elektro > Zásuvky a zástrčky",
-    "id": "14989"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Zásuvky a zástrčky"
    }
   ]
  },
@@ -204,20 +180,16 @@
   "vapp_name": "Obrysové svítilny",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
-    "id": "14983"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
    },
    {
-    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
-    "id": "14980"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
    },
    {
-    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
-    "id": "14977"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
    },
    {
-    "path": "Náhradní díly > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny",
-    "id": "14986"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
    }
   ]
  },
@@ -225,8 +197,7 @@
   "vapp_name": "Sdružené zadní svítilny",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Svítilny a elektro > Sdružené zadní svítilny",
-    "id": "14959"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny"
    }
   ]
  },
@@ -234,8 +205,7 @@
   "vapp_name": "Lana a popruhy",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Navijáky > Lanka a popruhy",
-    "id": "14947"
+    "path": "Náhradní díly pro přívěsy > Navijáky > Lanka a popruhy"
    }
   ]
  },
@@ -243,8 +213,7 @@
   "vapp_name": "Ruční navijáky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Navijáky",
-    "id": "14944"
+    "path": "Náhradní díly pro přívěsy > Navijáky"
    }
   ]
  },
@@ -252,12 +221,10 @@
   "vapp_name": "Tažné kulové spojky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Tažné spojky > Pro nebržděné přívěsy",
-    "id": "14953"
+    "path": "Náhradní díly pro přívěsy > Tažné spojky > Pro nebržděné přívěsy"
    },
    {
-    "path": "Náhradní díly > Tažné spojky > Pro bržděné přívěsy",
-    "id": "14950"
+    "path": "Náhradní díly pro přívěsy > Tažné spojky > Pro bržděné přívěsy"
    }
   ]
  },
@@ -265,12 +232,10 @@
   "vapp_name": "Nájezdy a rampy",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Nájezdy > Hliníkové nájezdy",
-    "id": "14926"
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
    },
    {
-    "path": "Náhradní díly > Nájezdy > Ocelové nájezdy",
-    "id": "14929"
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Ocelové nájezdy"
    }
   ]
  },
@@ -278,8 +243,7 @@
   "vapp_name": "Protikusy uzávěrů",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Uzávěry a panty",
-    "id": "14920"
+    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
    }
   ]
  },
@@ -287,8 +251,7 @@
   "vapp_name": "Přezky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Uzávěry a panty",
-    "id": "14920"
+    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
    }
   ]
  },
@@ -296,8 +259,7 @@
   "vapp_name": "Karháky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Uzávěry a panty",
-    "id": "14920"
+    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
    }
   ]
  },
@@ -305,8 +267,7 @@
   "vapp_name": "Uzamykatelné uzávěry",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Uzávěry a panty",
-    "id": "14920"
+    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
    }
   ]
  },
@@ -314,8 +275,7 @@
   "vapp_name": "Uzávěry ALU bočnic",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Uzávěry a panty",
-    "id": "14920"
+    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
    }
   ]
  },
@@ -323,8 +283,7 @@
   "vapp_name": "Panty bočnic",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Uzávěry a panty",
-    "id": "14920"
+    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
    }
   ]
  },
@@ -332,8 +291,7 @@
   "vapp_name": "Náhradní díly boxů",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Boxy a držáky",
-    "id": "14917"
+    "path": "Náhradní díly pro přívěsy > Boxy a držáky"
    }
   ]
  },
@@ -341,8 +299,7 @@
   "vapp_name": "Boxy na nářadí",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Boxy a držáky",
-    "id": "14917"
+    "path": "Náhradní díly pro přívěsy > Boxy a držáky"
    }
   ]
  },
@@ -350,8 +307,7 @@
   "vapp_name": "Držáky boxů",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Boxy a držáky",
-    "id": "14917"
+    "path": "Náhradní díly pro přívěsy > Boxy a držáky"
    }
   ]
  },
@@ -359,8 +315,7 @@
   "vapp_name": "Upínací oka a misky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Zabezpečení nákladu > Upínací oka",
-    "id": "14914"
+    "path": "Náhradní díly pro přívěsy > Zabezpečení nákladu > Upínací oka"
    }
   ]
  },
@@ -368,8 +323,7 @@
   "vapp_name": "Univerzální upínací soupravy",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Zabezpečení nákladu > Upínací systémy",
-    "id": "14911"
+    "path": "Náhradní díly pro přívěsy > Zabezpečení nákladu > Upínací systémy"
    }
   ]
  },
@@ -377,16 +331,13 @@
   "vapp_name": "Pneu, kola, disky",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Pneu, disky, kola > Pneu",
-    "id": "14905"
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu"
    },
    {
-    "path": "Náhradní díly > Pneu, disky, kola > Kola",
-    "id": "14902"
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola"
    },
    {
-    "path": "Náhradní díly > Pneu, disky, kola > Disky",
-    "id": "14899"
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky"
    }
   ]
  },
@@ -394,8 +345,7 @@
   "vapp_name": "Držáky pro pr. 60 mm",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 60mm",
-    "id": "14893"
+    "path": "Náhradní díly pro přívěsy > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 60mm"
    }
   ]
  },
@@ -403,8 +353,7 @@
   "vapp_name": "Držáky pro pr. 48 mm",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 48mm",
-    "id": "14890"
+    "path": "Náhradní díly pro přívěsy > Opěrná kolečka, nohy a držáky > Držáky a klemy > Držáky průměr 48mm"
    }
   ]
  },
@@ -412,8 +361,7 @@
   "vapp_name": "Opěrné nohy",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrné nohy",
-    "id": "14884"
+    "path": "Náhradní díly pro přívěsy > Opěrná kolečka, nohy a držáky > Opěrné nohy"
    }
   ]
  },
@@ -421,16 +369,13 @@
   "vapp_name": "Opěrná kolečka",
   "shop_categories": [
    {
-    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm",
-    "id": "14875"
+    "path": "Náhradní díly pro přívěsy > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 48 mm"
    },
    {
-    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou",
-    "id": "14878"
+    "path": "Náhradní díly pro přívěsy > Opěrná kolečka, nohy a držáky > Opěrná kolečka s přírubou"
    },
    {
-    "path": "Náhradní díly > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm",
-    "id": "14881"
+    "path": "Náhradní díly pro přívěsy > Opěrná kolečka, nohy a držáky > Kolečka do klemy, průměr 60 mm"
    }
   ]
  }

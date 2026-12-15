@@ -32,6 +32,8 @@ s dodavatelem VAPP (vapp.cz). Majitel: Dzejby. Komunikace česky, stručně.
      EAN jen platný 13místný (ne falešný obj.č.+„1234567“, ne interní „200…“), kód výrobce jen skutečný,
      hmotnost jen známá a nenulová, značka W trailers (výrobky VAPP: značka VAPP, parametr Výrobce = VAPP, bez EAN).
    - Kategorii vyber z `shop_categories` v source.json (u svítilen, blatníků, spojek, pneu… podle názvu produktu).
+     `category_path` musí být PŘESNĚ jedna z cest ve state/shop_tree.json (začíná „Náhradní díly pro přívěsy > …“).
+     Shoptet páruje kategorie podle názvu – jiný název (např. starý „Náhradní díly > …“) založí duplicitní kategorii.
    - `"prepared"`: dnešní datum, `"status": "ready"` (nebo `review`).
    - Když produkt nedává smysl (díl jiné kategorie, duplikát, chybná data), dej jeho kód do state/rejected.json a vynech ho.
 5. `python3 build_new_feed.py` → feed/new.xml. Dokud je v state/pilot.json `"enabled": true`, jde do feedu jen pilotní
@@ -42,6 +44,11 @@ s dodavatelem VAPP (vapp.cz). Majitel: Dzejby. Komunikace česky, stručně.
    publikuj nový artefakt s titulkem „Synchronizace W trailers“ a URL ulož).
 8. `git add -A && git commit -m "Noční synchronizace <datum>" && git push` (feedy a fotky musí být na GitHubu,
    Shoptet si je stahuje z raw.githubusercontent.com).
+
+## Kategorie
+- Správná větev e-shopu je **Náhradní díly pro přívěsy** (/nahradni-dily-2/). Větev „Náhradní díly“ (/nahradni-dily/)
+  vznikla omylem importem v 12/2026; check.py ji ještě prochází a build_feed.py produktům v ní posílá správnou
+  kategorii (import skladu musí mít zaškrtnuté pole Kategorie). Až bude prázdná, majitel ji smaže.
 
 ## Soubory
 - sync/common.py – stahování a parsování obou webů
