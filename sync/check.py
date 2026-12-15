@@ -20,13 +20,12 @@ def log(*a):
     print(datetime.datetime.now().strftime('%H:%M:%S'), *a, flush=True)
 
 
-DUP_ROOT = '/nahradni-dily/'   # duplicitní větev „Náhradní díly“ vzniklá importem (12/2026) – produkty z ní se přesouvají
 
 
 def crawl_shop():
-    """Všechny produkty kategorie Náhradní díly pro přívěsy včetně všech podkategorií (rekurzivně)
-    + produkty v duplicitní větvi „Náhradní díly“. U produktu se uloží nejhlubší kategorie (cesta názvů)."""
-    shop, queue, seen = {}, [SHOP_ROOT_CATEGORY, DUP_ROOT], set()
+    """Všechny produkty kategorie Náhradní díly pro přívěsy včetně všech podkategorií (rekurzivně).
+    U produktu se uloží nejhlubší kategorie (cesta názvů)."""
+    shop, queue, seen = {}, [SHOP_ROOT_CATEGORY], set()
     while queue:
         cat = queue.pop(0)
         if cat in seen:

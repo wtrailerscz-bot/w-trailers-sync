@@ -46,6 +46,8 @@ def main():
         elif s.get('category', '').startswith('Náhradní díly >'):   # duplicitní větev → přesun do správné
             fixed = 'Náhradní díly pro přívěsy > ' + s['category'][len('Náhradní díly > '):]
         if fixed:
+            if fixed.startswith('Náhradní díly >'):
+                fixed = 'Náhradní díly pro přívěsy > ' + fixed[len('Náhradní díly > '):]
             fixed = fixed.replace(' > Blaníky', ' > Blatníky')
             cat = (f'    <CATEGORIES>\n      <CATEGORY>{escape(fixed)}</CATEGORY>\n'
                    f'      <DEFAULT_CATEGORY>{escape(fixed)}</DEFAULT_CATEGORY>\n    </CATEGORIES>\n')

@@ -7,6 +7,16 @@ import datetime, glob, json, os
 from xml.sax.saxutils import escape
 from common import ROOT, load
 
+OLD_ROOT = 'Náhradní díly > '
+NEW_ROOT = 'Náhradní díly pro přívěsy > '
+
+
+def fix_path(path):
+    """Stará jména kategorií → současná (Shoptet páruje podle názvu, jiný název založí duplicitní kategorii)."""
+    if path.startswith(OLD_ROOT):
+        path = NEW_ROOT + path[len(OLD_ROOT):]
+    return path.replace(' > Blaníky', ' > Blatníky')
+
 RAW = 'https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/'
 KEEP_DAYS = 30
 
@@ -45,6 +55,8 @@ def item(p):
 def main():
     today = datetime.date.today()
     shop = load('shop.json', {})
+    valid = set(load('shop_tree.json', {}).values())
+    bad = []
     pilot = load('pilot.json', {'enabled': False, 'codes': []})
     items, n = [], 0
     for f in sorted(glob.glob(os.path.join(ROOT, 'content', '*.json'))):
@@ -56,11 +68,19 @@ def main():
             continue
         if pilot.get('enabled') and p['code'] not in pilot.get('codes', []):
             continue   # pilotní režim: do feedu jen pilotní produkt, ostatní čekají na schválení
+        p['category_path'] = fix_path(p['category_path'])
+        if valid and p['category_path'] not in valid:
+            bad.append(f"{p['code']}: {p['category_path']}")
+            continue   # neznámá kategorie by v Shoptetu založila duplicitní větev – produkt počká na opravu
         items.append(item(p))
         n += 1
     with open(os.path.join(ROOT, 'feed', 'new.xml'), 'w', encoding='utf-8') as fo:
         fo.write('<?xml version="1.0" encoding="UTF-8"?>\n<SHOP>\n' + ''.join(items) + '</SHOP>\n')
     print('feed/new.xml:', n, 'nových produktů')
+    if bad:
+        print('VYNECHÁNO – kategorie není v state/shop_tree.json (oprav category_path v content/<kód>.json):')
+        for b in bad:
+            print('  ', b)
 
 
 if __name__ == '__main__':
