@@ -13,7 +13,7 @@ from common import (unesc, HIDDEN, SHOP, SHOP_ROOT_CATEGORY, fetch, load, save, 
 
 PRICE_GUARD = 0.20          # změna ceny nad ±20 % se neprovede sama, jen se nahlásí
 MISSING_RUNS_TO_REMOVE = 3  # produkt musí na VAPP chybět 3 běhy po sobě
-MIN_NEW_PRICE = 100         # nové produkty jen od 100 Kč s DPH
+MIN_NEW_PRICE = 50          # nové produkty jen od 50 Kč s DPH
 LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else None  # pro testy: zpracovat jen N produktů
 
 
