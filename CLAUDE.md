@@ -46,10 +46,9 @@ s dodavatelem VAPP (vapp.cz). Majitel: Dzejby. Komunikace česky, stručně.
    Shoptet si je stahuje z raw.githubusercontent.com).
 
 ## Kategorie
-- Správná větev e-shopu je **Náhradní díly pro přívěsy** (/nahradni-dily-2/). Duplicitní větev „Náhradní díly“
-  (vzniklá importem v 12/2026) je 15. 12. 2026 smazaná, všech 244 produktů z ní je přesunutých do správných podkategorií.
-- build_new_feed.py starou cestu „Náhradní díly > …“ a „Blaníky“ sám opraví a produkt s kategorií, která není
-  ve state/shop_tree.json, do feedu nepustí (vypíše ho jako VYNECHÁNO) – takový produkt oprav a uveď v reportu.
+- Jediná správná větev je **Náhradní díly pro přívěsy** (/nahradni-dily-2/). V 12/2026 import omylem založil
+  duplicitní větev „Náhradní díly“ (kvůli starému názvu ve feedu); 15. 12. byla smazána a produkty přesunuty.
+- build_feed.py pošle kategorii jen automaticky založenému produktu, který by se ocitl mimo správnou větev.
 
 ## Soubory
 - sync/common.py – stahování a parsování obou webů

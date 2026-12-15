@@ -41,10 +41,10 @@ def main():
         cat = ''
         cf = os.path.join(ROOT, 'content', c + '.json')
         fixed = ''
-        if os.path.exists(cf):   # produkty založené automatem: vždy jejich přesná kategorie (i skryté)
+        # pojistka: produkt založený automatem, který se ocitl mimo správnou větev, se vrátí do své kategorie;
+        # produkty ve správné větvi (i ručně přesunuté) se nechávají být
+        if os.path.exists(cf) and s.get('category') and not s['category'].startswith('Náhradní díly pro přívěsy'):
             fixed = json.load(open(cf, encoding='utf-8'))['category_path']
-        elif s.get('category', '').startswith('Náhradní díly >'):   # duplicitní větev → přesun do správné
-            fixed = 'Náhradní díly pro přívěsy > ' + s['category'][len('Náhradní díly > '):]
         if fixed:
             if fixed.startswith('Náhradní díly >'):
                 fixed = 'Náhradní díly pro přívěsy > ' + fixed[len('Náhradní díly > '):]
