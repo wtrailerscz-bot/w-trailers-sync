@@ -5,7 +5,7 @@ feed/stock.xml – všechny produkty z VAPP v kategorii Náhradní díly:
   Produkt, který VAPP nemá skladem, se skryje (VISIBILITY hidden); po naskladnění se zase zobrazí.
   Produkty z jiných feedů (Ahprofi, Alsap, …) ve feedu nejsou, takže se jich import nedotkne.
 """
-import os
+import json, os
 from xml.sax.saxutils import escape
 from common import HIDDEN, ROOT, load, save
 
@@ -39,8 +39,13 @@ def main():
         if avail == HIDDEN:
             avail = AVAIL_OUT
         cat = ''
-        if s.get('category', '').startswith('Náhradní díly >'):   # duplicitní větev → přesun do správné
+        cf = os.path.join(ROOT, 'content', c + '.json')
+        fixed = ''
+        if os.path.exists(cf):   # produkty založené automatem: vždy jejich přesná kategorie (i skryté)
+            fixed = json.load(open(cf, encoding='utf-8'))['category_path']
+        elif s.get('category', '').startswith('Náhradní díly >'):   # duplicitní větev → přesun do správné
             fixed = 'Náhradní díly pro přívěsy > ' + s['category'][len('Náhradní díly > '):]
+        if fixed:
             fixed = fixed.replace(' > Blaníky', ' > Blatníky')
             cat = (f'    <CATEGORIES>\n      <CATEGORY>{escape(fixed)}</CATEGORY>\n'
                    f'      <DEFAULT_CATEGORY>{escape(fixed)}</DEFAULT_CATEGORY>\n    </CATEGORIES>\n')
