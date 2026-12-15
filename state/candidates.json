@@ -1,30 +1,4 @@
 {
- "100369": {
-  "avail": "Skladem > 10 ks",
-  "href": "/kabel-propojovaci-1-m-zakonceni-qs150-tesat-p351/",
-  "name": "Kabel propojovací 1 m, zakončení QS150 Tesat",
-  "price": 98,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Zásuvky a zástrčky"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
-  "vapp_category_name": "Propojovací kabely a příslušenství"
- },
- "100734": {
-  "avail": "Skladem > 10 ks",
-  "href": "/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-p1040/",
-  "name": "Čep pantu BSCHG 10-17-A (s dírou pro závlačku)",
-  "price": 71,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
-  "vapp_category_name": "Panty bočnic"
- },
  "101345": {
   "avail": "Skladem > 10 ks",
   "href": "/ulozeni-pantu-bocnic-na-sklopne-privesy-p3s-p1s-pvs-p12217/",
@@ -37,45 +11,6 @@
   ],
   "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
   "vapp_category_name": "Panty bočnic"
- },
- "110122": {
-  "avail": "Skladem > 10 ks",
-  "href": "/krouzek-prachovka-naboje-knott-56-2x44x5-mm-nove-provedeni-p1158/?cid=784",
-  "name": "Kroužek - prachovka náboje KNOTT 56,2x44x5 mm nové provedení",
-  "price": 19,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Díly pro nápravy > Nebržděné náboje"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/nebrzdene-naboje-c784/",
-  "vapp_category_name": "Nebrzděné náboje"
- },
- "110320": {
-  "avail": "Skladem > 10 ks",
-  "href": "/lokhen-nano-klin-zakladaci-plastovy-p4912/",
-  "name": "Lokhen Nano klín zakládací, plastový",
-  "price": 71,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Klíny a držáky"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/zakladaci-kliny-c607/",
-  "vapp_category_name": "Zakládací klíny"
- },
- "110321": {
-  "avail": "Skladem > 10 ks",
-  "href": "/lokhen-flaty-drzak-klinu-zakladaciho-nano-plast-p4913/",
-  "name": "Lokhen Flaty držák klínu zakládacího Nano, plast",
-  "price": 34,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Klíny a držáky"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/drzaky-zakladacich-klinu-c819/",
-  "vapp_category_name": "Držáky zakládacích klínů"
  },
  "110362": {
   "avail": "Skladem > 10 ks",
@@ -108,43 +43,5 @@
   ],
   "vapp_category": "https://www.vapp.cz/najezdy-c584/",
   "vapp_category_name": "Nájezdy a rampy"
- },
- "50064": {
-  "avail": "Skladem > 10 ks",
-  "href": "/cepicka-ventilku-kovova-gp3-04-v-51-p4286/?cid=695",
-  "name": "Čepička ventilku kovová GP3-04 (V-51)",
-  "price": 5,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
-  "vapp_category_name": "Pneu, kola, disky"
- },
- "50067": {
-  "avail": "Skladem > 10 ks",
-  "href": "/cepicka-ventilku-kovova-v-52-p4289/?cid=695",
-  "name": "Čepička ventilku kovová V-52",
-  "price": 26,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
-  "vapp_category_name": "Pneu, kola, disky"
  }
 }

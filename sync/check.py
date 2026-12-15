@@ -12,7 +12,8 @@ from common import (unesc, HIDDEN, SHOP, SHOP_ROOT_CATEGORY, fetch, load, save, 
                     vapp_listing, vapp_product)
 
 PRICE_GUARD = 0.20          # změna ceny nad ±20 % se neprovede sama, jen se nahlásí
-MISSING_RUNS_TO_REMOVE = 3  # produkt musí na VAPP chybět 3 běhy po sobě
+MISSING_RUNS_TO_REMOVE = 3
+MIN_NEW_PRICE = 100        # nové produkty jen od 100 Kč s DPH  # produkt musí na VAPP chybět 3 běhy po sobě
 LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else None  # pro testy: zpracovat jen N produktů
 
 
@@ -129,6 +130,8 @@ def main():
                 if obj in known or obj in rejected:
                     continue
                 if stock_class(it['avail']) != 'gt10':
+                    continue
+                if (it.get('price') or 0) < MIN_NEW_PRICE:   # levné drobnosti se nezakládají (pokyn majitele 15. 12.)
                     continue
                 candidates[obj] = dict(it, vapp_category=cu, vapp_category_name=info['vapp_name'],
                                        shop_categories=info['shop_categories'])
