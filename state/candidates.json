@@ -1,4 +1,30 @@
 {
+ "100369": {
+  "avail": "Skladem > 10 ks",
+  "href": "/kabel-propojovaci-1-m-zakonceni-qs150-tesat-p351/",
+  "name": "Kabel propojovací 1 m, zakončení QS150 Tesat",
+  "price": 98,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Zásuvky a zástrčky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
+  "vapp_category_name": "Propojovací kabely a příslušenství"
+ },
+ "100734": {
+  "avail": "Skladem > 10 ks",
+  "href": "/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-p1040/",
+  "name": "Čep pantu BSCHG 10-17-A (s dírou pro závlačku)",
+  "price": 71,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
+  "vapp_category_name": "Panty bočnic"
+ },
  "101345": {
   "avail": "Skladem > 10 ks",
   "href": "/ulozeni-pantu-bocnic-na-sklopne-privesy-p3s-p1s-pvs-p12217/",
@@ -11,6 +37,19 @@
   ],
   "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
   "vapp_category_name": "Panty bočnic"
+ },
+ "110320": {
+  "avail": "Skladem > 10 ks",
+  "href": "/lokhen-nano-klin-zakladaci-plastovy-p4912/",
+  "name": "Lokhen Nano klín zakládací, plastový",
+  "price": 71,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Klíny a držáky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/zakladaci-kliny-c607/",
+  "vapp_category_name": "Zakládací klíny"
  },
  "110362": {
   "avail": "Skladem > 10 ks",

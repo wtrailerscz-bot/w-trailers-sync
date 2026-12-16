@@ -1,3 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <SHOP>
+  <SHOPITEM>
+    <NAME>Winterhoff čep pantu BSCHG 10-17-A s dírou pro závlačku</NAME>
+    <DESCRIPTION><![CDATA[<p>Přišroubovací čep Winterhoff k pantům bočnic řady BSCH. Samotný čep tvoří trubka o vnějším průměru <strong>16 mm</strong>, na konci je příčně provrtaná, takže ho můžete zajistit závlačkou (není součástí balení).</p><ul><li>úchyt se dvěma otvory Ø 8 mm, rozteč 22 mm</li><li>celková délka 111 mm, šířka úchytu 30 mm</li><li>povrch chráněný galvanickým zinkováním</li></ul>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Winterhoff čep pantu BSCHG 10-17-A s dírou pro závlačku 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100734/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-1.jpg</IMAGE>
+      <IMAGE description="Winterhoff čep pantu BSCHG 10-17-A s dírou pro závlačku 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100734/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-2.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Winterhoff</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>1860089</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Typ</NAME><VALUE>čep pantu bočnic</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr čepu</NAME><VALUE>16 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Délka</NAME><VALUE>111 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka</NAME><VALUE>30 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Tloušťka plechu</NAME><VALUE>4 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Otvory pro šrouby</NAME><VALUE>2× Ø 8 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozteč otvorů</NAME><VALUE>22 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Montáž</NAME><VALUE>přišroubování</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Pojistka čepu</NAME><VALUE>otvor pro závlačku (závlačka není součástí)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Povrchová úprava</NAME><VALUE>galvanický pozink</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>100734</CODE>
+    <EAN>4251302404096</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>71</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>1860089</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Lokhen Nano klín zakládací plastový, 1100 kg</NAME>
+    <DESCRIPTION><![CDATA[<h3>Kompaktní klín pro přívěs i auto</h3><p>Zakládací klín Lokhen Nano udrží odstavené vozidlo na místě při zatížení kola do <strong>1100 kg</strong>. Určený je pro kola o poloměru nejvýše 310 mm.</p><ul><li>pneumatika na dlouhou plochou základnu mírně najede a přitiskne klín k zemi, takže neujíždí</li><li>pevný a pružný plast z nerecyklovaného granulátu snáší i agresivní prostředí</li><li>použití samostatně, nebo s držákem na rám (držák není součástí balení)</li></ul><p>Klín může být dodán se starším označením DOMAR – výrobu převzala firma Lokhen a kromě názvu jde o totožný výrobek. Brzděné přívěsy musí mít zakládací klíny v povinné výbavě.</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Klíny a držáky</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Klíny a držáky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Lokhen Nano klín zakládací plastový, 1100 kg 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/110320/lokhen-nano-klin-zakladaci-plastovy-1.jpg</IMAGE>
+      <IMAGE description="Lokhen Nano klín zakládací plastový, 1100 kg 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/110320/lokhen-nano-klin-zakladaci-plastovy-2.jpg</IMAGE>
+      <IMAGE description="Lokhen Nano klín zakládací plastový, 1100 kg 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/110320/lokhen-nano-klin-zakladaci-plastovy-3.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Lokhen</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>610080200</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Typ</NAME><VALUE>zakládací klín, pevný</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>plast</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Barva</NAME><VALUE>černá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. poloměr kola</NAME><VALUE>310 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (d × š × v)</NAME><VALUE>225 × 90 × 100 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Ocelová protiskluzová hrana</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. zatížení kola</NAME><VALUE>1100 kg</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>110320</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>71</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>610080200</EXTERNAL_CODE>
+  </SHOPITEM>
 </SHOP>

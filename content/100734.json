@@ -1,0 +1,68 @@
+{
+ "code": "100734",
+ "status": "ready",
+ "prepared": "2026-12-16",
+ "name": "Winterhoff čep pantu BSCHG 10-17-A s dírou pro závlačku",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Uzávěry a panty",
+ "price": 71,
+ "ean": "4251302404096",
+ "manufacturer_code": "1860089",
+ "weight_kg": "",
+ "images": [
+  "images/100734/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-1.jpg",
+  "images/100734/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-2.jpg"
+ ],
+ "description_html": "<p>Přišroubovací čep Winterhoff k pantům bočnic řady BSCH. Samotný čep tvoří trubka o vnějším průměru <strong>16 mm</strong>, na konci je příčně provrtaná, takže ho můžete zajistit závlačkou (není součástí balení).</p><ul><li>úchyt se dvěma otvory Ø 8 mm, rozteč 22 mm</li><li>celková délka 111 mm, šířka úchytu 30 mm</li><li>povrch chráněný galvanickým zinkováním</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Winterhoff"
+  ],
+  [
+   "Kód výrobce",
+   "1860089"
+  ],
+  [
+   "Typ",
+   "čep pantu bočnic"
+  ],
+  [
+   "Průměr čepu",
+   "16 mm"
+  ],
+  [
+   "Délka",
+   "111 mm"
+  ],
+  [
+   "Šířka",
+   "30 mm"
+  ],
+  [
+   "Tloušťka plechu",
+   "4 mm"
+  ],
+  [
+   "Otvory pro šrouby",
+   "2× Ø 8 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "22 mm"
+  ],
+  [
+   "Montáž",
+   "přišroubování"
+  ],
+  [
+   "Pojistka čepu",
+   "otvor pro závlačku (závlačka není součástí)"
+  ],
+  [
+   "Povrchová úprava",
+   "galvanický pozink"
+  ]
+ ],
+ "notes": ""
+}

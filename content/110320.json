@@ -1,0 +1,57 @@
+{
+ "code": "110320",
+ "status": "ready",
+ "prepared": "2026-12-16",
+ "name": "Lokhen Nano klín zakládací plastový, 1100 kg",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Klíny a držáky",
+ "price": 71,
+ "ean": "",
+ "manufacturer_code": "610080200",
+ "weight_kg": "",
+ "images": [
+  "images/110320/lokhen-nano-klin-zakladaci-plastovy-1.jpg",
+  "images/110320/lokhen-nano-klin-zakladaci-plastovy-2.jpg",
+  "images/110320/lokhen-nano-klin-zakladaci-plastovy-3.jpg"
+ ],
+ "description_html": "<h3>Kompaktní klín pro přívěs i auto</h3><p>Zakládací klín Lokhen Nano udrží odstavené vozidlo na místě při zatížení kola do <strong>1100 kg</strong>. Určený je pro kola o poloměru nejvýše 310 mm.</p><ul><li>pneumatika na dlouhou plochou základnu mírně najede a přitiskne klín k zemi, takže neujíždí</li><li>pevný a pružný plast z nerecyklovaného granulátu snáší i agresivní prostředí</li><li>použití samostatně, nebo s držákem na rám (držák není součástí balení)</li></ul><p>Klín může být dodán se starším označením DOMAR – výrobu převzala firma Lokhen a kromě názvu jde o totožný výrobek. Brzděné přívěsy musí mít zakládací klíny v povinné výbavě.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Lokhen"
+  ],
+  [
+   "Kód výrobce",
+   "610080200"
+  ],
+  [
+   "Typ",
+   "zakládací klín, pevný"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Barva",
+   "černá"
+  ],
+  [
+   "Max. poloměr kola",
+   "310 mm"
+  ],
+  [
+   "Rozměry (d × š × v)",
+   "225 × 90 × 100 mm"
+  ],
+  [
+   "Ocelová protiskluzová hrana",
+   "ne"
+  ],
+  [
+   "Max. zatížení kola",
+   "1100 kg"
+  ]
+ ],
+ "notes": ""
+}
