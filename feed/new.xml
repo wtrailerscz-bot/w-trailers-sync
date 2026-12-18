@@ -1,74 +1,313 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <SHOP>
   <SHOPITEM>
-    <NAME>Winterhoff čep pantu BSCHG 10-17-A s dírou pro závlačku</NAME>
-    <DESCRIPTION><![CDATA[<p>Přišroubovací čep Winterhoff k pantům bočnic řady BSCH. Samotný čep tvoří trubka o vnějším průměru <strong>16 mm</strong>, na konci je příčně provrtaná, takže ho můžete zajistit závlačkou (není součástí balení).</p><ul><li>úchyt se dvěma otvory Ø 8 mm, rozteč 22 mm</li><li>celková délka 111 mm, šířka úchytu 30 mm</li><li>povrch chráněný galvanickým zinkováním</li></ul>]]></DESCRIPTION>
+    <NAME>Svítilna přední obrysová GMAK G17 s odrazkou</NAME>
+    <DESCRIPTION><![CDATA[<p>Malá bílá poziční svítilna GMAK G17 na čelo přívěsu, karavanu nebo nákladního vozidla. Má <strong>vestavěnou odrazku</strong>, takže vozidlo je vidět i se zhasnutými světly.</p><ul><li>žárkové provedení pro 12 i 24 V (podle použité žárovky), žárovka není v balení</li><li>plastové těleso 79 × 45 × 22 mm s vyměnitelným sklem</li><li>přívod kabelem, montáž dvěma šrouby M5 s roztečí 53 mm</li><li>lze osadit vlevo i vpravo, svítilna je homologovaná</li></ul>]]></DESCRIPTION>
     <MANUFACTURER>W trailers</MANUFACTURER>
     <SUPPLIER>W trailers</SUPPLIER>
     <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Uzávěry a panty</DEFAULT_CATEGORY>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
     </CATEGORIES>
     <IMAGES>
-      <IMAGE description="Winterhoff čep pantu BSCHG 10-17-A s dírou pro závlačku 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100734/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-1.jpg</IMAGE>
-      <IMAGE description="Winterhoff čep pantu BSCHG 10-17-A s dírou pro závlačku 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100734/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-2.jpg</IMAGE>
+      <IMAGE description="Svítilna přední obrysová GMAK G17 s odrazkou 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100044/svitilna-predni-obrysova-gmak-g17-s-odrazkou-2.jpg</IMAGE>
+      <IMAGE description="Svítilna přední obrysová GMAK G17 s odrazkou 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100044/svitilna-predni-obrysova-gmak-g17-s-odrazkou-rozmery.jpg</IMAGE>
     </IMAGES>
     <TEXT_PROPERTIES>
-      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Winterhoff</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>1860089</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Typ</NAME><VALUE>čep pantu bočnic</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Průměr čepu</NAME><VALUE>16 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Délka</NAME><VALUE>111 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Šířka</NAME><VALUE>30 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Tloušťka plechu</NAME><VALUE>4 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Otvory pro šrouby</NAME><VALUE>2× Ø 8 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Rozteč otvorů</NAME><VALUE>22 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Montáž</NAME><VALUE>přišroubování</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Pojistka čepu</NAME><VALUE>otvor pro závlačku (závlačka není součástí)</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Povrchová úprava</NAME><VALUE>galvanický pozink</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>GMAK</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>G/17/14</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>přední obrysová</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>žárovkové</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12/24 V (dle žárovky)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>kabel</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>79 × 45 × 22 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozteč montážních otvorů</NAME><VALUE>53 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Uchycení</NAME><VALUE>2× šroub M5</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Integrovaná odrazka</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vyměnitelné sklo</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>plast</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Žárovka v balení</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Neon efekt</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
     </TEXT_PROPERTIES>
     <VISIBILITY>visible</VISIBILITY>
     <UNIT>ks</UNIT>
-    <CODE>100734</CODE>
-    <EAN>4251302404096</EAN>
+    <CODE>100044</CODE>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21</VAT>
-    <PRICE_VAT>71</PRICE_VAT>
+    <PRICE_VAT>120</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <EXTERNAL_CODE>1860089</EXTERNAL_CODE>
+    <EXTERNAL_CODE>G/17/14</EXTERNAL_CODE>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Lokhen Nano klín zakládací plastový, 1100 kg</NAME>
-    <DESCRIPTION><![CDATA[<h3>Kompaktní klín pro přívěs i auto</h3><p>Zakládací klín Lokhen Nano udrží odstavené vozidlo na místě při zatížení kola do <strong>1100 kg</strong>. Určený je pro kola o poloměru nejvýše 310 mm.</p><ul><li>pneumatika na dlouhou plochou základnu mírně najede a přitiskne klín k zemi, takže neujíždí</li><li>pevný a pružný plast z nerecyklovaného granulátu snáší i agresivní prostředí</li><li>použití samostatně, nebo s držákem na rám (držák není součástí balení)</li></ul><p>Klín může být dodán se starším označením DOMAR – výrobu převzala firma Lokhen a kromě názvu jde o totožný výrobek. Brzděné přívěsy musí mít zakládací klíny v povinné výbavě.</p>]]></DESCRIPTION>
+    <NAME>Svítilna boční obrysová LED GMAK G17, 12–24 V, s odrazkou, konektor QS150</NAME>
+    <DESCRIPTION><![CDATA[<h3>Oranžové LED poziční světlo na bok přívěsu</h3><p>Boční obrysová svítilna GMAK G17 v LED provedení pracuje v rozsahu 12–24 V a má integrovanou odrazku. Těleso je plastové, sklo nevyměnitelné. Kabel je zakončený konektorem <strong>QS150</strong>, takže svítilnu jednoduše připojíte na kabelový rozvod bez spojování vodičů.</p><p>Zapojení koncovky SNAP-IN: pin „+“ – hnědý (případně černý) vodič, pin „−“ – modrý (případně bílý) vodič.</p><p>Rozměry 79 × 45 × 22 mm, uchycení dvěma šrouby M5 (rozteč 53 mm), použití vlevo i vpravo, homologace.</p>]]></DESCRIPTION>
     <MANUFACTURER>W trailers</MANUFACTURER>
     <SUPPLIER>W trailers</SUPPLIER>
     <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Klíny a držáky</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Klíny a držáky</DEFAULT_CATEGORY>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
     </CATEGORIES>
     <IMAGES>
-      <IMAGE description="Lokhen Nano klín zakládací plastový, 1100 kg 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/110320/lokhen-nano-klin-zakladaci-plastovy-1.jpg</IMAGE>
-      <IMAGE description="Lokhen Nano klín zakládací plastový, 1100 kg 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/110320/lokhen-nano-klin-zakladaci-plastovy-2.jpg</IMAGE>
-      <IMAGE description="Lokhen Nano klín zakládací plastový, 1100 kg 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/110320/lokhen-nano-klin-zakladaci-plastovy-3.jpg</IMAGE>
+      <IMAGE description="Svítilna boční obrysová LED GMAK G17, 12–24 V, s odrazkou, konektor QS150 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100524/svitilna-bocni-obrysova-led-gmak-g17-12-24v-s-odrazkou-qs150-1.jpg</IMAGE>
+      <IMAGE description="Svítilna boční obrysová LED GMAK G17, 12–24 V, s odrazkou, konektor QS150 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100524/svitilna-bocni-obrysova-led-gmak-g17-12-24v-s-odrazkou-qs150-2.jpg</IMAGE>
+      <IMAGE description="Svítilna boční obrysová LED GMAK G17, 12–24 V, s odrazkou, konektor QS150 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100524/svitilna-bocni-obrysova-led-gmak-g17-12-24v-s-odrazkou-qs150-3.jpg</IMAGE>
+      <IMAGE description="Svítilna boční obrysová LED GMAK G17, 12–24 V, s odrazkou, konektor QS150 4">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100524/svitilna-bocni-obrysova-led-gmak-g17-12-24v-s-odrazkou-qs150-rozmery.jpg</IMAGE>
     </IMAGES>
     <TEXT_PROPERTIES>
-      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Lokhen</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>610080200</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Typ</NAME><VALUE>zakládací klín, pevný</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>GMAK</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>G/17/50</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>boční obrysová</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12–24 V</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>kabel s konektorem QS150</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Integrovaná odrazka</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>79 × 45 × 22 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vyměnitelné sklo</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Uchycení</NAME><VALUE>2× šroub M5</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozteč montážních otvorů</NAME><VALUE>53 mm</VALUE></TEXT_PROPERTY>
       <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>plast</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Barva</NAME><VALUE>černá</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Max. poloměr kola</NAME><VALUE>310 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Rozměry (d × š × v)</NAME><VALUE>225 × 90 × 100 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Ocelová protiskluzová hrana</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Max. zatížení kola</NAME><VALUE>1100 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Neon efekt</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
     </TEXT_PROPERTIES>
     <VISIBILITY>visible</VISIBILITY>
     <UNIT>ks</UNIT>
-    <CODE>110320</CODE>
+    <CODE>100524</CODE>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21</VAT>
-    <PRICE_VAT>71</PRICE_VAT>
+    <PRICE_VAT>408</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <EXTERNAL_CODE>610080200</EXTERNAL_CODE>
+    <EXTERNAL_CODE>G/17/50</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Svítilna boční obrysová LED GMAK G17 s odrazkou, na držáku, konektor QS150</NAME>
+    <DESCRIPTION><![CDATA[<p>LED boční obrysovka GMAK G17 dodávaná rovnou na <strong>plastovém držáku</strong> – stačí ji přišroubovat na rám nebo bočnici. Svítí oranžově, napětí 12–24 V, odrazka je součástí tělesa.</p><ul><li>připojení kabelem s konektorem QS150 (pin + hnědý/černý vodič, pin − modrý/bílý vodič)</li><li>rozměry svítilny 79 × 45 × 22 mm, hmotnost 84 g</li><li>sklo není vyměnitelné, LED vydrží celou životnost svítilny</li><li>univerzální pro levou i pravou stranu, homologovaná</li></ul>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Svítilna boční obrysová LED GMAK G17 s odrazkou, na držáku, konektor QS150 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100525/svitilna-bocni-obrysova-led-gmak-g17-s-odrazkou-na-drzaku-qs150-1.jpg</IMAGE>
+      <IMAGE description="Svítilna boční obrysová LED GMAK G17 s odrazkou, na držáku, konektor QS150 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100525/svitilna-bocni-obrysova-led-gmak-g17-s-odrazkou-na-drzaku-qs150-2.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>GMAK</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>G/17/52</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>boční obrysová</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12–24 V</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>kabel s konektorem QS150</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Integrovaná odrazka</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>79 × 45 × 22 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vyměnitelné sklo</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Uchycení</NAME><VALUE>plastový držák</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>plast</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Neon efekt</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>100525</CODE>
+    <LOGISTIC><WEIGHT>0.084</WEIGHT></LOGISTIC>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>330</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>G/17/52</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Svítilna přední obrysová LED GMAK G17, 12–24 V, s odrazkou, na držáku, konektor QS150</NAME>
+    <DESCRIPTION><![CDATA[<h3>Bílé přední poziční světlo s držákem</h3><p>Svítilna GMAK G17 v LED verzi pro 12–24 V, osazená na plastovém držáku pro snadnou montáž na čelo přívěsu. Integrovaná odrazka zvyšuje viditelnost i bez zapnutých světel.</p><ul><li>rozměry 130 × 72 × 48 mm (s držákem)</li><li>kabel zakončený konektorem QS150 – pin + hnědý (černý), pin − modrý (bílý) vodič</li><li>sklo není vyměnitelné</li><li>pro levou i pravou stranu, homologace</li></ul>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Svítilna přední obrysová LED GMAK G17, 12–24 V, s odrazkou, na držáku, konektor QS150 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100526/svitilna-predni-obrysova-led-gmak-g17-12-24v-s-odrazkou-na-drzaku-qs150-1.jpg</IMAGE>
+      <IMAGE description="Svítilna přední obrysová LED GMAK G17, 12–24 V, s odrazkou, na držáku, konektor QS150 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100526/svitilna-predni-obrysova-led-gmak-g17-12-24v-s-odrazkou-na-drzaku-qs150-rozmery.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>GMAK</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>G/17/36/2</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>přední obrysová</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12–24 V</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>kabel s konektorem QS150</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>130 × 72 × 48 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Uchycení</NAME><VALUE>plastový držák</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Integrovaná odrazka</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vyměnitelné sklo</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>plast</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Neon efekt</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>100526</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>329</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>G/17/36/2</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Nájezd hliníkový ALR 070-35, 3500/300 mm (1000 kg na pár)</NAME>
+    <DESCRIPTION><![CDATA[<p>Lehký hliníkový nájezd ALR 070-35 o délce 3500 mm a šířce 300 mm. Pár unese až <strong>1000 kg</strong>, přitom jeden kus váží jen 21 kg.</p><ul><li>užitná plocha 3360 × 250 mm, výška profilu 70 mm</li><li>délka založení na ložnou plochu 140 mm</li><li>vhodný pro nakládání do výšky 950–1050 mm mm</li></ul><p>Nosnost páru podle rozvoru vozidla: 1000 mm → 750 kg, 1500 mm → 850 kg, 2000 mm → 1000 kg. Platí pro kolová vozidla se dvěma nápravami – pro pásové stroje nebo rozvor pod 1000 mm volte nájezdy s dvojnásobnou nosností. Nájezd není určen pro kovová kola ani kovové pásy; kameny ve vzorku pneumatik mohou poškodit povrch.</p><p><strong>Cena platí za 1 kus</strong>, k nakládání objednejte 2 ks. Tolerance rozměrů ±5 mm.</p>]]></DESCRIPTION>
+    <MANUFACTURER>VAPP</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Nájezd hliníkový ALR 070-35, 3500/300 mm (1000 kg na pár) 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101743/vapp-alr-070-35-najezd-hlinikovy-3500-300-mm-1000-kg-na-par-1.jpg</IMAGE>
+      <IMAGE description="Nájezd hliníkový ALR 070-35, 3500/300 mm (1000 kg na pár) 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101743/vapp-alr-070-35-najezd-hlinikovy-3500-300-mm-1000-kg-na-par-2.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>VAPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Model</NAME><VALUE>ALR 070-35</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Celková délka</NAME><VALUE>3500 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka</NAME><VALUE>300 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Užitná šířka</NAME><VALUE>250 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Užitná délka</NAME><VALUE>3360 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Výška profilu</NAME><VALUE>70 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Délka založení</NAME><VALUE>140 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Nosnost na pár</NAME><VALUE>1000 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Nosnost na kus</NAME><VALUE>500 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určeno pro nakládání do výšky</NAME><VALUE>950–1050 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Hmotnost</NAME><VALUE>21 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>rovný</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>hliník</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>101743</CODE>
+    <LOGISTIC><WEIGHT>21</WEIGHT></LOGISTIC>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>8278</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Nájezd hliníkový ALR 075-30, 3000/300 mm (2900 kg na pár)</NAME>
+    <DESCRIPTION><![CDATA[<h3>ALR 075-30 – 3000 × 300 mm, nosnost 2900 kg na pár</h3><p><strong>Pozor, cena je za jeden nájezd</strong> – pro nakládání potřebujete dva.</p><p>Rovný hliníkový nájezd s profilem vysokým 75 mm, užitnou délkou 2800 mm a užitnou šířkou 240 mm. Na ložnou plochu se zakládá v délce 200 mm a hodí se pro hranu ve výšce 750–900 mm mm. Hmotnost jednoho kusu 20 kg.</p><ul><li>nosnost páru dle rozvoru: 1000 mm → 2100 kg, 1500 mm → 2700 kg, 2000 mm → 2900 kg</li><li>uvedené hodnoty platí pro dvounápravová kolová vozidla, u pásových vozidel nebo rozvoru pod 1000 mm počítejte s dvojnásobnou rezervou</li><li>nevhodné pro vozidla s kovovými koly či pásy, silně znečištěné pneumatiky mohou poškodit povrch</li></ul><p>Rozměry se mohou lišit o ±5 mm.</p>]]></DESCRIPTION>
+    <MANUFACTURER>VAPP</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Nájezd hliníkový ALR 075-30, 3000/300 mm (2900 kg na pár) 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101746/vapp-alr-075-30-najezd-hlinikovy-3000-300-mm-2900-kg-na-par-1.jpg</IMAGE>
+      <IMAGE description="Nájezd hliníkový ALR 075-30, 3000/300 mm (2900 kg na pár) 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101746/vapp-alr-075-30-najezd-hlinikovy-3000-300-mm-2900-kg-na-par-2.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>VAPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Model</NAME><VALUE>ALR 075-30</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Celková délka</NAME><VALUE>3000 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka</NAME><VALUE>300 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Užitná šířka</NAME><VALUE>240 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Užitná délka</NAME><VALUE>2800 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Výška profilu</NAME><VALUE>75 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Délka založení</NAME><VALUE>200 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Nosnost na pár</NAME><VALUE>2900 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Nosnost na kus</NAME><VALUE>1450 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určeno pro nakládání do výšky</NAME><VALUE>750–900 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Hmotnost</NAME><VALUE>20 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>rovný</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>hliník</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>101746</CODE>
+    <LOGISTIC><WEIGHT>20</WEIGHT></LOGISTIC>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>7700</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Nájezd hliníkový ALR 115-25, 2500/350 mm (4000 kg na pár)</NAME>
+    <DESCRIPTION><![CDATA[<h3>ALR 115-25 – 2500 × 350 mm, nosnost 4000 kg na pár</h3><p><strong>Pozor, cena je za jeden nájezd</strong> – pro nakládání potřebujete dva.</p><p>Rovný hliníkový nájezd s profilem vysokým 115 mm, užitnou délkou 2340 mm a užitnou šířkou 290 mm. Na ložnou plochu se zakládá v délce 160 mm a hodí se pro hranu ve výšce 600–750 mm mm. Hmotnost jednoho kusu 23 kg.</p><ul><li>nosnost páru dle rozvoru: 1000 mm → 3300 kg, 1500 mm → 3900 kg, 2000 mm → 4000 kg</li><li>uvedené hodnoty platí pro dvounápravová kolová vozidla, u pásových vozidel nebo rozvoru pod 1000 mm počítejte s dvojnásobnou rezervou</li><li>nevhodné pro vozidla s kovovými koly či pásy, silně znečištěné pneumatiky mohou poškodit povrch</li></ul><p>Rozměry se mohou lišit o ±5 mm.</p>]]></DESCRIPTION>
+    <MANUFACTURER>VAPP</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Nájezd hliníkový ALR 115-25, 2500/350 mm (4000 kg na pár) 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101753/vapp-alr-115-25-najezd-hlinikovy-2500-350-mm-4000-kg-na-par-1.jpg</IMAGE>
+      <IMAGE description="Nájezd hliníkový ALR 115-25, 2500/350 mm (4000 kg na pár) 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101753/vapp-alr-115-25-najezd-hlinikovy-2500-350-mm-4000-kg-na-par-2.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>VAPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Model</NAME><VALUE>ALR 115-25</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Celková délka</NAME><VALUE>2500 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka</NAME><VALUE>350 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Užitná šířka</NAME><VALUE>290 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Užitná délka</NAME><VALUE>2340 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Výška profilu</NAME><VALUE>115 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Délka založení</NAME><VALUE>160 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Nosnost na pár</NAME><VALUE>4000 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Nosnost na kus</NAME><VALUE>2000 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určeno pro nakládání do výšky</NAME><VALUE>600–750 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Hmotnost</NAME><VALUE>23 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>rovný</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>hliník</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>101753</CODE>
+    <LOGISTIC><WEIGHT>23</WEIGHT></LOGISTIC>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>7843</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Nájezd hliníkový ALR 115-30, 3000/350 mm (3710 kg na pár)</NAME>
+    <DESCRIPTION><![CDATA[<p>Lehký hliníkový nájezd ALR 115-30 o délce 3000 mm a šířce 350 mm. Pár unese až <strong>3710 kg</strong>, přitom jeden kus váží jen 26 kg.</p><ul><li>užitná plocha 2840 × 290 mm, výška profilu 115 mm</li><li>délka založení na ložnou plochu 160 mm</li><li>vhodný pro nakládání do výšky 750–900 mm mm</li></ul><p>Nosnost páru podle rozvoru vozidla: 1000 mm → 3080 kg, 1500 mm → 3710 kg, 2000 mm → 3710 kg. Platí pro kolová vozidla se dvěma nápravami – pro pásové stroje nebo rozvor pod 1000 mm volte nájezdy s dvojnásobnou nosností. Nájezd není určen pro kovová kola ani kovové pásy; kameny ve vzorku pneumatik mohou poškodit povrch.</p><p><strong>Cena platí za 1 kus</strong>, k nakládání objednejte 2 ks. Tolerance rozměrů ±5 mm.</p>]]></DESCRIPTION>
+    <MANUFACTURER>VAPP</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Nájezd hliníkový ALR 115-30, 3000/350 mm (3710 kg na pár) 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101754/vapp-alr-115-30-najezd-hlinikovy-3000-350-mm-3710-kg-na-par-1.jpg</IMAGE>
+      <IMAGE description="Nájezd hliníkový ALR 115-30, 3000/350 mm (3710 kg na pár) 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101754/vapp-alr-115-30-najezd-hlinikovy-3000-350-mm-3710-kg-na-par-2.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>VAPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Model</NAME><VALUE>ALR 115-30</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Celková délka</NAME><VALUE>3000 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka</NAME><VALUE>350 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Užitná šířka</NAME><VALUE>290 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Užitná délka</NAME><VALUE>2840 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Výška profilu</NAME><VALUE>115 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Délka založení</NAME><VALUE>160 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Nosnost na pár</NAME><VALUE>3710 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Nosnost na kus</NAME><VALUE>1855 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určeno pro nakládání do výšky</NAME><VALUE>750–900 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Hmotnost</NAME><VALUE>26 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>rovný</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>hliník</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>101754</CODE>
+    <LOGISTIC><WEIGHT>26</WEIGHT></LOGISTIC>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>9438</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
 </SHOP>
