@@ -1,18 +1,13 @@
 {
- "100398": {
-  "name": "Svítilna boční obrysová GMAK G17 s odrazkou",
-  "price": 139,
-  "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-gmak-g17-s-odrazkou/"
+ "100259": {
+  "name": "Svítilna doplňková obrysová LED WAS 296BC, 12-24V, P/L 78 mm",
+  "price": 293,
+  "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-was-296bc--12-24v--p-l-78-mm/"
  },
  "100486": {
   "name": "Svítilna doplňková obrysová LED Fristom FT-038 I (12-36V) na držáku",
   "price": 243,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-038-i--12-36v--na-drzaku/"
- },
- "100523": {
-  "name": "Svítilna přední obrysová LED GMAK G17, 12-24V, s odrazkou, QS150",
-  "price": 329,
-  "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-gmak-g17--12-24v--s-odrazkou--qs150/"
  },
  "100558": {
   "name": "Svítilna zadní obrysová LED WAS W97.1, 12–24 V, plochá",
@@ -24,6 +19,11 @@
   "price": 186,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-jokon-plr-130-wp--s-odrazkou--drzak--leva/"
  },
+ "100737": {
+  "name": "Winterhoff pant bočnic BSCH 10-270 mm – horní díl",
+  "price": 171,
+  "url": "https://www.w-trailers.cz/winterhoff-pant-bocnic-bsch-10-270-mm-horni-dil/"
+ },
  "100756": {
   "name": "Závěr bočnic – přezka BV 70-1 (bez protikusu, bez pojistky)",
   "price": 116,
@@ -33,6 +33,16 @@
   "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Levá, 12-36V s kabelem",
   "price": 321,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-140-a-leva--12-36v-s-kabelem/"
+ },
+ "100840": {
+  "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Pravá, 12-36V s kabelem",
+  "price": 321,
+  "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-140-a-prava--12-36v-s-kabelem/"
+ },
+ "100950": {
+  "name": "Svítilna boční obrysová LED Fristom FT-004 Z, s odrazkou, QS150",
+  "price": 198,
+  "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-fristom-ft-004-z--s-odrazkou--qs150/"
  },
  "101197": {
   "name": "AL-KO UK 53 K-2 klín zakládací žlutý, plastový",
@@ -44,10 +54,15 @@
   "price": 231,
   "url": "https://www.w-trailers.cz/upinaci-popruh-s-racnou-vapp-35-mm--delka-6-m--nosnost-2-t--dvojite-haky/"
  },
- "101737": {
-  "name": "ALR 065-25 Nájezd hliníkový 2500/300 mm (2600 kg na pár)",
-  "price": 6160,
-  "url": "https://www.w-trailers.cz/alr-065-25-najezd-hlinikovy-2500-300-mm--2600-kg-na-par-/"
+ "101894": {
+  "name": "Svítilna Fristom FT-270 sdružená LED 12V, L-BL/BR/KO/ML/RZ, int. kontrolbox, baj5, IP68",
+  "price": 998,
+  "url": "https://www.w-trailers.cz/svitilna-fristom-ft-270-sdruzena-led-12v--l-bl-br-ko-ml-rz--int--kontrolbox--baj5--ip68/"
+ },
+ "101895": {
+  "name": "Svítilna Fristom FT-270 sdružená LED 12V, P-BL/BR/KO/CO/RZ, int. kontrolbox, baj5, IP68",
+  "price": 998,
+  "url": "https://www.w-trailers.cz/svitilna-fristom-ft-270-sdruzena-led-12v--p-bl-br-ko-co-rz--int--kontrolbox--baj5--ip68/"
  },
  "102029": {
   "name": "Disk 5Jx13 ET30 (112x5)",
@@ -64,10 +79,25 @@
   "price": 1540,
   "url": "https://www.w-trailers.cz/kolo-155-70-r13-74n-kenda-kargotrail-3g--375-kg-4j--et30--100x4-m-s/"
  },
+ "110258": {
+  "name": "AL-KO UK 46 držák klínu zakládacího, pozink",
+  "price": 213,
+  "url": "https://www.w-trailers.cz/al-ko-uk-46-drzak-klinu-zakladaciho--pozink/"
+ },
  "110434": {
   "name": "Svítilna přední obrysová LED Fristom MD-013, 12-36V, s odrazkou",
   "price": 155,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-md-013--12-36v--s-odrazkou/"
+ },
+ "160500": {
+  "name": "Svítilna přední obrysová LED Fristom FT-060, 12-36V",
+  "price": 132,
+  "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-ft-060--12-36v/"
+ },
+ "260205": {
+  "name": "Svítilna doplňková obrysová LED Lucidity 26560K, 12-24V, L/P, závěsná, QS150",
+  "price": 422,
+  "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-lucidity-26560k--12-24v--l-p--zavesna--qs150/"
  },
  "40051": {
   "name": "Popruh k navijáku 45 mm/7 m (včetně háku, do 850 kg)",
@@ -88,6 +118,11 @@
   "name": "Krytka náboje AL-KO-Optima, plastová",
   "price": 146,
   "url": "https://www.w-trailers.cz/krytka-naboje-al-ko-optima--plastova/"
+ },
+ "809010": {
+  "name": "Svítilna přední obrysová AJ.BA FA09",
+  "price": 127,
+  "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-aj-ba-fa09/"
  },
  "90327": {
   "name": "Lanovod brzdový KNOTT nerez 1030/1220 mm, rychlomont. (s čočkou)",

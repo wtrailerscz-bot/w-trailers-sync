@@ -1,0 +1,76 @@
+{
+ "code": "101746",
+ "status": "ready",
+ "prepared": "2026-12-18",
+ "name": "Nájezd hliníkový ALR 075-30, 3000/300 mm (2900 kg na pár)",
+ "brand": "VAPP",
+ "category_path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
+ "price": 7700,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "20",
+ "images": [
+  "images/101746/vapp-alr-075-30-najezd-hlinikovy-3000-300-mm-2900-kg-na-par-1.jpg",
+  "images/101746/vapp-alr-075-30-najezd-hlinikovy-3000-300-mm-2900-kg-na-par-2.jpg"
+ ],
+ "description_html": "<h3>ALR 075-30 – 3000 × 300 mm, nosnost 2900 kg na pár</h3><p><strong>Pozor, cena je za jeden nájezd</strong> – pro nakládání potřebujete dva.</p><p>Rovný hliníkový nájezd s profilem vysokým 75 mm, užitnou délkou 2800 mm a užitnou šířkou 240 mm. Na ložnou plochu se zakládá v délce 200 mm a hodí se pro hranu ve výšce 750–900 mm mm. Hmotnost jednoho kusu 20 kg.</p><ul><li>nosnost páru dle rozvoru: 1000 mm → 2100 kg, 1500 mm → 2700 kg, 2000 mm → 2900 kg</li><li>uvedené hodnoty platí pro dvounápravová kolová vozidla, u pásových vozidel nebo rozvoru pod 1000 mm počítejte s dvojnásobnou rezervou</li><li>nevhodné pro vozidla s kovovými koly či pásy, silně znečištěné pneumatiky mohou poškodit povrch</li></ul><p>Rozměry se mohou lišit o ±5 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "ALR 075-30"
+  ],
+  [
+   "Celková délka",
+   "3000 mm"
+  ],
+  [
+   "Šířka",
+   "300 mm"
+  ],
+  [
+   "Užitná šířka",
+   "240 mm"
+  ],
+  [
+   "Užitná délka",
+   "2800 mm"
+  ],
+  [
+   "Výška profilu",
+   "75 mm"
+  ],
+  [
+   "Délka založení",
+   "200 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "2900 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "1450 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "750–900 mm"
+  ],
+  [
+   "Hmotnost",
+   "20 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Nesoulad užitné šířky: tabulka 280 mm, nákres 240 mm – použito 240 mm podle nákresu. Založení: tabulka 200 mm, obecný text „cca 130 mm“ – použita tabulka. Interní kód RA… nepoužit. Druhá fotka je nákres."
+}

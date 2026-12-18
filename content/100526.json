@@ -1,0 +1,76 @@
+{
+ "code": "100526",
+ "status": "ready",
+ "prepared": "2026-12-18",
+ "name": "Svítilna přední obrysová LED GMAK G17, 12–24 V, s odrazkou, na držáku, konektor QS150",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 329,
+ "ean": "",
+ "manufacturer_code": "G/17/36/2",
+ "weight_kg": "",
+ "images": [
+  "images/100526/svitilna-predni-obrysova-led-gmak-g17-12-24v-s-odrazkou-na-drzaku-qs150-1.jpg",
+  "images/100526/svitilna-predni-obrysova-led-gmak-g17-12-24v-s-odrazkou-na-drzaku-qs150-rozmery.jpg"
+ ],
+ "description_html": "<h3>Bílé přední poziční světlo s držákem</h3><p>Svítilna GMAK G17 v LED verzi pro 12–24 V, osazená na plastovém držáku pro snadnou montáž na čelo přívěsu. Integrovaná odrazka zvyšuje viditelnost i bez zapnutých světel.</p><ul><li>rozměry 130 × 72 × 48 mm (s držákem)</li><li>kabel zakončený konektorem QS150 – pin + hnědý (černý), pin − modrý (bílý) vodič</li><li>sklo není vyměnitelné</li><li>pro levou i pravou stranu, homologace</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "GMAK"
+  ],
+  [
+   "Kód výrobce",
+   "G/17/36/2"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel s konektorem QS150"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "130 × 72 × 48 mm"
+  ],
+  [
+   "Uchycení",
+   "plastový držák"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Soubor -rozmery je ve skutečnosti fotka zadní strany držáku, ne nákres. Hmotnost u dodavatele 0 – nevyplněna."
+}

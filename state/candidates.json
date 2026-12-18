@@ -1,4 +1,26 @@
 {
+ "100044": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-gmak-g17-s-odrazkou-p32202/?vid=297",
+  "name": "Svítilna přední obrysová GMAK G17, s odrazkou",
+  "price": 120,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
  "100369": {
   "avail": "Skladem > 10 ks",
   "href": "/kabel-propojovaci-1-m-zakonceni-qs150-tesat-p351/",
@@ -12,18 +34,71 @@
   "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
   "vapp_category_name": "Propojovací kabely a příslušenství"
  },
- "100734": {
+ "100524": {
   "avail": "Skladem > 10 ks",
-  "href": "/cep-pantu-bschg-10-17-a-s-dirou-pro-zavlacku-p1040/",
-  "name": "Čep pantu BSCHG 10-17-A (s dírou pro závlačku)",
-  "price": 71,
+  "href": "/svitilna-obrysova-led-gmak-g17-12-24v-s-odrazkou-qs150-p32203/?vid=4462",
+  "name": "Svítilna boční obrysová LED GMAK G17, 12-24V, s odrazkou, QS150",
+  "price": 408,
   "shop_categories": [
    {
-    "path": "Náhradní díly pro přívěsy > Uzávěry a panty"
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
    }
   ],
-  "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
-  "vapp_category_name": "Panty bočnic"
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100525": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-bocni-obrysova-led-gmak-g17-s-odrazkou-na-drzaku-qs150-p4463/",
+  "name": "Svítilna boční obrysová LED GMAK G17, s odrazkou,  na držáku, QS150",
+  "price": 330,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
+ "100526": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-led-gmak-g17-12-24v-s-odrazkou-na-drzaku-qs150-p4464/",
+  "name": "Svítilna přední obrysová LED GMAK G17, 12-24V, s odrazkou, na držáku, QS150",
+  "price": 329,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
  },
  "101345": {
   "avail": "Skladem > 10 ks",
@@ -38,18 +113,69 @@
   "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
   "vapp_category_name": "Panty bočnic"
  },
- "110320": {
+ "101743": {
   "avail": "Skladem > 10 ks",
-  "href": "/lokhen-nano-klin-zakladaci-plastovy-p4912/",
-  "name": "Lokhen Nano klín zakládací, plastový",
-  "price": 71,
+  "href": "/vapp-alr-070-35-najezd-hlinikovy-3500-300-mm-1000-kg-na-par-p32921/",
+  "name": "VAPP ALR 070-35 Nájezd hliníkový 3500/300 mm (1000 kg na pár)",
+  "price": 278,
   "shop_categories": [
    {
-    "path": "Náhradní díly pro přívěsy > Klíny a držáky"
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Ocelové nájezdy"
    }
   ],
-  "vapp_category": "https://www.vapp.cz/zakladaci-kliny-c607/",
-  "vapp_category_name": "Zakládací klíny"
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101746": {
+  "avail": "Skladem > 10 ks",
+  "href": "/vapp-alr-075-30-najezd-hlinikovy-3000-300-mm-2900-kg-na-par-p32924/",
+  "name": "VAPP ALR 075-30 Nájezd hliníkový 3000/300 mm (2900 kg na pár)",
+  "price": 700,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101753": {
+  "avail": "Skladem > 10 ks",
+  "href": "/vapp-alr-115-25-najezd-hlinikovy-2500-350-mm-4000-kg-na-par-p32931/",
+  "name": "VAPP ALR 115-25 Nájezd hliníkový 2500/350 mm (4000 kg na pár)",
+  "price": 843,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
+ },
+ "101754": {
+  "avail": "Skladem > 10 ks",
+  "href": "/vapp-alr-115-30-najezd-hlinikovy-3000-350-mm-3710-kg-na-par-p32932/",
+  "name": "VAPP ALR 115-30 Nájezd hliníkový 3000/350 mm (3710 kg na pár)",
+  "price": 438,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Nájezdy > Ocelové nájezdy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
+  "vapp_category_name": "Nájezdy a rampy"
  },
  "110362": {
   "avail": "Skladem > 10 ks",

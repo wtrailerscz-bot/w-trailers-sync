@@ -1,0 +1,76 @@
+{
+ "code": "100525",
+ "status": "ready",
+ "prepared": "2026-12-18",
+ "name": "Svítilna boční obrysová LED GMAK G17 s odrazkou, na držáku, konektor QS150",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+ "price": 330,
+ "ean": "",
+ "manufacturer_code": "G/17/52",
+ "weight_kg": "0.084",
+ "images": [
+  "images/100525/svitilna-bocni-obrysova-led-gmak-g17-s-odrazkou-na-drzaku-qs150-1.jpg",
+  "images/100525/svitilna-bocni-obrysova-led-gmak-g17-s-odrazkou-na-drzaku-qs150-2.jpg"
+ ],
+ "description_html": "<p>LED boční obrysovka GMAK G17 dodávaná rovnou na <strong>plastovém držáku</strong> – stačí ji přišroubovat na rám nebo bočnici. Svítí oranžově, napětí 12–24 V, odrazka je součástí tělesa.</p><ul><li>připojení kabelem s konektorem QS150 (pin + hnědý/černý vodič, pin − modrý/bílý vodič)</li><li>rozměry svítilny 79 × 45 × 22 mm, hmotnost 84 g</li><li>sklo není vyměnitelné, LED vydrží celou životnost svítilny</li><li>univerzální pro levou i pravou stranu, homologovaná</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "GMAK"
+  ],
+  [
+   "Kód výrobce",
+   "G/17/52"
+  ],
+  [
+   "Funkce",
+   "boční obrysová"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel s konektorem QS150"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "79 × 45 × 22 mm"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Uchycení",
+   "plastový držák"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Délka kabelu u dodavatele „15 m“ – zjevně chybně (na fotce krátký kabel), nevyplněna."
+}

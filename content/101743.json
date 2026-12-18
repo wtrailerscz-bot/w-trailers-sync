@@ -1,0 +1,76 @@
+{
+ "code": "101743",
+ "status": "ready",
+ "prepared": "2026-12-18",
+ "name": "Nájezd hliníkový ALR 070-35, 3500/300 mm (1000 kg na pár)",
+ "brand": "VAPP",
+ "category_path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
+ "price": 8278,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "21",
+ "images": [
+  "images/101743/vapp-alr-070-35-najezd-hlinikovy-3500-300-mm-1000-kg-na-par-1.jpg",
+  "images/101743/vapp-alr-070-35-najezd-hlinikovy-3500-300-mm-1000-kg-na-par-2.jpg"
+ ],
+ "description_html": "<p>Lehký hliníkový nájezd ALR 070-35 o délce 3500 mm a šířce 300 mm. Pár unese až <strong>1000 kg</strong>, přitom jeden kus váží jen 21 kg.</p><ul><li>užitná plocha 3360 × 250 mm, výška profilu 70 mm</li><li>délka založení na ložnou plochu 140 mm</li><li>vhodný pro nakládání do výšky 950–1050 mm mm</li></ul><p>Nosnost páru podle rozvoru vozidla: 1000 mm → 750 kg, 1500 mm → 850 kg, 2000 mm → 1000 kg. Platí pro kolová vozidla se dvěma nápravami – pro pásové stroje nebo rozvor pod 1000 mm volte nájezdy s dvojnásobnou nosností. Nájezd není určen pro kovová kola ani kovové pásy; kameny ve vzorku pneumatik mohou poškodit povrch.</p><p><strong>Cena platí za 1 kus</strong>, k nakládání objednejte 2 ks. Tolerance rozměrů ±5 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "VAPP"
+  ],
+  [
+   "Model",
+   "ALR 070-35"
+  ],
+  [
+   "Celková délka",
+   "3500 mm"
+  ],
+  [
+   "Šířka",
+   "300 mm"
+  ],
+  [
+   "Užitná šířka",
+   "250 mm"
+  ],
+  [
+   "Užitná délka",
+   "3360 mm"
+  ],
+  [
+   "Výška profilu",
+   "70 mm"
+  ],
+  [
+   "Délka založení",
+   "140 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "1000 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "500 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "950–1050 mm"
+  ],
+  [
+   "Hmotnost",
+   "21 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Výrobek VAPP (značka VAPP). Nesoulad užitné šířky: tabulka 280 mm, nákres 250 mm – použito 250 mm podle nákresu. Založení: tabulka 140 mm, obecný text „cca 130 mm“ – použita tabulka. Interní kód RA… nepoužit. Druhá fotka je nákres."
+}

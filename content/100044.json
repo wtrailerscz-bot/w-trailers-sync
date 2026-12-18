@@ -1,0 +1,84 @@
+{
+ "code": "100044",
+ "status": "ready",
+ "prepared": "2026-12-18",
+ "name": "Svítilna přední obrysová GMAK G17 s odrazkou",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 120,
+ "ean": "",
+ "manufacturer_code": "G/17/14",
+ "weight_kg": "",
+ "images": [
+  "images/100044/svitilna-predni-obrysova-gmak-g17-s-odrazkou-2.jpg",
+  "images/100044/svitilna-predni-obrysova-gmak-g17-s-odrazkou-rozmery.jpg"
+ ],
+ "description_html": "<p>Malá bílá poziční svítilna GMAK G17 na čelo přívěsu, karavanu nebo nákladního vozidla. Má <strong>vestavěnou odrazku</strong>, takže vozidlo je vidět i se zhasnutými světly.</p><ul><li>žárkové provedení pro 12 i 24 V (podle použité žárovky), žárovka není v balení</li><li>plastové těleso 79 × 45 × 22 mm s vyměnitelným sklem</li><li>přívod kabelem, montáž dvěma šrouby M5 s roztečí 53 mm</li><li>lze osadit vlevo i vpravo, svítilna je homologovaná</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "GMAK"
+  ],
+  [
+   "Kód výrobce",
+   "G/17/14"
+  ],
+  [
+   "Funkce",
+   "přední obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovky)"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "79 × 45 × 22 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "53 mm"
+  ],
+  [
+   "Uchycení",
+   "2× šroub M5"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ano"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": "Fotka -1 vynechána – je na ní oranžová (boční) varianta svítilny. Hmotnost u dodavatele 0 – nevyplněna."
+}
