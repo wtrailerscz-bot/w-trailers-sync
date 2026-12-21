@@ -1,0 +1,86 @@
+{
+ "code": "80058",
+ "status": "review",
+ "prepared": "2026-12-21",
+ "name": "Tažná spojka KNOTT KQ14-B, 1400 kg, 60x60 mm, H12V12",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Tažné spojky > Pro nebržděné přívěsy",
+ "price": 1051,
+ "ean": "",
+ "manufacturer_code": "6E0042.006",
+ "weight_kg": "",
+ "images": [
+  "images/80058/tazna-spojka-knott-kq14-b-1400-kg-60x60-mm-h12v12-1.jpg",
+  "images/80058/tazna-spojka-knott-kq14-b-1400-kg-60x60-mm-h12v12-2.jpg",
+  "images/80058/tazna-spojka-knott-kq14-b-1400-kg-60x60-mm-h12v12-3.jpg",
+  "images/80058/tazna-spojka-knott-kq14-b-1400-kg-60x60-mm-h12v12-4.jpg"
+ ],
+ "description_html": "<p>Tažná spojka <strong>KNOTT KQ14-B</strong> pro nebržděné přívěsy do celkové hmotnosti 1400 kg. Montuje se na jekl 60 × 60 mm a je určena pro tažnou kouli o průměru 50 mm.</p><ul><li>max. svislé zatížení 100 kg, hodnota D 13,2 kN</li><li>uchycení 2× horizontálně a 2× vertikálně šrouby M12, rozteč otvorů v obou směrech 90 mm</li><li>lisovaný ocelový plech, homologace E1 55R-01 0505</li></ul><p>Zámek není součástí dodávky.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KNOTT"
+  ],
+  [
+   "Kód výrobce",
+   "6E0042.006"
+  ],
+  [
+   "Pro přívěsy",
+   "nebrzděné"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "1400 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "100 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "13,2 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Profil",
+   "jekl"
+  ],
+  [
+   "Montáž na",
+   "jekl 60 × 60 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "90 mm"
+  ],
+  [
+   "Horizontální šrouby",
+   "M12"
+  ],
+  [
+   "Vertikální šrouby",
+   "M12"
+  ],
+  [
+   "Otvory pro uchycení",
+   "2× horizontálně, 2× vertikálně"
+  ],
+  [
+   "Materiál",
+   "ocelový plech"
+  ],
+  [
+   "Homologace",
+   "E1 55R-01 0505"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ]
+ ],
+ "notes": "Na fotkách 1–3 je spojka na podstavci s viditelným nápisem VAPP – nutno vyměnit/retušovat fotky."
+}

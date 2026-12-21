@@ -1,0 +1,80 @@
+{
+ "code": "101757",
+ "status": "review",
+ "prepared": "2026-12-21",
+ "name": "Nájezd hliníkový Karox ALR 115-35, 3500/350 mm (3500 kg na pár)",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
+ "price": 10231,
+ "ean": "",
+ "manufacturer_code": "RA.115X35 NB",
+ "weight_kg": "30",
+ "images": [
+  "images/101757/karox-alr-115-35-najezd-hlinikovy-3500-350-mm-3500-kg-na-par-1.jpg",
+  "images/101757/karox-alr-115-35-najezd-hlinikovy-3500-350-mm-3500-kg-na-par-2.jpg"
+ ],
+ "description_html": "<h3>Karox ALR 115-35 – robustní nájezd pro těžší techniku</h3><p>Hliníkový nájezd délky 3500 mm a šířky 350 mm s vysokým profilem 115 mm. Pár nájezdů unese až <strong>3500 kg</strong> (1750 kg na kus), jeden kus přitom váží jen 30 kg. Vhodný pro nakládání na ložnou plochu ve výšce 950–1050 mm.</p><ul><li>užitná plocha 3340 × 330 mm</li><li>rovné provedení</li><li>nosnost páru podle rozvoru vozidla: 1000 mm → 2600 kg, 1500 mm → 3100 kg, 2000 mm → 3500 kg</li></ul><p>Nosnosti platí pro dvounápravová kolová vozidla. Pro pásové stroje nebo kolová vozidla s rozvorem pod 1000 mm zvolte nájezdy s dvojnásobnou nosností, jinak hrozí lokální přetížení. Nájezd není určen pro kovová kola ani kovové pásy a silně znečištěné pneumatiky (kameny ve vzorku) mohou poškodit jeho povrch. Rozměry se mohou lišit o ±5 mm.</p><p><strong>Cena je za 1 kus</strong> – k nakládání objednejte pár.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "KAROX"
+  ],
+  [
+   "Kód výrobce",
+   "RA.115X35 NB"
+  ],
+  [
+   "Model",
+   "ALR 115-35"
+  ],
+  [
+   "Celková délka",
+   "3500 mm"
+  ],
+  [
+   "Šířka",
+   "350 mm"
+  ],
+  [
+   "Užitná šířka",
+   "330 mm"
+  ],
+  [
+   "Užitná délka",
+   "3340 mm"
+  ],
+  [
+   "Výška profilu",
+   "115 mm"
+  ],
+  [
+   "Délka založení",
+   "160 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "3500 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "1750 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "950–1050 mm"
+  ],
+  [
+   "Hmotnost",
+   "30 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Hlavní fotka je silně vybledlá, nájezd na ní téměř není vidět – zkontrolovat/vyměnit. Délka založení: tabulka 160 mm, text dodavatele cca 130 mm (v parametrech 160 mm)."
+}

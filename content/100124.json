@@ -1,0 +1,86 @@
+{
+ "code": "100124",
+ "status": "ready",
+ "prepared": "2026-12-21",
+ "name": "Svítilna doplňková obrysová Jokon SPL 2010, bílé tělo, 12/24 V",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+ "price": 173,
+ "ean": "",
+ "manufacturer_code": "12.0013.020/TR",
+ "weight_kg": "",
+ "images": [
+  "images/100124/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-1.jpg",
+  "images/100124/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-2.jpg",
+  "images/100124/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-3.jpg",
+  "images/100124/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-rozmery.jpg"
+ ],
+ "description_html": "<p>Kompaktní obrysová svítilna <strong>Jokon SPL 2010</strong> v oválném provedení s bílým tělem. Jedna strana svítí bíle dopředu, druhá červeně dozadu – svítilna tak plní funkci přední i zadní obrysové svítilny a hodí se na levou i pravou stranu vozidla.</p><p>Je homologovaná, připojení vede přes průchodku a pracuje se žárovkou C5W ve verzi 12 V i 24 V. <strong>Žárovky nejsou součástí balení.</strong> Rozměry 39 × 124 × 32 mm, rozteč montážních otvorů 83 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Jokon"
+  ],
+  [
+   "Kód výrobce",
+   "12.0013.020/TR"
+  ],
+  [
+   "Funkce",
+   "přední a zadní obrysová"
+  ],
+  [
+   "Provedení",
+   "žárovkové"
+  ],
+  [
+   "Napětí",
+   "12/24 V (dle žárovky)"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "průchodka"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "39 × 124 × 32 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "83 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ne"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "ano"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Žárovka",
+   "C5W"
+  ],
+  [
+   "Žárovka v balení",
+   "ne"
+  ],
+  [
+   "Neon efekt",
+   "ne"
+  ]
+ ],
+ "notes": ""
+}

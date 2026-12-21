@@ -1,0 +1,80 @@
+{
+ "code": "101913",
+ "status": "ready",
+ "prepared": "2026-12-21",
+ "name": "Nájezd hliníkový Karox ALR 087-26U, 2560/300 mm (3380 kg na pár), UNSINN UDK",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
+ "price": 8195,
+ "ean": "",
+ "manufacturer_code": "RA.87X2560X300 NB (UNSINN.UDK)",
+ "weight_kg": "20",
+ "images": [
+  "images/101913/karox-alr-087-26u-najezd-hlinikovy-2560-300-mm-3380-kg-na-par-unsinn-udk-1.jpg",
+  "images/101913/karox-alr-087-26u-najezd-hlinikovy-2560-300-mm-3380-kg-na-par-unsinn-udk-2.jpg"
+ ],
+ "description_html": "<p>Lehký a přitom velmi nosný nájezd <strong>Karox ALR 087-26U</strong> (provedení UNSINN UDK) z hliníkových profilů. Při délce 2560 mm a šířce 300 mm váží jeden kus pouhých 20 kg, pár přesto unese až <strong>3380 kg</strong>. Ideální pro nakládání do výšky 600–750 mm.</p><p>Nosnost páru podle rozvoru nakládaného vozidla:</p><ul><li>1000 mm – 3000 kg</li><li>1250 mm – 3380 kg</li><li>2000 mm – 3380 kg</li></ul><p>Údaje platí pro kolová vozidla se dvěma nápravami; u pásových vozidel nebo rozvoru kratšího než 1000 mm počítejte s nájezdy dvojnásobné nosnosti. Nevhodné pro kovová kola a kovové pásy. Užitná plocha 2400 × 280 mm, výška profilu 87 mm, tolerance rozměrů ±5 mm.</p><p><strong>Uvedená cena platí za jeden nájezd.</strong></p>",
+ "params": [
+  [
+   "Výrobce",
+   "KAROX"
+  ],
+  [
+   "Kód výrobce",
+   "RA.87X2560X300 NB (UNSINN.UDK)"
+  ],
+  [
+   "Model",
+   "ALR 087-26U"
+  ],
+  [
+   "Celková délka",
+   "2560 mm"
+  ],
+  [
+   "Šířka",
+   "300 mm"
+  ],
+  [
+   "Užitná šířka",
+   "280 mm"
+  ],
+  [
+   "Užitná délka",
+   "2400 mm"
+  ],
+  [
+   "Výška profilu",
+   "87 mm"
+  ],
+  [
+   "Délka založení",
+   "160 mm"
+  ],
+  [
+   "Nosnost na pár",
+   "3380 kg"
+  ],
+  [
+   "Nosnost na kus",
+   "1690 kg"
+  ],
+  [
+   "Určeno pro nakládání do výšky",
+   "600–750 mm"
+  ],
+  [
+   "Hmotnost",
+   "20 kg"
+  ],
+  [
+   "Provedení",
+   "rovný"
+  ],
+  [
+   "Materiál",
+   "hliník"
+  ]
+ ],
+ "notes": "Délka založení: tabulka 160 mm, text dodavatele cca 130 mm (v parametrech 160 mm)."
+}

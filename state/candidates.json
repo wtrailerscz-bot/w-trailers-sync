@@ -1,9 +1,9 @@
 {
- "100044": {
+ "100124": {
   "avail": "Skladem > 10 ks",
-  "href": "/svitilna-obrysova-gmak-g17-s-odrazkou-p32202/?vid=297",
-  "name": "Svítilna přední obrysová GMAK G17, s odrazkou",
-  "price": 120,
+  "href": "/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-p1107/",
+  "name": "Svítilna doplňková obrysová Jokon SPL 2010 (bílé tělo)",
+  "price": 173,
   "shop_categories": [
    {
     "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
@@ -34,72 +34,6 @@
   "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
   "vapp_category_name": "Propojovací kabely a příslušenství"
  },
- "100524": {
-  "avail": "Skladem > 10 ks",
-  "href": "/svitilna-obrysova-led-gmak-g17-12-24v-s-odrazkou-qs150-p32203/?vid=4462",
-  "name": "Svítilna boční obrysová LED GMAK G17, 12-24V, s odrazkou, QS150",
-  "price": 408,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
-  "vapp_category_name": "Obrysové svítilny"
- },
- "100525": {
-  "avail": "Skladem > 10 ks",
-  "href": "/svitilna-bocni-obrysova-led-gmak-g17-s-odrazkou-na-drzaku-qs150-p4463/",
-  "name": "Svítilna boční obrysová LED GMAK G17, s odrazkou,  na držáku, QS150",
-  "price": 330,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
-  "vapp_category_name": "Obrysové svítilny"
- },
- "100526": {
-  "avail": "Skladem > 10 ks",
-  "href": "/svitilna-predni-obrysova-led-gmak-g17-12-24v-s-odrazkou-na-drzaku-qs150-p4464/",
-  "name": "Svítilna přední obrysová LED GMAK G17, 12-24V, s odrazkou, na držáku, QS150",
-  "price": 329,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
-  "vapp_category_name": "Obrysové svítilny"
- },
  "101345": {
   "avail": "Skladem > 10 ks",
   "href": "/ulozeni-pantu-bocnic-na-sklopne-privesy-p3s-p1s-pvs-p12217/",
@@ -113,11 +47,11 @@
   "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
   "vapp_category_name": "Panty bočnic"
  },
- "101743": {
+ "101757": {
   "avail": "Skladem > 10 ks",
-  "href": "/vapp-alr-070-35-najezd-hlinikovy-3500-300-mm-1000-kg-na-par-p32921/",
-  "name": "VAPP ALR 070-35 Nájezd hliníkový 3500/300 mm (1000 kg na pár)",
-  "price": 278,
+  "href": "/karox-alr-115-35-najezd-hlinikovy-3500-350-mm-3500-kg-na-par-p32934/",
+  "name": "Karox ALR 115-35 Nájezd hliníkový 3500/350 mm (3500 kg na pár)",
+  "price": 231,
   "shop_categories": [
    {
     "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
@@ -129,43 +63,11 @@
   "vapp_category": "https://www.vapp.cz/najezdy-c584/",
   "vapp_category_name": "Nájezdy a rampy"
  },
- "101746": {
+ "101913": {
   "avail": "Skladem > 10 ks",
-  "href": "/vapp-alr-075-30-najezd-hlinikovy-3000-300-mm-2900-kg-na-par-p32924/",
-  "name": "VAPP ALR 075-30 Nájezd hliníkový 3000/300 mm (2900 kg na pár)",
-  "price": 700,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Nájezdy > Ocelové nájezdy"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
-  "vapp_category_name": "Nájezdy a rampy"
- },
- "101753": {
-  "avail": "Skladem > 10 ks",
-  "href": "/vapp-alr-115-25-najezd-hlinikovy-2500-350-mm-4000-kg-na-par-p32931/",
-  "name": "VAPP ALR 115-25 Nájezd hliníkový 2500/350 mm (4000 kg na pár)",
-  "price": 843,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Nájezdy > Ocelové nájezdy"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/najezdy-c584/",
-  "vapp_category_name": "Nájezdy a rampy"
- },
- "101754": {
-  "avail": "Skladem > 10 ks",
-  "href": "/vapp-alr-115-30-najezd-hlinikovy-3000-350-mm-3710-kg-na-par-p32932/",
-  "name": "VAPP ALR 115-30 Nájezd hliníkový 3000/350 mm (3710 kg na pár)",
-  "price": 438,
+  "href": "/karox-alr-087-26u-najezd-hlinikovy-2560-300-mm-3380-kg-na-par-unsinn-udk-p33977/",
+  "name": "Karox ALR 087-26U Nájezd hliníkový 2560/300 mm (3380 kg na pár) UNSINN UDK",
+  "price": 195,
   "shop_categories": [
    {
     "path": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy"
@@ -208,5 +110,21 @@
   ],
   "vapp_category": "https://www.vapp.cz/najezdy-c584/",
   "vapp_category_name": "Nájezdy a rampy"
+ },
+ "80058": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-knott-kq14-b-1400-kg-60x60-mm-h12v12-p6779/",
+  "name": "Tažná spojka KNOTT KQ14-B, 1400 kg, 60x60 mm, H12V12",
+  "price": 51,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
  }
 }

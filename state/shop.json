@@ -69,6 +69,13 @@
   "price": 146,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-promot-lo110/"
  },
+ "100044": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+  "name": "Svítilna přední obrysová GMAK G17 s odrazkou",
+  "price": 120,
+  "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-gmak-g17-s-odrazkou/"
+ },
  "100046": {
   "avail": "Skladem",
   "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny",
@@ -427,8 +434,7 @@
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-was-w21-7rf-299bc--12-24v--prava-108-mm/"
  },
  "100259": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+  "avail": "Skryto",
   "name": "Svítilna doplňková obrysová LED WAS 296BC, 12-24V, P/L 78 mm",
   "price": 293,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-was-296bc--12-24v--p-l-78-mm/"
@@ -609,7 +615,8 @@
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-gmak-g06-2/"
  },
  "100398": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
   "name": "Svítilna boční obrysová GMAK G17 s odrazkou",
   "price": 139,
   "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-gmak-g17-s-odrazkou/"
@@ -705,10 +712,32 @@
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-038-ii--12-36v--na-drzaku--kabel-qs75/"
  },
  "100523": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
   "name": "Svítilna přední obrysová LED GMAK G17, 12-24V, s odrazkou, QS150",
   "price": 329,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-gmak-g17--12-24v--s-odrazkou--qs150/"
+ },
+ "100524": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+  "name": "Svítilna boční obrysová LED GMAK G17, 12–24 V, s odrazkou, konektor QS150",
+  "price": 408,
+  "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-gmak-g17-12-24-v-s-odrazkou-konektor-qs150/"
+ },
+ "100525": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+  "name": "Svítilna boční obrysová LED GMAK G17 s odrazkou, na držáku, konektor QS150",
+  "price": 330,
+  "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-gmak-g17-s-odrazkou-na-drzaku-konektor-qs150/"
+ },
+ "100526": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+  "name": "Svítilna přední obrysová LED GMAK G17, 12–24 V, s odrazkou, na držáku, konektor QS150",
+  "price": 329,
+  "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-gmak-g17-12-24-v-s-odrazkou-na-drzaku-konektor-qs150/"
  },
  "100530": {
   "avail": "Skladem",
@@ -1052,8 +1081,7 @@
   "url": "https://www.w-trailers.cz/winterhoff-pant-bocnic-bsch-10-220-mm-horni-dil/"
  },
  "100737": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Uzávěry a panty",
+  "avail": "Skryto",
   "name": "Winterhoff pant bočnic BSCH 10-270 mm – horní díl",
   "price": 171,
   "url": "https://www.w-trailers.cz/winterhoff-pant-bocnic-bsch-10-270-mm-horni-dil/"
@@ -1232,8 +1260,7 @@
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-140-a-leva--12-36v-s-kabelem/"
  },
  "100840": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+  "avail": "Skryto",
   "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Pravá, 12-36V s kabelem",
   "price": 321,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-140-a-prava--12-36v-s-kabelem/"
@@ -1351,8 +1378,7 @@
   "url": "https://www.w-trailers.cz/zaver-bocnic---prezka-mala-knott--bez-protikusu--bez-pojistky-106-mm/"
  },
  "100950": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+  "avail": "Skryto",
   "name": "Svítilna boční obrysová LED Fristom FT-004 Z, s odrazkou, QS150",
   "price": 198,
   "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-fristom-ft-004-z--s-odrazkou--qs150/"
@@ -1923,7 +1949,8 @@
   "url": "https://www.w-trailers.cz/alr-100-26-najezd-hlinikovy-2650-320-mm--2950-kg-na-par-/"
  },
  "101737": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
   "name": "ALR 065-25 Nájezd hliníkový 2500/300 mm (2600 kg na pár)",
   "price": 6160,
   "url": "https://www.w-trailers.cz/alr-065-25-najezd-hlinikovy-2500-300-mm--2600-kg-na-par-/"
@@ -1956,6 +1983,13 @@
   "price": 6737,
   "url": "https://www.w-trailers.cz/alr-070-30-najezd-hlinikovy-3000-300-mm--1410-kg-na-par-/"
  },
+ "101743": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
+  "name": "Nájezd hliníkový ALR 070-35, 3500/300 mm (1000 kg na pár)",
+  "price": 8278,
+  "url": "https://www.w-trailers.cz/najezd-hlinikovy-alr-070-35-3500-300-mm-1000-kg-na-par/"
+ },
  "101744": {
   "avail": "Skladem",
   "category": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
@@ -1969,6 +2003,13 @@
   "name": "ALR 075-25 Nájezd hliníkový 2500/300 mm (3550 kg na pár)",
   "price": 6353,
   "url": "https://www.w-trailers.cz/alr-075-25-najezd-hlinikovy-2500-300-mm--3550-kg-na-par-/"
+ },
+ "101746": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
+  "name": "Nájezd hliníkový ALR 075-30, 3000/300 mm (2900 kg na pár)",
+  "price": 7700,
+  "url": "https://www.w-trailers.cz/najezd-hlinikovy-alr-075-30-3000-300-mm-2900-kg-na-par/"
  },
  "101748": {
   "avail": "Skladem",
@@ -2004,6 +2045,20 @@
   "name": "ALR 100-35 Nájezd hliníkový 3500/350 mm (2100 kg na pár)",
   "price": 8866,
   "url": "https://www.w-trailers.cz/alr-100-35-najezd-hlinikovy-3500-350-mm--2100-kg-na-par-/"
+ },
+ "101753": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
+  "name": "Nájezd hliníkový ALR 115-25, 2500/350 mm (4000 kg na pár)",
+  "price": 7843,
+  "url": "https://www.w-trailers.cz/najezd-hlinikovy-alr-115-25-2500-350-mm-4000-kg-na-par/"
+ },
+ "101754": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
+  "name": "Nájezd hliníkový ALR 115-30, 3000/350 mm (3710 kg na pár)",
+  "price": 9438,
+  "url": "https://www.w-trailers.cz/najezd-hlinikovy-alr-115-30-3000-350-mm-3710-kg-na-par/"
  },
  "101756": {
   "avail": "Skladem",
@@ -2160,15 +2215,13 @@
   "url": "https://www.w-trailers.cz/karox-sp50-klip-na-upinaci-popruh-50-mm/"
  },
  "101894": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny",
+  "avail": "Skryto",
   "name": "Svítilna Fristom FT-270 sdružená LED 12V, L-BL/BR/KO/ML/RZ, int. kontrolbox, baj5, IP68",
   "price": 998,
   "url": "https://www.w-trailers.cz/svitilna-fristom-ft-270-sdruzena-led-12v--l-bl-br-ko-ml-rz--int--kontrolbox--baj5--ip68/"
  },
  "101895": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny",
+  "avail": "Skryto",
   "name": "Svítilna Fristom FT-270 sdružená LED 12V, P-BL/BR/KO/CO/RZ, int. kontrolbox, baj5, IP68",
   "price": 998,
   "url": "https://www.w-trailers.cz/svitilna-fristom-ft-270-sdruzena-led-12v--p-bl-br-ko-co-rz--int--kontrolbox--baj5--ip68/"
@@ -3116,8 +3169,7 @@
   "url": "https://www.w-trailers.cz/al-ko-uk-36-drzak-klinu-zakladaciho--pozink/"
  },
  "110258": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Klíny a držáky",
+  "avail": "Skryto",
   "name": "AL-KO UK 46 držák klínu zakládacího, pozink",
   "price": 213,
   "url": "https://www.w-trailers.cz/al-ko-uk-46-drzak-klinu-zakladaciho--pozink/"
@@ -3612,8 +3664,7 @@
   "url": "https://www.w-trailers.cz/sroub-kolovy-m12-1-5-24-kuzelovy-8-8/"
  },
  "160500": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+  "avail": "Skryto",
   "name": "Svítilna přední obrysová LED Fristom FT-060, 12-36V",
   "price": 132,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-ft-060--12-36v/"
@@ -3682,8 +3733,7 @@
   "url": "https://www.w-trailers.cz/lanovod-brzdovy-al-ko-profi-long-life-530-726-mm-rychlomont-s-cockou-/"
  },
  "260205": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
+  "avail": "Skryto",
   "name": "Svítilna doplňková obrysová LED Lucidity 26560K, 12-24V, L/P, závěsná, QS150",
   "price": 422,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-lucidity-26560k--12-24v--l-p--zavesna--qs150/"
@@ -4819,8 +4869,7 @@
   "url": "https://www.w-trailers.cz/tazna-spojka-knott-kk14-b-1400-kg-45-mm-h12v12/"
  },
  "809010": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+  "avail": "Skryto",
   "name": "Svítilna přední obrysová AJ.BA FA09",
   "price": 127,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-aj-ba-fa09/"
