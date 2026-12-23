@@ -1,85 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <SHOP>
   <SHOPITEM>
-    <NAME>Svítilna doplňková obrysová Jokon SPL 2010, bílé tělo, 12/24 V</NAME>
-    <DESCRIPTION><![CDATA[<p>Kompaktní obrysová svítilna <strong>Jokon SPL 2010</strong> v oválném provedení s bílým tělem. Jedna strana svítí bíle dopředu, druhá červeně dozadu – svítilna tak plní funkci přední i zadní obrysové svítilny a hodí se na levou i pravou stranu vozidla.</p><p>Je homologovaná, připojení vede přes průchodku a pracuje se žárovkou C5W ve verzi 12 V i 24 V. <strong>Žárovky nejsou součástí balení.</strong> Rozměry 39 × 124 × 32 mm, rozteč montážních otvorů 83 mm.</p>]]></DESCRIPTION>
+    <NAME>Pneu 155/70 R13 74N Kenda KR209 Kargotrail 3G (375 kg), M+S</NAME>
+    <DESCRIPTION><![CDATA[<p>Pneumatika <strong>Kenda KR209 Kargotrail 3G</strong> v rozměru 155/70 R13 je stavěná pro přívěsy a vozíky. Má celoroční označení M+S a unese <strong>až 375 kg na kolo</strong> (index nosnosti 74) při rychlosti do 140 km/h (index N).</p><p>Nejvyšší povolený tlak huštění je 300 kPa. Podle EU štítku má palivovou účinnost třídy C, přilnavost za mokra třídy D a vnější hluk odvalování 69 dB (třída B). Pro co nejlepší vlastnosti pravidelně kontrolujte tlak v pneumatikách.</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>]]></DESCRIPTION>
     <MANUFACTURER>W trailers</MANUFACTURER>
     <SUPPLIER>W trailers</SUPPLIER>
     <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Doplňkové obrysové svítilny</DEFAULT_CATEGORY>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
     </CATEGORIES>
     <IMAGES>
-      <IMAGE description="Svítilna doplňková obrysová Jokon SPL 2010, bílé tělo, 12/24 V 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100124/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-1.jpg</IMAGE>
-      <IMAGE description="Svítilna doplňková obrysová Jokon SPL 2010, bílé tělo, 12/24 V 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100124/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-2.jpg</IMAGE>
-      <IMAGE description="Svítilna doplňková obrysová Jokon SPL 2010, bílé tělo, 12/24 V 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100124/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-3.jpg</IMAGE>
-      <IMAGE description="Svítilna doplňková obrysová Jokon SPL 2010, bílé tělo, 12/24 V 4">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100124/svitilna-doplnkova-obrysova-jokon-spl-2010-bile-telo-rozmery.jpg</IMAGE>
+      <IMAGE description="Pneu 155/70 R13 74N Kenda KR209 Kargotrail 3G (375 kg), M+S 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102659/pneu-155-70-r13-74n-kenda-kr209-kargotrail-3g-375-kg-m-s-1.jpg</IMAGE>
+      <IMAGE description="Pneu 155/70 R13 74N Kenda KR209 Kargotrail 3G (375 kg), M+S 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102659/pneu-155-70-r13-74n-kenda-kr209-kargotrail-3g-375-kg-m-s-stitek.jpg</IMAGE>
     </IMAGES>
     <TEXT_PROPERTIES>
-      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Jokon</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>12.0013.020/TR</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>přední a zadní obrysová</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>žárovkové</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12/24 V (dle žárovky)</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>průchodka</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>39 × 124 × 32 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Rozteč montážních otvorů</NAME><VALUE>83 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Integrovaná odrazka</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Vyměnitelné sklo</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>plast</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Žárovka</NAME><VALUE>C5W</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Žárovka v balení</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Neon efekt</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Výrobce pneumatiky</NAME><VALUE>Kenda</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>674452</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměr pneumatiky</NAME><VALUE>155/70 R13</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Dezén</NAME><VALUE>KR209 Kargotrail 3G</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka pneu</NAME><VALUE>155 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Profilové číslo</NAME><VALUE>70</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr ráfku</NAME><VALUE>13"</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index nosnosti</NAME><VALUE>74 (375 kg)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index rychlosti</NAME><VALUE>N (140 km/h)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. povolené huštění</NAME><VALUE>300 kPa</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Sezóna</NAME><VALUE>celoroční M+S</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Třída palivové účinnosti</NAME><VALUE>C</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Třída přilnavosti za mokra</NAME><VALUE>D</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vnější hluk odvalování</NAME><VALUE>69 dB (B)</VALUE></TEXT_PROPERTY>
     </TEXT_PROPERTIES>
     <VISIBILITY>visible</VISIBILITY>
     <UNIT>ks</UNIT>
-    <CODE>100124</CODE>
+    <CODE>102659</CODE>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21</VAT>
-    <PRICE_VAT>173</PRICE_VAT>
+    <PRICE_VAT>1050</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <EXTERNAL_CODE>12.0013.020/TR</EXTERNAL_CODE>
+    <EXTERNAL_CODE>674452</EXTERNAL_CODE>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Nájezd hliníkový Karox ALR 087-26U, 2560/300 mm (3380 kg na pár), UNSINN UDK</NAME>
-    <DESCRIPTION><![CDATA[<p>Lehký a přitom velmi nosný nájezd <strong>Karox ALR 087-26U</strong> (provedení UNSINN UDK) z hliníkových profilů. Při délce 2560 mm a šířce 300 mm váží jeden kus pouhých 20 kg, pár přesto unese až <strong>3380 kg</strong>. Ideální pro nakládání do výšky 600–750 mm.</p><p>Nosnost páru podle rozvoru nakládaného vozidla:</p><ul><li>1000 mm – 3000 kg</li><li>1250 mm – 3380 kg</li><li>2000 mm – 3380 kg</li></ul><p>Údaje platí pro kolová vozidla se dvěma nápravami; u pásových vozidel nebo rozvoru kratšího než 1000 mm počítejte s nájezdy dvojnásobné nosnosti. Nevhodné pro kovová kola a kovové pásy. Užitná plocha 2400 × 280 mm, výška profilu 87 mm, tolerance rozměrů ±5 mm.</p><p><strong>Uvedená cena platí za jeden nájezd.</strong></p>]]></DESCRIPTION>
+    <NAME>Kolo 165/70 R13 Kenda KR209 79N M+S, disk 4Jx13 ET30 100x4</NAME>
+    <DESCRIPTION><![CDATA[<h3>Hotové kolo na přívěs – stačí přišroubovat</h3><ul><li><strong>pneumatika:</strong> Kenda KR209 165/70 R13, celoroční M+S, index 79N – nosnost 437 kg na kolo, rychlost do 140 km/h, max. huštění 300 kPa</li><li><strong>disk:</strong> ocelový 4Jx13, ET 30, rozteč 4 × 100 mm, středový otvor 57 mm, kuželová dosedací plocha šroubů</li><li><strong>EU štítek:</strong> palivová účinnost C, přilnavost za mokra D, hluk 69 dB (třída B)</li></ul><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>]]></DESCRIPTION>
     <MANUFACTURER>W trailers</MANUFACTURER>
     <SUPPLIER>W trailers</SUPPLIER>
     <CATEGORIES>
-      <CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</CATEGORY>
-      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Nájezdy &gt; Hliníkové nájezdy</DEFAULT_CATEGORY>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Kola</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Kola</DEFAULT_CATEGORY>
     </CATEGORIES>
     <IMAGES>
-      <IMAGE description="Nájezd hliníkový Karox ALR 087-26U, 2560/300 mm (3380 kg na pár), UNSINN UDK 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101913/karox-alr-087-26u-najezd-hlinikovy-2560-300-mm-3380-kg-na-par-unsinn-udk-1.jpg</IMAGE>
-      <IMAGE description="Nájezd hliníkový Karox ALR 087-26U, 2560/300 mm (3380 kg na pár), UNSINN UDK 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101913/karox-alr-087-26u-najezd-hlinikovy-2560-300-mm-3380-kg-na-par-unsinn-udk-2.jpg</IMAGE>
+      <IMAGE description="Kolo 165/70 R13 Kenda KR209 79N M+S, disk 4Jx13 ET30 100x4 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102952/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-1.jpg</IMAGE>
+      <IMAGE description="Kolo 165/70 R13 Kenda KR209 79N M+S, disk 4Jx13 ET30 100x4 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102952/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-2.jpg</IMAGE>
+      <IMAGE description="Kolo 165/70 R13 Kenda KR209 79N M+S, disk 4Jx13 ET30 100x4 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102952/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-4.jpg</IMAGE>
+      <IMAGE description="Kolo 165/70 R13 Kenda KR209 79N M+S, disk 4Jx13 ET30 100x4 4">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102952/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-stitek.jpg</IMAGE>
     </IMAGES>
     <TEXT_PROPERTIES>
-      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>KAROX</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>RA.87X2560X300 NB (UNSINN.UDK)</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Model</NAME><VALUE>ALR 087-26U</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Celková délka</NAME><VALUE>2560 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Šířka</NAME><VALUE>300 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Užitná šířka</NAME><VALUE>280 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Užitná délka</NAME><VALUE>2400 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Výška profilu</NAME><VALUE>87 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Délka založení</NAME><VALUE>160 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Nosnost na pár</NAME><VALUE>3380 kg</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Nosnost na kus</NAME><VALUE>1690 kg</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Určeno pro nakládání do výšky</NAME><VALUE>600–750 mm</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Hmotnost</NAME><VALUE>20 kg</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>rovný</VALUE></TEXT_PROPERTY>
-      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>hliník</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Výrobce pneumatiky</NAME><VALUE>Kenda</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>677293</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměr pneumatiky</NAME><VALUE>165/70 R13</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Dezén</NAME><VALUE>KR209</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka pneu</NAME><VALUE>165 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Profilové číslo</NAME><VALUE>70</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index nosnosti</NAME><VALUE>79 (437 kg)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index rychlosti</NAME><VALUE>N (140 km/h)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Sezóna</NAME><VALUE>celoroční M+S</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. povolené huštění</NAME><VALUE>300 kPa</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka ráfku</NAME><VALUE>4"</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr disku</NAME><VALUE>13"</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Zális</NAME><VALUE>ET 30</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozteč šroubů</NAME><VALUE>4 × 100 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Dosedací plocha šroubů</NAME><VALUE>kuželová</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr středového otvoru</NAME><VALUE>57 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Třída palivové účinnosti</NAME><VALUE>C</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Třída přilnavosti za mokra</NAME><VALUE>D</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vnější hluk odvalování</NAME><VALUE>69 dB (B)</VALUE></TEXT_PROPERTY>
     </TEXT_PROPERTIES>
     <VISIBILITY>visible</VISIBILITY>
     <UNIT>ks</UNIT>
-    <CODE>101913</CODE>
-    <LOGISTIC><WEIGHT>20</WEIGHT></LOGISTIC>
+    <CODE>102952</CODE>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21</VAT>
-    <PRICE_VAT>8195</PRICE_VAT>
+    <PRICE_VAT>1761</PRICE_VAT>
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-    <EXTERNAL_CODE>RA.87X2560X300 NB (UNSINN.UDK)</EXTERNAL_CODE>
+    <EXTERNAL_CODE>677293</EXTERNAL_CODE>
   </SHOPITEM>
 </SHOP>

@@ -1,0 +1,98 @@
+{
+ "code": "102952",
+ "status": "ready",
+ "prepared": "2026-12-23",
+ "name": "Kolo 165/70 R13 Kenda KR209 79N M+S, disk 4Jx13 ET30 100x4",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola",
+ "price": 1761,
+ "ean": "",
+ "manufacturer_code": "677293",
+ "weight_kg": "",
+ "images": [
+  "images/102952/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-1.jpg",
+  "images/102952/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-2.jpg",
+  "images/102952/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-4.jpg",
+  "images/102952/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-stitek.jpg"
+ ],
+ "description_html": "<h3>Hotové kolo na přívěs – stačí přišroubovat</h3><ul><li><strong>pneumatika:</strong> Kenda KR209 165/70 R13, celoroční M+S, index 79N – nosnost 437 kg na kolo, rychlost do 140 km/h, max. huštění 300 kPa</li><li><strong>disk:</strong> ocelový 4Jx13, ET 30, rozteč 4 × 100 mm, středový otvor 57 mm, kuželová dosedací plocha šroubů</li><li><strong>EU štítek:</strong> palivová účinnost C, přilnavost za mokra D, hluk 69 dB (třída B)</li></ul><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
+ "params": [
+  [
+   "Výrobce pneumatiky",
+   "Kenda"
+  ],
+  [
+   "Kód výrobce",
+   "677293"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "165/70 R13"
+  ],
+  [
+   "Dezén",
+   "KR209"
+  ],
+  [
+   "Šířka pneu",
+   "165 mm"
+  ],
+  [
+   "Profilové číslo",
+   "70"
+  ],
+  [
+   "Index nosnosti",
+   "79 (437 kg)"
+  ],
+  [
+   "Index rychlosti",
+   "N (140 km/h)"
+  ],
+  [
+   "Sezóna",
+   "celoroční M+S"
+  ],
+  [
+   "Max. povolené huštění",
+   "300 kPa"
+  ],
+  [
+   "Šířka ráfku",
+   "4\""
+  ],
+  [
+   "Průměr disku",
+   "13\""
+  ],
+  [
+   "Zális",
+   "ET 30"
+  ],
+  [
+   "Rozteč šroubů",
+   "4 × 100 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kuželová"
+  ],
+  [
+   "Průměr středového otvoru",
+   "57 mm"
+  ],
+  [
+   "Třída palivové účinnosti",
+   "C"
+  ],
+  [
+   "Třída přilnavosti za mokra",
+   "D"
+  ],
+  [
+   "Vnější hluk odvalování",
+   "69 dB (B)"
+  ]
+ ],
+ "notes": "Kód výrobce převzat z údaje „180953 (677293)“ – použita hodnota v závorce. EU štítek uložen bez loga a úprav (-stitek)."
+}

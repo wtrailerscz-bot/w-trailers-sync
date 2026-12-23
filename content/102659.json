@@ -1,0 +1,76 @@
+{
+ "code": "102659",
+ "status": "ready",
+ "prepared": "2026-12-23",
+ "name": "Pneu 155/70 R13 74N Kenda KR209 Kargotrail 3G (375 kg), M+S",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu",
+ "price": 1050,
+ "ean": "",
+ "manufacturer_code": "674452",
+ "weight_kg": "",
+ "images": [
+  "images/102659/pneu-155-70-r13-74n-kenda-kr209-kargotrail-3g-375-kg-m-s-1.jpg",
+  "images/102659/pneu-155-70-r13-74n-kenda-kr209-kargotrail-3g-375-kg-m-s-stitek.jpg"
+ ],
+ "description_html": "<p>Pneumatika <strong>Kenda KR209 Kargotrail 3G</strong> v rozměru 155/70 R13 je stavěná pro přívěsy a vozíky. Má celoroční označení M+S a unese <strong>až 375 kg na kolo</strong> (index nosnosti 74) při rychlosti do 140 km/h (index N).</p><p>Nejvyšší povolený tlak huštění je 300 kPa. Podle EU štítku má palivovou účinnost třídy C, přilnavost za mokra třídy D a vnější hluk odvalování 69 dB (třída B). Pro co nejlepší vlastnosti pravidelně kontrolujte tlak v pneumatikách.</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>",
+ "params": [
+  [
+   "Výrobce pneumatiky",
+   "Kenda"
+  ],
+  [
+   "Kód výrobce",
+   "674452"
+  ],
+  [
+   "Rozměr pneumatiky",
+   "155/70 R13"
+  ],
+  [
+   "Dezén",
+   "KR209 Kargotrail 3G"
+  ],
+  [
+   "Šířka pneu",
+   "155 mm"
+  ],
+  [
+   "Profilové číslo",
+   "70"
+  ],
+  [
+   "Průměr ráfku",
+   "13\""
+  ],
+  [
+   "Index nosnosti",
+   "74 (375 kg)"
+  ],
+  [
+   "Index rychlosti",
+   "N (140 km/h)"
+  ],
+  [
+   "Max. povolené huštění",
+   "300 kPa"
+  ],
+  [
+   "Sezóna",
+   "celoroční M+S"
+  ],
+  [
+   "Třída palivové účinnosti",
+   "C"
+  ],
+  [
+   "Třída přilnavosti za mokra",
+   "D"
+  ],
+  [
+   "Vnější hluk odvalování",
+   "69 dB (B)"
+  ]
+ ],
+ "notes": "Kód výrobce převzat z údaje „171531 (674452)“ – použita hodnota v závorce (stejná řada jako u dříve založených Kenda pneu). EU štítek uložen bez loga a úprav (-stitek)."
+}

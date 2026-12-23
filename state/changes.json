@@ -1,25 +1,32 @@
 {
  "availability": [
   {
-   "code": "100573",
-   "name": "Svítilna přední obrysová Jokon PLR 130-WP, s odrazkou, držák, levá",
+   "code": "102258",
+   "name": "Kolo 185 R14C 104/102N Kenda MasterTrail 3G M+S, disk 5,5Jx14 ET30 112x5",
    "new": "Skladem",
    "old": "Skryto",
    "vapp": "Skladem > 10 ks"
   },
   {
-   "code": "100826",
-   "name": "Třmen se závitem M10 Winterhoff ZBF 30-PO, vnitřní rozměr 70 × 50 mm",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Očekáváme čtvrtek 28.1."
+   "code": "102542",
+   "name": "Kolo 155/70 R13 74N Kenda Kargotrail 3G (375 kg), 4J, ET30, 100x4 M+S",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
   },
   {
-   "code": "110195",
-   "name": "Blatník plast 14\"/215 mm Autoflex černý",
+   "code": "50017",
+   "name": "Kolo 5,0-10 C 79M Kenda, 3,5B, ET0, 100x4",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
+  },
+  {
+   "code": "50031",
+   "name": "Pneu 155 R13 C 91/89N Kargomax ST-6000 M+S",
    "new": "Skryto",
    "old": "Skladem",
-   "vapp": "Obvykle 35 dnů"
+   "vapp": "Nelze zakoupit"
   }
  ],
  "code": [
@@ -29,7 +36,7 @@
    "vapp_code": "110109"
   }
  ],
- "date": "2026-12-21",
+ "date": "2026-12-23",
  "low": [
   {
    "code": "100035",
@@ -69,12 +76,17 @@
   {
    "code": "100257",
    "name": "Svítilna doplňková obrysová LED WAS W21.7RF 299BC, 12-24V, levá 108 mm",
-   "vapp": "Skladem 9 ks"
+   "vapp": "Skladem 7 ks"
   },
   {
    "code": "100258",
    "name": "Svítilna doplňková obrysová LED WAS W21.7RF 299BC, 12-24V, pravá 108 mm",
-   "vapp": "Skladem 4 ks"
+   "vapp": "Skladem 2 ks"
+  },
+  {
+   "code": "100266",
+   "name": "Svítilna doplňková obrysová LED WAS W23/125, 12-24V, závěsná",
+   "vapp": "Skladem 10 ks"
   },
   {
    "code": "100294",
@@ -139,7 +151,7 @@
   {
    "code": "100617",
    "name": "Svítilna doplňková obrysová LED WAS W107/820I (12-24V)",
-   "vapp": "Skladem 5 ks"
+   "vapp": "Skladem 4 ks"
   },
   {
    "code": "100770",
@@ -154,7 +166,7 @@
   {
    "code": "100831",
    "name": "Svítilna sdružená Aspöck Multipoint III, levá, BL/BR/KO/ML/RZ, bajonet 5 pin",
-   "vapp": "Skladem 10 ks"
+   "vapp": "Skladem 9 ks"
   },
   {
    "code": "100905",
@@ -247,6 +259,11 @@
    "vapp": "Skladem 1 ks"
   },
   {
+   "code": "101958",
+   "name": "Kotvicí oko do lišty AirLine 63 mm, zatížení 1350 daN, pozinkované",
+   "vapp": "Skladem 4 ks"
+  },
+  {
    "code": "101990",
    "name": "Alu disk 5,5Jx14 H2 ET30 112x5 Black Diamond",
    "vapp": "Skladem 9 ks"
@@ -274,7 +291,7 @@
   {
    "code": "102751",
    "name": "Disk 6,00Ix10 H2 ET-4, 5×112, Kenda",
-   "vapp": "Skladem 9 ks"
+   "vapp": "Skladem 8 ks"
   },
   {
    "code": "110034",
@@ -294,7 +311,7 @@
   {
    "code": "110397",
    "name": "Opěrné kolečko automat AL-KO 60 200x50 500/300 kg",
-   "vapp": "Skladem 8 ks"
+   "vapp": "Skladem 7 ks"
   },
   {
    "code": "110414",
@@ -334,7 +351,7 @@
   {
    "code": "188302",
    "name": "Držák boxu univerzální na V oj (sada pro 1 box)",
-   "vapp": "Skladem 8 bal"
+   "vapp": "Skladem 6 bal"
   },
   {
    "code": "300001",
@@ -417,11 +434,6 @@
    "vapp": "Skladem 8 ks"
   },
   {
-   "code": "50031",
-   "name": "Pneu 155 R13 C 91/89N Kargomax ST-6000 M+S",
-   "vapp": "Skladem 3 ks"
-  },
-  {
    "code": "50164",
    "name": "Disk 4,5Jx12 ET20 (112x5) Kenda",
    "vapp": "Skladem 7 ks"
@@ -444,7 +456,7 @@
   {
    "code": "70099",
    "name": "Čelisti brzdové AL-KO 1635/1636/1637 malá sada 47 na 2 kola",
-   "vapp": "Skladem 9 ks"
+   "vapp": "Skladem 7 ks"
   },
   {
    "code": "70110",
@@ -455,6 +467,11 @@
    "code": "80026",
    "name": "Tažná spojka AL-KO Profi AK 351, 3500 kg, 60 mm, H16, bez příslušenství",
    "vapp": "Skladem 8 ks"
+  },
+  {
+   "code": "80078",
+   "name": "Tažná spojka KNOTT K35-C, 3500 kg, 60 mm, H14",
+   "vapp": "Skladem 10 ks"
   },
   {
    "code": "80323",
@@ -470,6 +487,11 @@
    "code": "90004",
    "name": "Buben brzdový KNOTT 250x40 (112x5) včetně ložiska",
    "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "90028",
+   "name": "Lanko pojistné KNOTT 1200 mm s kroužkem",
+   "vapp": "Skladem 8 ks"
   },
   {
    "code": "90038",
@@ -518,7 +540,15 @@
   }
  ],
  "missing": [],
- "price": [],
+ "price": [
+  {
+   "code": "101483",
+   "name": "Čelisti brzdové KNOTT 200x50 velká sada na 2 kola",
+   "new": 2564,
+   "old": 2700,
+   "pct": -5.0
+  }
+ ],
  "price_guarded": [
   {
    "code": "101142",
@@ -549,9 +579,5 @@
    "pct": -25.2
   }
  ],
- "removed": [],
- "published": [
-  "100124",
-  "101913"
- ]
+ "removed": []
 }

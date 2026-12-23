@@ -1,0 +1,63 @@
+{
+ "code": "50110",
+ "status": "review",
+ "prepared": "2026-12-23",
+ "name": "Disk 4,5Jx12 ET30 (112x5)",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky",
+ "price": 1076,
+ "ean": "",
+ "manufacturer_code": "",
+ "weight_kg": "5.85",
+ "images": [
+  "images/50110/disk-4-5jx12-et30-112x5-1.jpg"
+ ],
+ "description_html": "<p>Ocelový disk kola 4,5Jx12 pro přívěsy a vozíky s roztečí šroubů <strong>5 × 112 mm</strong>. Zális ET 30 drží kolo ve vyvážené poloze vůči nápravě, středový otvor má průměr 67 mm a dosedací plocha šroubů je kulová.</p><p>Disk je dimenzovaný na <strong>zatížení až 900 kg při 140 km/h</strong> a hodí se pro běžné přívěsové pneumatiky v rozměru 12\".</p>",
+ "params": [
+  [
+   "Šířka ráfku",
+   "4,5\""
+  ],
+  [
+   "Průměr disku",
+   "12\""
+  ],
+  [
+   "Zális",
+   "ET 30"
+  ],
+  [
+   "Počet otvorů pro šrouby",
+   "5"
+  ],
+  [
+   "Rozteč šroubů",
+   "5 × 112 mm"
+  ],
+  [
+   "Dosedací plocha šroubů",
+   "kulová"
+  ],
+  [
+   "Průměr středového otvoru",
+   "67 mm"
+  ],
+  [
+   "Typ",
+   "plechový disk"
+  ],
+  [
+   "Materiál",
+   "ocel"
+  ],
+  [
+   "Maximální zatížení",
+   "900 kg při 140 km/h"
+  ],
+  [
+   "Hmotnost",
+   "5,85 kg"
+  ]
+ ],
+ "notes": "Nesoulad výrobce: v parametrech dodavatele je „Kenda“, v jeho popisu „Trailer Top“ – parametr Výrobce a kód výrobce 699943 vynechány do ověření; doplňte výrobce a přepněte na ready."
+}
