@@ -14,11 +14,6 @@
   "price": 138,
   "url": "https://www.w-trailers.cz/svitilna-zadni-obrysova-led-was-w97-1-12-24-v-plocha/"
  },
- "100737": {
-  "name": "Winterhoff pant bočnic BSCH 10-270 mm – horní díl",
-  "price": 171,
-  "url": "https://www.w-trailers.cz/winterhoff-pant-bocnic-bsch-10-270-mm-horni-dil/"
- },
  "100756": {
   "name": "Závěr bočnic – přezka BV 70-1 (bez protikusu, bez pojistky)",
   "price": 116,
@@ -43,11 +38,6 @@
   "name": "Svítilna boční obrysová LED Fristom FT-004 Z, s odrazkou, QS150",
   "price": 198,
   "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-fristom-ft-004-z--s-odrazkou--qs150/"
- },
- "101197": {
-  "name": "AL-KO UK 53 K-2 klín zakládací žlutý, plastový",
-  "price": 673,
-  "url": "https://www.w-trailers.cz/al-ko-uk-53-k-2-klin-zakladaci-zluty--plastovy/"
  },
  "101333": {
   "name": "Upínací popruh s ráčnou VAPP 35 mm, délka 6 m, nosnost 2 t, dvojité háky",
@@ -89,10 +79,60 @@
   "price": 132,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-ft-060--12-36v/"
  },
+ "160701": {
+  "name": "Svítilna boční obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
+  "price": 139,
+  "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-fristom-ft-076-12-36-v-kabel-qs75/"
+ },
  "260205": {
   "name": "Svítilna doplňková obrysová LED Lucidity 26560K, 12-24V, L/P, závěsná, QS150",
   "price": 422,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-lucidity-26560k--12-24v--l-p--zavesna--qs150/"
+ },
+ "300001": {
+  "name": "Držák motocyklu VAPP 2495/190 mm, pozink",
+  "price": 2461,
+  "url": "https://www.w-trailers.cz/drzak-motocyklu-vapp-2495-190-mm-pozink/"
+ },
+ "300002": {
+  "name": "Držák motocyklu VAPP 2060/190 mm pozink",
+  "price": 2086,
+  "url": "https://www.w-trailers.cz/drzak-motocyklu-vapp-2060-190-mm-pozink/"
+ },
+ "300003": {
+  "name": "Držák motocyklu s automatickým zajištěním VAPP 2060/190 mm pozink",
+  "price": 2812,
+  "url": "https://www.w-trailers.cz/drzak-motocyklu-s-automatickym-zajistenim-vapp-2060-190-mm-pozink/"
+ },
+ "300004": {
+  "name": "Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink",
+  "price": 3199,
+  "url": "https://www.w-trailers.cz/drzak-motocyklu-s-automatickym-zajistenim-vapp-2495-190-mm-pozink/"
+ },
+ "300030": {
+  "name": "Držák motocyklu VAPP 680/190 mm pozink",
+  "price": 1646,
+  "url": "https://www.w-trailers.cz/drzak-motocyklu-vapp-680-190-mm-pozink/"
+ },
+ "300040": {
+  "name": "Držák motocyklu s automatickým zajištěním VAPP 680/190mm",
+  "price": 2372,
+  "url": "https://www.w-trailers.cz/drzak-motocyklu-s-automatickym-zajistenim-vapp-680-190mm/"
+ },
+ "30173": {
+  "name": "Koryto držáku motocyklu VAPP 2495/190 mm, pozink",
+  "price": 1989,
+  "url": "https://www.w-trailers.cz/koryto-drzaku-motocyklu-vapp-2495-190-mm-pozink/"
+ },
+ "30178": {
+  "name": "Přední doraz držáku motocyklu VAPP pozink",
+  "price": 436,
+  "url": "https://www.w-trailers.cz/predni-doraz-drzaku-motocyklu-vapp-pozink/"
+ },
+ "30181": {
+  "name": "Sklopný doraz držáku motocyklu VAPP pozink",
+  "price": 726,
+  "url": "https://www.w-trailers.cz/sklopny-doraz-drzaku-motocyklu-vapp-pozink/"
  },
  "40051": {
   "name": "Popruh k navijáku 45 mm/7 m (včetně háku, do 850 kg)",

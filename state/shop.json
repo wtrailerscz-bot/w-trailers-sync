@@ -1707,7 +1707,7 @@
   "avail": "Skladem",
   "category": "Náhradní díly pro přívěsy > Díly pro nápravy > Brzdové čelisti",
   "name": "Čelisti brzdové KNOTT 200x50 velká sada na 2 kola",
-  "price": 2700,
+  "price": 2564,
   "url": "https://www.w-trailers.cz/celisti-brzdove-knott-200x50-velka-sada-na-2-kola/"
  },
  "101500": {
@@ -2618,13 +2618,15 @@
   "url": "https://www.w-trailers.cz/pneu-165-70-r13-kenda-kr209-79n-m-s/"
  },
  "102258": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola",
   "name": "Kolo 185 R14C 104/102N Kenda MasterTrail 3G M+S, disk 5,5Jx14 ET30 112x5",
   "price": 2695,
   "url": "https://www.w-trailers.cz/kolo-185-r14c-104-102n-kenda-mastertrail-3g-m-s-disk-5-5jx14-et30-112x5/"
  },
  "102542": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola",
   "name": "Kolo 155/70 R13 74N Kenda Kargotrail 3G (375 kg), 4J, ET30, 100x4 M+S",
   "price": 1540,
   "url": "https://www.w-trailers.cz/kolo-155-70-r13-74n-kenda-kargotrail-3g--375-kg-4j--et30--100x4-m-s/"
@@ -2755,6 +2757,13 @@
   "price": 36,
   "url": "https://www.w-trailers.cz/podlozka-pod-trmen-s-okem-2-otvory-6-5-mm/"
  },
+ "102659": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu",
+  "name": "Pneu 155/70 R13 74N Kenda KR209 Kargotrail 3G (375 kg), M+S",
+  "price": 1050,
+  "url": "https://www.w-trailers.cz/pneu-155-70-r13-74n-kenda-kr209-kargotrail-3g-375-kg-m-s/"
+ },
  "102685": {
   "avail": "Skladem",
   "category": "Náhradní díly pro přívěsy > Nájezdy > Hliníkové nájezdy",
@@ -2873,6 +2882,13 @@
   "name": "Ochranná ohebná trubka (krkavice) na kabely, 16,6/21,2 mm, černá, metráž",
   "price": 139,
   "url": "https://www.w-trailers.cz/ochranna-ohebna-trubka-krkavice-na-kabely-16-6-21-2-mm-cerna-metraz/"
+ },
+ "102952": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola",
+  "name": "Kolo 165/70 R13 Kenda KR209 79N M+S, disk 4Jx13 ET30 100x4",
+  "price": 1761,
+  "url": "https://www.w-trailers.cz/kolo-165-70-r13-kenda-kr209-79n-m-s-disk-4jx13-et30-100x4/"
  },
  "102956": {
   "avail": "Skladem",
@@ -4171,7 +4187,8 @@
   "url": "https://www.w-trailers.cz/disk-5-5jx13-h2-et30--112x5/"
  },
  "50017": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola",
   "name": "Kolo 5,0-10 C 79M Kenda, 3,5B, ET0, 100x4",
   "price": 1869,
   "url": "https://www.w-trailers.cz/kolo-5-0-10-c-79m-kenda--3-5b--et0--100x4/"
@@ -4184,8 +4201,7 @@
   "url": "https://www.w-trailers.cz/kolo-4-5-10-76m-kenda--3-5b--et0--100x4/"
  },
  "50031": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu",
+  "avail": "Skryto",
   "name": "Pneu 155 R13 C 91/89N Kargomax ST-6000 M+S",
   "price": 1664,
   "url": "https://www.w-trailers.cz/pneu-155-r13-c-91-89n-kargomax-st-6000-m-s/"

@@ -54,44 +54,6 @@
   "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
   "vapp_category_name": "Panty bočnic"
  },
- "102659": {
-  "avail": "Skladem > 10 ks",
-  "href": "/pneu-155-70-r13-74n-kenda-kr209-kargotrail-3g-375-kg-m-s-p40018/",
-  "name": "Pneu 155/70 R13 74N Kenda KR209 Kargotrail 3G (375 kg), M+S",
-  "price": 50,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
-  "vapp_category_name": "Pneu, kola, disky"
- },
- "102952": {
-  "avail": "Skladem > 10 ks",
-  "href": "/kolo-165-70-r13-kenda-kr209-79n-m-s-4j-et30-100x4-p40439/",
-  "name": "Kolo 165/70 R13 Kenda KR209 79N M+S, 4J, ET30, 100x4",
-  "price": 761,
-  "shop_categories": [
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola"
-   },
-   {
-    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky"
-   }
-  ],
-  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
-  "vapp_category_name": "Pneu, kola, disky"
- },
  "110362": {
   "avail": "Skladem > 10 ks",
   "href": "/drzak-gumovy-s-protikusem-k-zajisteni-najezdu-adam-p8241/?cid=584",
