@@ -1,90 +1,5 @@
 {
- "availability": [
-  {
-   "code": "100737",
-   "name": "Winterhoff pant bočnic BSCH 10-270 mm – horní díl",
-   "new": "Skladem",
-   "old": "Skryto",
-   "vapp": "Skladem > 10 ks"
-  },
-  {
-   "code": "101197",
-   "name": "AL-KO UK 53 K-2 klín zakládací žlutý, plastový",
-   "new": "Skladem",
-   "old": "Skryto",
-   "vapp": "Skladem 6 ks"
-  },
-  {
-   "code": "160701",
-   "name": "Svítilna boční obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Do 1 týdne"
-  },
-  {
-   "code": "300001",
-   "name": "Držák motocyklu VAPP 2495/190 mm, pozink",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 3 dny"
-  },
-  {
-   "code": "300002",
-   "name": "Držák motocyklu VAPP 2060/190 mm pozink",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 3 dny"
-  },
-  {
-   "code": "300003",
-   "name": "Držák motocyklu s automatickým zajištěním VAPP 2060/190 mm pozink",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 21 dnů"
-  },
-  {
-   "code": "300004",
-   "name": "Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 21 dnů"
-  },
-  {
-   "code": "300030",
-   "name": "Držák motocyklu VAPP 680/190 mm pozink",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 3 dny"
-  },
-  {
-   "code": "300040",
-   "name": "Držák motocyklu s automatickým zajištěním VAPP 680/190mm",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 21 dnů"
-  },
-  {
-   "code": "30173",
-   "name": "Koryto držáku motocyklu VAPP 2495/190 mm, pozink",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 3 dny"
-  },
-  {
-   "code": "30178",
-   "name": "Přední doraz držáku motocyklu VAPP pozink",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 10 dnů"
-  },
-  {
-   "code": "30181",
-   "name": "Sklopný doraz držáku motocyklu VAPP pozink",
-   "new": "Skryto",
-   "old": "Skladem",
-   "vapp": "Obvykle 10 dnů"
-  }
- ],
+ "availability": [],
  "code": [
   {
    "code": "990083",
@@ -92,7 +7,7 @@
    "vapp_code": "110109"
   }
  ],
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "low": [
   {
    "code": "100035",
@@ -108,6 +23,11 @@
    "code": "100065",
    "name": "Pneu 185 R14 C 104/102N Security TR603 M+S",
    "vapp": "Skladem 1 ks"
+  },
+  {
+   "code": "100144",
+   "name": "Zástrčka - vidlice 3 pólová pro traktory a zem. stroje Karox ZSV3 (25A)",
+   "vapp": "Skladem 8 ks"
   },
   {
    "code": "100153",

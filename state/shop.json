@@ -1089,7 +1089,8 @@
   "url": "https://www.w-trailers.cz/winterhoff-pant-bocnic-bsch-10-220-mm-horni-dil/"
  },
  "100737": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Uzávěry a panty",
   "name": "Winterhoff pant bočnic BSCH 10-270 mm – horní díl",
   "price": 171,
   "url": "https://www.w-trailers.cz/winterhoff-pant-bocnic-bsch-10-270-mm-horni-dil/"
@@ -1517,7 +1518,8 @@
   "url": "https://www.w-trailers.cz/al-ko-uk-36-kl-klin-zakladaci--plastovy/"
  },
  "101197": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Klíny a držáky",
   "name": "AL-KO UK 53 K-2 klín zakládací žlutý, plastový",
   "price": 673,
   "url": "https://www.w-trailers.cz/al-ko-uk-53-k-2-klin-zakladaci-zluty--plastovy/"
@@ -3720,8 +3722,7 @@
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-ft-076-12-36-v-kabel-qs75/"
  },
  "160701": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+  "avail": "Skryto",
   "name": "Svítilna boční obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
   "price": 139,
   "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-fristom-ft-076-12-36-v-kabel-qs75/"
@@ -3873,29 +3874,25 @@
   "url": "https://www.w-trailers.cz/lanovod-brzdovy-al-ko-profi-long-life-1620-1830-mm--zavit-m8/"
  },
  "300001": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Držák motocyklu VAPP 2495/190 mm, pozink",
   "price": 2461,
   "url": "https://www.w-trailers.cz/drzak-motocyklu-vapp-2495-190-mm-pozink/"
  },
  "300002": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Držák motocyklu VAPP 2060/190 mm pozink",
   "price": 2086,
   "url": "https://www.w-trailers.cz/drzak-motocyklu-vapp-2060-190-mm-pozink/"
  },
  "300003": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Držák motocyklu s automatickým zajištěním VAPP 2060/190 mm pozink",
   "price": 2812,
   "url": "https://www.w-trailers.cz/drzak-motocyklu-s-automatickym-zajistenim-vapp-2060-190-mm-pozink/"
  },
  "300004": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Držák motocyklu s automatickým zajištěním VAPP 2495/190 mm, pozink",
   "price": 3199,
   "url": "https://www.w-trailers.cz/drzak-motocyklu-s-automatickym-zajistenim-vapp-2495-190-mm-pozink/"
@@ -3908,8 +3905,7 @@
   "url": "https://www.w-trailers.cz/drzak-blatniku-al-ko--domar-14--pav--pvv/"
  },
  "300030": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Držák motocyklu VAPP 680/190 mm pozink",
   "price": 1646,
   "url": "https://www.w-trailers.cz/drzak-motocyklu-vapp-680-190-mm-pozink/"
@@ -3922,8 +3918,7 @@
   "url": "https://www.w-trailers.cz/opera-drzaku-motocyklu-s-automatickym-zajistenim-vapp-680-190-mm-vc--spoj--mat/"
  },
  "300040": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Držák motocyklu s automatickým zajištěním VAPP 680/190mm",
   "price": 2372,
   "url": "https://www.w-trailers.cz/drzak-motocyklu-s-automatickym-zajistenim-vapp-680-190mm/"
@@ -3957,8 +3952,7 @@
   "url": "https://www.w-trailers.cz/najezd-pro-motocykl-2070-190-mm--300-kg--pozink/"
  },
  "30173": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Koryto držáku motocyklu VAPP 2495/190 mm, pozink",
   "price": 1989,
   "url": "https://www.w-trailers.cz/koryto-drzaku-motocyklu-vapp-2495-190-mm-pozink/"
@@ -3971,15 +3965,13 @@
   "url": "https://www.w-trailers.cz/koryto-drzaku-motocyklu-vapp-2060-190-mm-pozink/"
  },
  "30178": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Přední doraz držáku motocyklu VAPP pozink",
   "price": 436,
   "url": "https://www.w-trailers.cz/predni-doraz-drzaku-motocyklu-vapp-pozink/"
  },
  "30181": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Držáky pro motocykly",
+  "avail": "Skryto",
   "name": "Sklopný doraz držáku motocyklu VAPP pozink",
   "price": 726,
   "url": "https://www.w-trailers.cz/sklopny-doraz-drzaku-motocyklu-vapp-pozink/"
