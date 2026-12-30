@@ -1,3 +1,307 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <SHOP>
+  <SHOPITEM>
+    <NAME>Svítilna Fristom FT-121 sdružená LED 12–24 V, levá/pravá</NAME>
+    <DESCRIPTION><![CDATA[<p>Kompaktní sdružená zadní svítilna <strong>Fristom FT-121</strong> v celoplošném LED provedení spojuje tři funkce: <strong>směrovku, brzdové a koncové světlo</strong>. Obrysové světlo má speciální difuzní vrstvu, díky které svítí jednolitým pruhem s elegantním neonovým efektem.</p><p>Pracuje v rozsahu 12–24 V, hodí se na levou i pravou stranu přívěsu a připojuje se přes kabel o délce 1 m. Svítilna je homologovaná (E9).</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Sdružené zadní svítilny</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Svítilna Fristom FT-121 sdružená LED 12–24 V, levá/pravá 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100776/svitilna-fristom-ft-121-sdruzena-led-12-24v-l-p-bl-br-ko-1.jpg</IMAGE>
+      <IMAGE description="Svítilna Fristom FT-121 sdružená LED 12–24 V, levá/pravá 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100776/svitilna-fristom-ft-121-sdruzena-led-12-24v-l-p-bl-br-ko-3.jpg</IMAGE>
+      <IMAGE description="Svítilna Fristom FT-121 sdružená LED 12–24 V, levá/pravá 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/100776/svitilna-fristom-ft-121-sdruzena-led-12-24v-l-p-bl-br-ko-4.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Fristom</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>FT-121 LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>směrovka, brzdové světlo, koncové světlo</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12–24 V</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>kabel 1 m</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>99,5 × 93 × 39,5 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Neon efekt</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vyměnitelné sklo</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>E9-11576</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>100776</CODE>
+    <EAN>5907556007628</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>647</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>FT-121 LED</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Svítilna přední obrysová LED Fristom FT-070, 12–36 V, QS150</NAME>
+    <DESCRIPTION><![CDATA[<h3>Bílé přední obrysové světlo s neonovým efektem</h3><ul><li>LED provedení s automatickým přizpůsobením napětí <strong>12–36 V</strong></li><li>integrovaná odrazka a neonový efekt světelného pruhu</li><li>připojení konektorem <strong>QS150 (SNAP-IN)</strong> na plochý kabel – stačí nacvaknout, bez stahování izolace</li><li>zapojení: pin „+“ hnědý (případně černý) vodič, pin „−“ modrý (případně bílý) vodič</li><li>rozměry 126 × 51 × 26 mm, spotřeba cca 1 W</li><li>provozní teplota −30 až +55 °C, homologace E9</li></ul>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Svítilna přední obrysová LED Fristom FT-070, 12–36 V, QS150 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101188/svitilna-predni-obrysova-led-fristom-ft-070-12-36v-qs150-1.jpg</IMAGE>
+      <IMAGE description="Svítilna přední obrysová LED Fristom FT-070, 12–36 V, QS150 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101188/svitilna-predni-obrysova-led-fristom-ft-070-12-36v-qs150-3.jpg</IMAGE>
+      <IMAGE description="Svítilna přední obrysová LED Fristom FT-070, 12–36 V, QS150 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/101188/svitilna-predni-obrysova-led-fristom-ft-070-12-36v-qs150-4.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Fristom</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>FT-070 B LED QS150</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>přední obrysová svítilna</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12–36 V</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>konektor QS150 (SNAP-IN)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>126 × 51 × 26 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Integrovaná odrazka</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Neon efekt</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vyměnitelné sklo</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Spotřeba</NAME><VALUE>1 W</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provozní teplota</NAME><VALUE>−30 až +55 °C</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>E9</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>101188</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>212</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>FT-070 B LED QS150</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Tažná spojka SPP ZSK-750E, 750 kg, 70 mm, V12</NAME>
+    <DESCRIPTION><![CDATA[<p>Kulová tažná spojka SPP ZSK-750E pro <strong>nebrzděné přívěsy do 750 kg</strong> se montuje na kulatou oj o průměru 70 mm. Uchycuje se dvěma svislými šrouby M12 v rozteči 90 mm.</p><p>Spojka je určena pro tažnou kouli 50 mm, dovolené svislé zatížení je 75 kg a hodnota D 7,2 kN. Rukojeť má otvor pro uzamčení zavřené spojky univerzálním zámkem (prodává se samostatně). Homologace E4 55R-01 0027.</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Tažná spojka SPP ZSK-750E, 750 kg, 70 mm, V12 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102147/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-1.jpg</IMAGE>
+      <IMAGE description="Tažná spojka SPP ZSK-750E, 750 kg, 70 mm, V12 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102147/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-2.jpg</IMAGE>
+      <IMAGE description="Tažná spojka SPP ZSK-750E, 750 kg, 70 mm, V12 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102147/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-3.jpg</IMAGE>
+      <IMAGE description="Tažná spojka SPP ZSK-750E, 750 kg, 70 mm, V12 4">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102147/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-rozmery.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>SPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>ZSK-0750E-00-00</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Pro přívěsy</NAME><VALUE>nebrzděné</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. hmotnost přívěsu</NAME><VALUE>750 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. svislé zatížení</NAME><VALUE>75 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Hodnota D/Dc</NAME><VALUE>7,2 kN</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr koule</NAME><VALUE>50 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Profil</NAME><VALUE>trubka</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Montáž na</NAME><VALUE>trubka Ø 70 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozteč otvorů</NAME><VALUE>90 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vertikální šrouby</NAME><VALUE>M12</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Otvory pro uchycení</NAME><VALUE>2× vertikálně</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>ocelový plech</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>E4 55R-01 0027</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Zámek součástí</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>102147</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>393</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>ZSK-0750E-00-00</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Tažná spojka SPP BC-1200GG, 1200 kg, 70 mm, V12</NAME>
+    <DESCRIPTION><![CDATA[<h3>Pozinkovaná spojka pro nebrzděné přívěsy do 1200 kg</h3><p>Tažná kulová spojka SteelPress (SPP) BC-1200GG se nasazuje na kulatou tažnou trubku <strong>Ø 70 mm</strong> a je určena pro standardní kouli 50 mm. Nejvyšší povolená hmotnost přívěsu je 1200 kg, svislé zatížení oje až 100 kg.</p><ul><li>tři montážní otvory Ø 12,5 mm v roztečích 90 a 116 mm pro svislé šrouby M12 (šrouby nejsou součástí – délku zvolte podle konkrétní oje)</li><li>ocelová konstrukce s galvanickým zinkováním</li><li>ukazatel správného zapojení a opotřebení kulového spoje</li><li>připravena pro zámek proti krádeži (prodává se zvlášť)</li><li>homologace dle EHK 55</li></ul><p>Od června 2026 se montuje i na nové přívěsy Agados (např. NP, Handy-7, VZ, Kangaro).</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Tažné spojky &gt; Pro nebržděné přívěsy</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Tažná spojka SPP BC-1200GG, 1200 kg, 70 mm, V12 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102748/tazna-spojka-spp-bc-1200gg-00-00-1200-kg-70-mm-v12-1.jpg</IMAGE>
+      <IMAGE description="Tažná spojka SPP BC-1200GG, 1200 kg, 70 mm, V12 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102748/tazna-spojka-spp-bc-1200gg-00-00-1200-kg-70-mm-v12-2.jpg</IMAGE>
+      <IMAGE description="Tažná spojka SPP BC-1200GG, 1200 kg, 70 mm, V12 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102748/tazna-spojka-spp-bc-1200gg-00-00-1200-kg-70-mm-v12-3.jpg</IMAGE>
+      <IMAGE description="Tažná spojka SPP BC-1200GG, 1200 kg, 70 mm, V12 4">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102748/tazna-spojka-spp-bc-1200gg-00-00-1200-kg-70-mm-v12-4.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>SPP</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>BC-1200GG-00-00</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Pro přívěsy</NAME><VALUE>nebrzděné</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. hmotnost přívěsu</NAME><VALUE>1200 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. svislé zatížení</NAME><VALUE>100 kg</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Hodnota D/Dc</NAME><VALUE>11,3 kN</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr koule</NAME><VALUE>50 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Profil</NAME><VALUE>trubka</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Montáž na</NAME><VALUE>trubka Ø 70 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozteč otvorů</NAME><VALUE>90 a 116 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vertikální šrouby</NAME><VALUE>M12</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Otvory pro uchycení</NAME><VALUE>3× vertikálně</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>ocel, galvanický zinek</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>55R-01 0036</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Zámek součástí</NAME><VALUE>ne</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>102748</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>882</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>BC-1200GG-00-00</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Pneu 195/50 R13 C 104/101N Security TR603, M+S</NAME>
+    <DESCRIPTION><![CDATA[<p>Celoroční zátěžová pneumatika <strong>Security TR603</strong> v rozměru 195/50 R13 C je navržená pro přívěsy s vyšší nosností. Index nosnosti 104 odpovídá <strong>900 kg na kolo</strong>, rychlostní index N povoluje až 140 km/h.</p><ul><li>značení M+S, maximální huštění 650 kPa</li><li>EU štítek: palivová účinnost D, přilnavost za mokra C, hluk 72 dB (třída B)</li></ul><p>Tlak v pneumatikách kontrolujte pravidelně – ovlivňuje přilnavost i valivý odpor.</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Pneu 195/50 R13 C 104/101N Security TR603, M+S 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102801/pneu-195-50-r13-c-104-101n-security-tr603-900-kg-m-s-1.jpg</IMAGE>
+      <IMAGE description="Pneu 195/50 R13 C 104/101N Security TR603, M+S 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102801/pneu-195-50-r13-c-104-101n-security-tr603-900-kg-m-s-2.jpg</IMAGE>
+      <IMAGE description="Pneu 195/50 R13 C 104/101N Security TR603, M+S 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/102801/pneu-195-50-r13-c-104-101n-security-tr603-900-kg-m-s-stitek.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce pneumatiky</NAME><VALUE>Security</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Dezén</NAME><VALUE>TR603</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměr pneumatiky</NAME><VALUE>195/50 R13 C</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka pneu</NAME><VALUE>195 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Profilové číslo</NAME><VALUE>50</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr ráfku</NAME><VALUE>13"</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index nosnosti</NAME><VALUE>104 (900 kg)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index rychlosti</NAME><VALUE>N (140 km/h)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. povolené huštění</NAME><VALUE>650 kPa</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Sezóna</NAME><VALUE>celoroční M+S</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Třída palivové účinnosti</NAME><VALUE>D</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Třída přilnavosti za mokra</NAME><VALUE>C</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Vnější hluk odvalování</NAME><VALUE>72 dB (B)</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>102801</CODE>
+    <EAN>4260399943180</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>2097</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Svítilna boční obrysová LED Fristom MD-013, 12–36 V, s odrazkou</NAME>
+    <DESCRIPTION><![CDATA[<p>Oranžová boční obrysová svítilna Fristom MD-013 vyznačuje boční obrys vozidla nebo přívěsu. Díky <strong>integrované odrazce</strong> už nemusíte montovat samostatné boční oranžové odrazky.</p><p>Svítilna je celá v LED provedení a sama se přizpůsobí napětí <strong>12 až 36 V</strong>; spotřeba je jen 0,25 W. Plastové těleso o rozměrech 110 × 45 × 17 mm se přišroubuje dvěma šrouby v rozteči 75 mm.</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Boční obrysové svítilny</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Svítilna boční obrysová LED Fristom MD-013, 12–36 V, s odrazkou 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/110077/svitilna-bocni-obrysova-led-fristom-md-013-12-36v-s-odrazkou-1.jpg</IMAGE>
+      <IMAGE description="Svítilna boční obrysová LED Fristom MD-013, 12–36 V, s odrazkou 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/110077/svitilna-bocni-obrysova-led-fristom-md-013-12-36v-s-odrazkou-rozmery.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Fristom</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>MD-013 Z LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>boční obrysová svítilna</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12–36 V</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>kabel</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Integrovaná odrazka</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>110 × 45 × 17 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Uchycení</NAME><VALUE>2× otvor 5 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozteč montážních otvorů</NAME><VALUE>75 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Materiál</NAME><VALUE>plast</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Spotřeba</NAME><VALUE>0,25 W</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>E9, EMC</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>110077</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>155</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>MD-013 Z LED</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Svítilna přední obrysová LED Fristom FT-069, 12–24 V</NAME>
+    <DESCRIPTION><![CDATA[<p><strong>Malá bílá obrysová svítilna s odrazkou</strong> pro označení předního obrysu přívěsu. Multivoltážní LED zdroj pracuje při 12 i 24 V.</p><ul><li>připojení dvěma Faston konektory 6,3 mm (součástí balení) – poškozenou svítilnu vyměníte bez zásahu do kabeláže</li><li>osazení pro plochý kabel QS150 (2 × 1,5 mm²)</li><li>rozměry 87 × 51 × 24 mm, dva montážní otvory Ø 3,8 mm v rozteči 76 mm</li></ul>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Svítilny a elektro &gt; Obrysové svítilny &gt; Přední obrysové svítilny</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Svítilna přední obrysová LED Fristom FT-069, 12–24 V 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/160834/svitilna-predni-obrysova-led-fristom-ft-069-12-24v-1.jpg</IMAGE>
+      <IMAGE description="Svítilna přední obrysová LED Fristom FT-069, 12–24 V 2">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/160834/svitilna-predni-obrysova-led-fristom-ft-069-12-24v-2.jpg</IMAGE>
+      <IMAGE description="Svítilna přední obrysová LED Fristom FT-069, 12–24 V 3">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/160834/svitilna-predni-obrysova-led-fristom-ft-069-12-24v-3.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce</NAME><VALUE>Fristom</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Kód výrobce</NAME><VALUE>FT-069 B LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Funkce</NAME><VALUE>přední obrysová svítilna</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Provedení</NAME><VALUE>LED</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Napětí</NAME><VALUE>12–24 V</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Určení strany</NAME><VALUE>levá i pravá</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Připojení</NAME><VALUE>2× Faston 6,3 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměry (š × v × h)</NAME><VALUE>87 × 51 × 24 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Uchycení</NAME><VALUE>2× otvor 3,8 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozteč montážních otvorů</NAME><VALUE>76 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Integrovaná odrazka</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Homologace</NAME><VALUE>ano</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>160834</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>114</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+    <EXTERNAL_CODE>FT-069 B LED</EXTERNAL_CODE>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Pneu 195/55 R10 C 98/96N Security TR603, M+S</NAME>
+    <DESCRIPTION><![CDATA[<p>Pneumatika Security TR603 195/55 R10 C je oblíbená volba pro nízké přívěsy s malými koly. Unese <strong>750 kg na kolo</strong> (index 98) při rychlosti až 140 km/h (N), má celoroční značení M+S a maximální huštění 625 kPa.</p><p>Pneumatiky s ráfkem do 10" nemusí mít energetický štítek EU.</p><p><strong>Zpětný odběr pneumatik:</strong> použité pneumatiky od vás zdarma odebereme na naší provozovně. Pneumatiky nepatří do směsného komunálního odpadu.</p>]]></DESCRIPTION>
+    <MANUFACTURER>W trailers</MANUFACTURER>
+    <SUPPLIER>W trailers</SUPPLIER>
+    <CATEGORIES>
+      <CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</CATEGORY>
+      <DEFAULT_CATEGORY>Náhradní díly pro přívěsy &gt; Pneu, disky, kola &gt; Pneu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE description="Pneu 195/55 R10 C 98/96N Security TR603, M+S 1">https://raw.githubusercontent.com/wtrailerscz-bot/w-trailers-sync/main/images/50742/pneu-195-55-r10-c-98-96n-security-tr603-750-kg-m-s-1.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY><NAME>Výrobce pneumatiky</NAME><VALUE>Security</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Dezén</NAME><VALUE>TR603</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Rozměr pneumatiky</NAME><VALUE>195/55 R10 C</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Šířka pneu</NAME><VALUE>195 mm</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Profilové číslo</NAME><VALUE>55</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Průměr ráfku</NAME><VALUE>10"</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index nosnosti</NAME><VALUE>98 (750 kg)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Index rychlosti</NAME><VALUE>N (140 km/h)</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Max. povolené huštění</NAME><VALUE>625 kPa</VALUE></TEXT_PROPERTY>
+      <TEXT_PROPERTY><NAME>Sezóna</NAME><VALUE>celoroční M+S</VALUE></TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <VISIBILITY>visible</VISIBILITY>
+    <UNIT>ks</UNIT>
+    <CODE>50742</CODE>
+    <EAN>4260399943197</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21</VAT>
+    <PRICE_VAT>1701</PRICE_VAT>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
 </SHOP>
