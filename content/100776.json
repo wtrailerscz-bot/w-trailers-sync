@@ -1,0 +1,65 @@
+{
+ "code": "100776",
+ "status": "ready",
+ "prepared": "2026-12-30",
+ "name": "Svítilna Fristom FT-121 sdružená LED 12–24 V, levá/pravá",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny",
+ "price": 647,
+ "ean": "5907556007628",
+ "manufacturer_code": "FT-121 LED",
+ "weight_kg": "",
+ "images": [
+  "images/100776/svitilna-fristom-ft-121-sdruzena-led-12-24v-l-p-bl-br-ko-1.jpg",
+  "images/100776/svitilna-fristom-ft-121-sdruzena-led-12-24v-l-p-bl-br-ko-3.jpg",
+  "images/100776/svitilna-fristom-ft-121-sdruzena-led-12-24v-l-p-bl-br-ko-4.jpg"
+ ],
+ "description_html": "<p>Kompaktní sdružená zadní svítilna <strong>Fristom FT-121</strong> v celoplošném LED provedení spojuje tři funkce: <strong>směrovku, brzdové a koncové světlo</strong>. Obrysové světlo má speciální difuzní vrstvu, díky které svítí jednolitým pruhem s elegantním neonovým efektem.</p><p>Pracuje v rozsahu 12–24 V, hodí se na levou i pravou stranu přívěsu a připojuje se přes kabel o délce 1 m. Svítilna je homologovaná (E9).</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "FT-121 LED"
+  ],
+  [
+   "Funkce",
+   "směrovka, brzdové světlo, koncové světlo"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–24 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel 1 m"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "99,5 × 93 × 39,5 mm"
+  ],
+  [
+   "Neon efekt",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Homologace",
+   "E9-11576"
+  ]
+ ],
+ "notes": "Fotka 2 (zadní strana) vyřazena – zbytky diagonálního vodoznaku dodavatele. Nesoulad napětí: název a popis 12–24 V, tabulka dodavatele 12–36 V – uvedeno 12–24 V."
+}

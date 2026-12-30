@@ -1,0 +1,82 @@
+{
+ "code": "102147",
+ "status": "ready",
+ "prepared": "2026-12-30",
+ "name": "Tažná spojka SPP ZSK-750E, 750 kg, 70 mm, V12",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Tažné spojky > Pro nebržděné přívěsy",
+ "price": 393,
+ "ean": "",
+ "manufacturer_code": "ZSK-0750E-00-00",
+ "weight_kg": "",
+ "images": [
+  "images/102147/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-1.jpg",
+  "images/102147/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-2.jpg",
+  "images/102147/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-3.jpg",
+  "images/102147/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-rozmery.jpg"
+ ],
+ "description_html": "<p>Kulová tažná spojka SPP ZSK-750E pro <strong>nebrzděné přívěsy do 750 kg</strong> se montuje na kulatou oj o průměru 70 mm. Uchycuje se dvěma svislými šrouby M12 v rozteči 90 mm.</p><p>Spojka je určena pro tažnou kouli 50 mm, dovolené svislé zatížení je 75 kg a hodnota D 7,2 kN. Rukojeť má otvor pro uzamčení zavřené spojky univerzálním zámkem (prodává se samostatně). Homologace E4 55R-01 0027.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "SPP"
+  ],
+  [
+   "Kód výrobce",
+   "ZSK-0750E-00-00"
+  ],
+  [
+   "Pro přívěsy",
+   "nebrzděné"
+  ],
+  [
+   "Max. hmotnost přívěsu",
+   "750 kg"
+  ],
+  [
+   "Max. svislé zatížení",
+   "75 kg"
+  ],
+  [
+   "Hodnota D/Dc",
+   "7,2 kN"
+  ],
+  [
+   "Průměr koule",
+   "50 mm"
+  ],
+  [
+   "Profil",
+   "trubka"
+  ],
+  [
+   "Montáž na",
+   "trubka Ø 70 mm"
+  ],
+  [
+   "Rozteč otvorů",
+   "90 mm"
+  ],
+  [
+   "Vertikální šrouby",
+   "M12"
+  ],
+  [
+   "Otvory pro uchycení",
+   "2× vertikálně"
+  ],
+  [
+   "Materiál",
+   "ocelový plech"
+  ],
+  [
+   "Homologace",
+   "E4 55R-01 0027"
+  ],
+  [
+   "Zámek součástí",
+   "ne"
+  ]
+ ],
+ "notes": "Na fotkách 1–2 je spojka na podstavci s nápisem VAPP – u spojek schváleno majitelem 7. 12. Popis dodavatele uvádí model ZSK-750C, název a kód ZSK-750E – použito 750E."
+}

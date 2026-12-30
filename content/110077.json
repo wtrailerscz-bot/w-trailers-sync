@@ -1,0 +1,76 @@
+{
+ "code": "110077",
+ "status": "ready",
+ "prepared": "2026-12-30",
+ "name": "Svítilna boční obrysová LED Fristom MD-013, 12–36 V, s odrazkou",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+ "price": 155,
+ "ean": "",
+ "manufacturer_code": "MD-013 Z LED",
+ "weight_kg": "",
+ "images": [
+  "images/110077/svitilna-bocni-obrysova-led-fristom-md-013-12-36v-s-odrazkou-1.jpg",
+  "images/110077/svitilna-bocni-obrysova-led-fristom-md-013-12-36v-s-odrazkou-rozmery.jpg"
+ ],
+ "description_html": "<p>Oranžová boční obrysová svítilna Fristom MD-013 vyznačuje boční obrys vozidla nebo přívěsu. Díky <strong>integrované odrazce</strong> už nemusíte montovat samostatné boční oranžové odrazky.</p><p>Svítilna je celá v LED provedení a sama se přizpůsobí napětí <strong>12 až 36 V</strong>; spotřeba je jen 0,25 W. Plastové těleso o rozměrech 110 × 45 × 17 mm se přišroubuje dvěma šrouby v rozteči 75 mm.</p>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "MD-013 Z LED"
+  ],
+  [
+   "Funkce",
+   "boční obrysová svítilna"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–36 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "kabel"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "110 × 45 × 17 mm"
+  ],
+  [
+   "Uchycení",
+   "2× otvor 5 mm"
+  ],
+  [
+   "Rozteč montážních otvorů",
+   "75 mm"
+  ],
+  [
+   "Materiál",
+   "plast"
+  ],
+  [
+   "Spotřeba",
+   "0,25 W"
+  ],
+  [
+   "Homologace",
+   "E9, EMC"
+  ]
+ ],
+ "notes": "Fotka 2 byla duplikát fotky 1 – vyřazena. Tabulka dodavatele uvádí i typ konektoru QS75, svítilna je ale na kabel – konektor neuveden."
+}

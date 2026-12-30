@@ -12,6 +12,41 @@
   "vapp_category": "https://www.vapp.cz/propojovaci-kabely-a-prislusenstvi-c677/",
   "vapp_category_name": "Propojovací kabely a příslušenství"
  },
+ "100776": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-fristom-ft-121-sdruzena-led-12-24v-l-p-bl-br-ko-p6546/",
+  "name": "Svítilna Fristom FT-121 sdružená LED 12-24V, L/P-BL/BR/KO",
+  "price": 647,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/sdruzene-zadni-svitilny-c664/",
+  "vapp_category_name": "Sdružené zadní svítilny"
+ },
+ "101188": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-fristom-ft-070-12-36v-qs150-p33337/?vid=13120",
+  "name": "Svítilna přední obrysová LED Fristom FT-070, 12-36V, QS150",
+  "price": 212,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
  "101345": {
   "avail": "Skladem > 10 ks",
   "href": "/ulozeni-pantu-bocnic-na-sklopne-privesy-p3s-p1s-pvs-p12217/",
@@ -54,6 +89,79 @@
   "vapp_category": "https://www.vapp.cz/panty-bocnic-c766/",
   "vapp_category_name": "Panty bočnic"
  },
+ "102147": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12-p35936/",
+  "name": "Tažná spojka SPP ZSK-750E, 750 kg, 70 mm, V12",
+  "price": 393,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "102748": {
+  "avail": "Skladem > 10 ks",
+  "href": "/tazna-spojka-spp-bc-1200gg-00-00-1200-kg-70-mm-v12-p40819/",
+  "name": "Tažná spojka SPP BC-1200GG-00-00, 1200 kg, 70 mm, V12",
+  "price": 882,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Tažné spojky > Pro nebržděné přívěsy"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Tažné spojky > Pro bržděné přívěsy"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/tazne-kulove-spojky-c615/",
+  "vapp_category_name": "Tažné kulové spojky"
+ },
+ "102801": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pneu-195-50-r13-c-104-101n-security-tr603-900-kg-m-s-p41297/",
+  "name": "Pneu 195/50 R13 C 104/101N Security TR603 (900 kg) M+S",
+  "price": 97,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "110077": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-obrysova-led-fristom-md-013-12-36v-s-odrazkou-p33334/?vid=11578",
+  "name": "Svítilna boční obrysová LED Fristom MD-013, 12-36V, s odrazkou",
+  "price": 155,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
+ },
  "110362": {
   "avail": "Skladem > 10 ks",
   "href": "/drzak-gumovy-s-protikusem-k-zajisteni-najezdu-adam-p8241/?cid=584",
@@ -69,6 +177,28 @@
   ],
   "vapp_category": "https://www.vapp.cz/najezdy-c584/",
   "vapp_category_name": "Nájezdy a rampy"
+ },
+ "160834": {
+  "avail": "Skladem > 10 ks",
+  "href": "/svitilna-predni-obrysova-led-fristom-ft-069-12-24v-p18967/",
+  "name": "Svítilna přední obrysová LED Fristom FT-069, 12-24V",
+  "price": 114,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Zadní obrysové svítilny"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/obrysove-svitilny-c656/",
+  "vapp_category_name": "Obrysové svítilny"
  },
  "30853": {
   "avail": "Skladem > 10 ks",
@@ -91,6 +221,25 @@
   "href": "/disk-4-5jx12-et30-112x5-p18795/",
   "name": "Disk 4,5Jx12 ET30 (112x5)",
   "price": 76,
+  "shop_categories": [
+   {
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Kola"
+   },
+   {
+    "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky"
+   }
+  ],
+  "vapp_category": "https://www.vapp.cz/pneu-kola-disky-c695/",
+  "vapp_category_name": "Pneu, kola, disky"
+ },
+ "50742": {
+  "avail": "Skladem > 10 ks",
+  "href": "/pneu-195-55-r10-c-98-96n-security-tr603-750-kg-m-s-p21219/",
+  "name": "Pneu 195/55 R10 C 98/96N Security TR603 (750 kg) M+S",
+  "price": 701,
   "shop_categories": [
    {
     "path": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu"

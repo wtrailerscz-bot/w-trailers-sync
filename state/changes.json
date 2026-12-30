@@ -1,5 +1,97 @@
 {
- "availability": [],
+ "availability": [
+  {
+   "code": "100486",
+   "name": "Svítilna doplňková obrysová LED Fristom FT-038 I (12-36V) na držáku",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
+  },
+  {
+   "code": "100554",
+   "name": "Svítilna přední obrysová LED WAS W97.1, 12-24V, plochá",
+   "new": "Skryto",
+   "old": "Skladem",
+   "vapp": "Obvykle 21 dnů"
+  },
+  {
+   "code": "100839",
+   "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Levá, 12-36V s kabelem",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
+  },
+  {
+   "code": "100840",
+   "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Pravá, 12-36V s kabelem",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
+  },
+  {
+   "code": "100950",
+   "name": "Svítilna boční obrysová LED Fristom FT-004 Z, s odrazkou, QS150",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
+  },
+  {
+   "code": "101894",
+   "name": "Svítilna Fristom FT-270 sdružená LED 12V, L-BL/BR/KO/ML/RZ, int. kontrolbox, baj5, IP68",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "101895",
+   "name": "Svítilna Fristom FT-270 sdružená LED 12V, P-BL/BR/KO/CO/RZ, int. kontrolbox, baj5, IP68",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "102029",
+   "name": "Disk 5Jx13 ET30 (112x5)",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem posledních > 10 ks"
+  },
+  {
+   "code": "110434",
+   "name": "Svítilna přední obrysová LED Fristom MD-013, 12-36V, s odrazkou",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
+  },
+  {
+   "code": "160500",
+   "name": "Svítilna přední obrysová LED Fristom FT-060, 12-36V",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
+  },
+  {
+   "code": "160701",
+   "name": "Svítilna boční obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "260205",
+   "name": "Svítilna doplňková obrysová LED Lucidity 26560K, 12-24V, L/P, závěsná, QS150",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem > 10 ks"
+  },
+  {
+   "code": "600050",
+   "name": "Disk 6Jx13 ET30 5×112, nosnost 950 kg",
+   "new": "Skladem",
+   "old": "Skryto",
+   "vapp": "Skladem 10 ks"
+  }
+ ],
  "code": [
   {
    "code": "990083",
@@ -7,7 +99,7 @@
    "vapp_code": "110109"
   }
  ],
- "date": "2026-12-28",
+ "date": "2026-12-30",
  "low": [
   {
    "code": "100035",
@@ -15,14 +107,14 @@
    "vapp": "Skladem 6 ks"
   },
   {
+   "code": "100037",
+   "name": "Winterhoff přezka litinová EXZV 10-2 se stavitelným třmenem (bez protikusu)",
+   "vapp": "Skladem 9 ks"
+  },
+  {
    "code": "100046",
    "name": "Svítilna AJ.BA FP11 sdružená, L/P-BL/BR/KO",
    "vapp": "Skladem 10 ks"
-  },
-  {
-   "code": "100065",
-   "name": "Pneu 185 R14 C 104/102N Security TR603 M+S",
-   "vapp": "Skladem 1 ks"
   },
   {
    "code": "100144",
@@ -32,11 +124,6 @@
   {
    "code": "100153",
    "name": "Blatník plechový kombi 13''/190 mm s gumovým lemem, (2.jakost)",
-   "vapp": "Skladem 5 ks"
-  },
-  {
-   "code": "100176",
-   "name": "Svítilna Fristom FT-130 sdružená LED 12-24V, L/P-BL/BR/KO/ML/RZ, baj5",
    "vapp": "Skladem 5 ks"
   },
   {
@@ -60,6 +147,11 @@
    "vapp": "Skladem 2 ks"
   },
   {
+   "code": "100262",
+   "name": "Svítilna přední obrysová LED WAS W61/283, 12–24 V, 3 diody",
+   "vapp": "Skladem 7 ks"
+  },
+  {
    "code": "100266",
    "name": "Svítilna doplňková obrysová LED WAS W23/125, 12-24V, závěsná",
    "vapp": "Skladem 10 ks"
@@ -67,7 +159,7 @@
   {
    "code": "100279",
    "name": "Svítilna doplňková obrysová LED WAS 275 malá, 12-24V, P/L 50 mm",
-   "vapp": "Skladem 9 ks"
+   "vapp": "Skladem 1 ks"
   },
   {
    "code": "100294",
@@ -95,11 +187,6 @@
    "vapp": "Skladem 10 ks"
   },
   {
-   "code": "100408",
-   "name": "Svítilna Fristom FT-270 sdružená LED 12V, P-BL/BR/KO/CO, int. kontrolbox, baj5, IP68",
-   "vapp": "Skladem 4 ks"
-  },
-  {
    "code": "100426",
    "name": "Svítilna boční obrysová LED WAS W64, 12–24 V, eliptická na držáku",
    "vapp": "Skladem 9 ks"
@@ -107,11 +194,6 @@
   {
    "code": "100456",
    "name": "Svítilna doplňková obrysová LED WAS W23rf, 12-24V, závěsná, QS150",
-   "vapp": "Skladem 6 ks"
-  },
-  {
-   "code": "100530",
-   "name": "Svítilna Fristom FT-088 sdružená, L-BL/BR/KO/ML/RZ",
    "vapp": "Skladem 6 ks"
   },
   {
@@ -123,11 +205,6 @@
    "code": "100553",
    "name": "Svítilna boční obrysová LED WAS W97.1, 12–24 V, plochá",
    "vapp": "Skladem 8 ks"
-  },
-  {
-   "code": "100554",
-   "name": "Svítilna přední obrysová LED WAS W97.1, 12-24V, plochá",
-   "vapp": "Skladem 1 ks"
   },
   {
    "code": "100617",
@@ -157,12 +234,7 @@
   {
    "code": "100995",
    "name": "Spirálový kabel 8žilový 3,2 m",
-   "vapp": "Skladem 6 ks"
-  },
-  {
-   "code": "101086",
-   "name": "Svítilna doplňková obrysová LED Fristom FT-009 C, 12–36 V, 133 mm, QS150",
-   "vapp": "Skladem 10 ks"
+   "vapp": "Skladem 5 ks"
   },
   {
    "code": "101153",
@@ -245,6 +317,16 @@
    "vapp": "Skladem 1 ks"
   },
   {
+   "code": "101894",
+   "name": "Svítilna Fristom FT-270 sdružená LED 12V, L-BL/BR/KO/ML/RZ, int. kontrolbox, baj5, IP68",
+   "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "101895",
+   "name": "Svítilna Fristom FT-270 sdružená LED 12V, P-BL/BR/KO/CO/RZ, int. kontrolbox, baj5, IP68",
+   "vapp": "Skladem 10 ks"
+  },
+  {
    "code": "101958",
    "name": "Kotvicí oko do lišty AirLine 63 mm, zatížení 1350 daN, pozinkované",
    "vapp": "Skladem 4 ks"
@@ -255,9 +337,19 @@
    "vapp": "Skladem 9 ks"
   },
   {
+   "code": "102029",
+   "name": "Disk 5Jx13 ET30 (112x5)",
+   "vapp": "Skladem posledních > 10 ks"
+  },
+  {
    "code": "102040",
    "name": "Opěrné kolečko automatické DTR 60, 200×60 mm, 250 kg",
    "vapp": "Skladem 10 ks"
+  },
+  {
+   "code": "102212",
+   "name": "Zástrčka - vidlice 13 pól 12V, Karox VPS-1312",
+   "vapp": "Skladem 7 ks"
   },
   {
    "code": "102577",
@@ -295,11 +387,6 @@
    "vapp": "Skladem 2 ks"
   },
   {
-   "code": "110397",
-   "name": "Opěrné kolečko automat AL-KO 60 200x50 500/300 kg",
-   "vapp": "Skladem 7 ks"
-  },
-  {
    "code": "110414",
    "name": "Opěrná noha WW ST 48-120 (600 mm s výsuvem 220 mm) 150 kg",
    "vapp": "Skladem 8 ks"
@@ -310,24 +397,14 @@
    "vapp": "Skladem 7 ks"
   },
   {
-   "code": "160544",
-   "name": "Svítilna přední obrysová LED Fristom FT-060 na držáku, LEVÁ, 12-36V",
-   "vapp": "Skladem 7 ks"
-  },
-  {
-   "code": "160555",
-   "name": "Svítilna přední obrysová LED Fristom FT-060 na držáku, PRAVÁ, 12-36V",
-   "vapp": "Skladem 9 ks"
-  },
-  {
    "code": "160700",
    "name": "Svítilna přední obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
    "vapp": "Skladem 10 ks"
   },
   {
-   "code": "160854",
-   "name": "Svítilna přední obrysová LED Fristom FT-069 na držáku, 12-24V",
-   "vapp": "Skladem 5 ks"
+   "code": "160701",
+   "name": "Svítilna boční obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
+   "vapp": "Skladem 10 ks"
   },
   {
    "code": "188302",
@@ -352,7 +429,7 @@
   {
    "code": "31166",
    "name": "Nájezd pro motocykl 2070/220 mm (300 kg) pozink",
-   "vapp": "Skladem 9 ks"
+   "vapp": "Skladem 8 ks"
   },
   {
    "code": "40003",
@@ -365,14 +442,14 @@
    "vapp": "Skladem 8 ks"
   },
   {
-   "code": "500019",
-   "name": "Disk 5,5Jx13 H2 ET30 (112x5)",
-   "vapp": "Skladem 8 ks"
-  },
-  {
    "code": "50164",
    "name": "Disk 4,5Jx12 ET20 (112x5) Kenda",
    "vapp": "Skladem 7 ks"
+  },
+  {
+   "code": "600050",
+   "name": "Disk 6Jx13 ET30 5×112, nosnost 950 kg",
+   "vapp": "Skladem 10 ks"
   },
   {
    "code": "70013",
@@ -392,7 +469,7 @@
   {
    "code": "70099",
    "name": "Čelisti brzdové AL-KO 1635/1636/1637 malá sada 47 na 2 kola",
-   "vapp": "Skladem 7 ks"
+   "vapp": "Skladem 5 ks"
   },
   {
    "code": "70110",
@@ -402,7 +479,7 @@
   {
    "code": "80026",
    "name": "Tažná spojka AL-KO Profi AK 351, 3500 kg, 60 mm, H16, bez příslušenství",
-   "vapp": "Skladem 8 ks"
+   "vapp": "Skladem 7 ks"
   },
   {
    "code": "80078",
@@ -472,10 +549,16 @@
   {
    "code": "90361",
    "name": "Ložisko kuličkové FBJ 6205-2RS (52x25/h15) pro náboj Sportjacht Z201",
-   "vapp": "Skladem 4 ks"
+   "vapp": "Skladem 3 ks"
   }
  ],
- "missing": [],
+ "missing": [
+  {
+   "code": "50031",
+   "name": "Pneu 155 R13 C 91/89N Kargomax ST-6000 M+S",
+   "runs": 1
+  }
+ ],
  "price": [],
  "price_guarded": [
   {
@@ -507,6 +590,5 @@
    "pct": -25.2
   }
  ],
- "removed": [],
- "published": []
+ "removed": []
 }

@@ -1,0 +1,77 @@
+{
+ "code": "101188",
+ "status": "ready",
+ "prepared": "2026-12-30",
+ "name": "Svítilna přední obrysová LED Fristom FT-070, 12–36 V, QS150",
+ "brand": "W trailers",
+ "category_path": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+ "price": 212,
+ "ean": "",
+ "manufacturer_code": "FT-070 B LED QS150",
+ "weight_kg": "",
+ "images": [
+  "images/101188/svitilna-predni-obrysova-led-fristom-ft-070-12-36v-qs150-1.jpg",
+  "images/101188/svitilna-predni-obrysova-led-fristom-ft-070-12-36v-qs150-3.jpg",
+  "images/101188/svitilna-predni-obrysova-led-fristom-ft-070-12-36v-qs150-4.jpg"
+ ],
+ "description_html": "<h3>Bílé přední obrysové světlo s neonovým efektem</h3><ul><li>LED provedení s automatickým přizpůsobením napětí <strong>12–36 V</strong></li><li>integrovaná odrazka a neonový efekt světelného pruhu</li><li>připojení konektorem <strong>QS150 (SNAP-IN)</strong> na plochý kabel – stačí nacvaknout, bez stahování izolace</li><li>zapojení: pin „+“ hnědý (případně černý) vodič, pin „−“ modrý (případně bílý) vodič</li><li>rozměry 126 × 51 × 26 mm, spotřeba cca 1 W</li><li>provozní teplota −30 až +55 °C, homologace E9</li></ul>",
+ "params": [
+  [
+   "Výrobce",
+   "Fristom"
+  ],
+  [
+   "Kód výrobce",
+   "FT-070 B LED QS150"
+  ],
+  [
+   "Funkce",
+   "přední obrysová svítilna"
+  ],
+  [
+   "Provedení",
+   "LED"
+  ],
+  [
+   "Napětí",
+   "12–36 V"
+  ],
+  [
+   "Určení strany",
+   "levá i pravá"
+  ],
+  [
+   "Připojení",
+   "konektor QS150 (SNAP-IN)"
+  ],
+  [
+   "Rozměry (š × v × h)",
+   "126 × 51 × 26 mm"
+  ],
+  [
+   "Integrovaná odrazka",
+   "ano"
+  ],
+  [
+   "Neon efekt",
+   "ano"
+  ],
+  [
+   "Vyměnitelné sklo",
+   "ne"
+  ],
+  [
+   "Spotřeba",
+   "1 W"
+  ],
+  [
+   "Provozní teplota",
+   "−30 až +55 °C"
+  ],
+  [
+   "Homologace",
+   "E9"
+  ]
+ ],
+ "notes": "Fotka 2 byla duplikát fotky 1 – vyřazena."
+}
