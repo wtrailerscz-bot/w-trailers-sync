@@ -706,7 +706,8 @@
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-038--12-36v-/"
  },
  "100486": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
   "name": "Svítilna doplňková obrysová LED Fristom FT-038 I (12-36V) na držáku",
   "price": 243,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-038-i--12-36v--na-drzaku/"
@@ -789,8 +790,7 @@
   "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-was-w97-1-12-24-v-plocha/"
  },
  "100554": {
-  "avail": "Skladem",
-  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+  "avail": "Skryto",
   "name": "Svítilna přední obrysová LED WAS W97.1, 12-24V, plochá",
   "price": 134,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-was-w97-1--12-24v--plocha/"
@@ -1213,6 +1213,13 @@
   "price": 247,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-was-w64-12-24-v-elipticka-na-drzaku-qs150/"
  },
+ "100776": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny",
+  "name": "Svítilna Fristom FT-121 sdružená LED 12–24 V, levá/pravá",
+  "price": 647,
+  "url": "https://www.w-trailers.cz/svitilna-fristom-ft-121-sdruzena-led-12-24-v-leva-prava/"
+ },
  "100807": {
   "avail": "Skladem",
   "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny",
@@ -1262,13 +1269,15 @@
   "url": "https://www.w-trailers.cz/svitilna-aspock-multipoint-iii-sdruzena--p-bl-br-ko-co-rz--baj5/"
  },
  "100839": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
   "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Levá, 12-36V s kabelem",
   "price": 321,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-140-a-leva--12-36v-s-kabelem/"
  },
  "100840": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
   "name": "Svítilna doplňková obrysová LED Fristom FT-140 A Pravá, 12-36V s kabelem",
   "price": 321,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-fristom-ft-140-a-prava--12-36v-s-kabelem/"
@@ -1386,7 +1395,8 @@
   "url": "https://www.w-trailers.cz/zaver-bocnic---prezka-mala-knott--bez-protikusu--bez-pojistky-106-mm/"
  },
  "100950": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
   "name": "Svítilna boční obrysová LED Fristom FT-004 Z, s odrazkou, QS150",
   "price": 198,
   "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-fristom-ft-004-z--s-odrazkou--qs150/"
@@ -1502,6 +1512,13 @@
   "name": "Svítilna boční obrysová LED WAS W198, 12–24 V, eliptická, neon efekt, na držáku",
   "price": 214,
   "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-was-w198-12-24-v-elipticka-neon-efekt-na-drzaku/"
+ },
+ "101188": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+  "name": "Svítilna přední obrysová LED Fristom FT-070, 12–36 V, QS150",
+  "price": 212,
+  "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-ft-070-12-36-v-qs150/"
  },
  "101191": {
   "avail": "Skladem",
@@ -2224,13 +2241,15 @@
   "url": "https://www.w-trailers.cz/karox-sp50-klip-na-upinaci-popruh-50-mm/"
  },
  "101894": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny",
   "name": "Svítilna Fristom FT-270 sdružená LED 12V, L-BL/BR/KO/ML/RZ, int. kontrolbox, baj5, IP68",
   "price": 998,
   "url": "https://www.w-trailers.cz/svitilna-fristom-ft-270-sdruzena-led-12v--l-bl-br-ko-ml-rz--int--kontrolbox--baj5--ip68/"
  },
  "101895": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Sdružené zadní svítilny",
   "name": "Svítilna Fristom FT-270 sdružená LED 12V, P-BL/BR/KO/CO/RZ, int. kontrolbox, baj5, IP68",
   "price": 998,
   "url": "https://www.w-trailers.cz/svitilna-fristom-ft-270-sdruzena-led-12v--p-bl-br-ko-co-rz--int--kontrolbox--baj5--ip68/"
@@ -2327,7 +2346,8 @@
   "url": "https://www.w-trailers.cz/kolovy-sroub-m12x1-5x28-kulova-dosedaci-plocha-10-9-pro-alu-disky/"
  },
  "102029": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky",
   "name": "Disk 5Jx13 ET30 (112x5)",
   "price": 1006,
   "url": "https://www.w-trailers.cz/disk-5jx13-et30--112x5/"
@@ -2478,6 +2498,13 @@
   "name": "Tažná spojka SPP ZSK-750D, 750 kg, 60 mm, V12",
   "price": 393,
   "url": "https://www.w-trailers.cz/tazna-spojka-spp-zsk-750d--750-kg--60-mm--v12/"
+ },
+ "102147": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Tažné spojky > Pro nebržděné přívěsy",
+  "name": "Tažná spojka SPP ZSK-750E, 750 kg, 70 mm, V12",
+  "price": 393,
+  "url": "https://www.w-trailers.cz/tazna-spojka-spp-zsk-750e-750-kg-70-mm-v12/"
  },
  "102148": {
   "avail": "Skladem",
@@ -2843,6 +2870,13 @@
   "price": 91,
   "url": "https://www.w-trailers.cz/zasuvka-7-pol-12v-plast-rovne-boky-s-odpojovanim-mlhovky--b-o/"
  },
+ "102748": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Tažné spojky > Pro nebržděné přívěsy",
+  "name": "Tažná spojka SPP BC-1200GG, 1200 kg, 70 mm, V12",
+  "price": 882,
+  "url": "https://www.w-trailers.cz/tazna-spojka-spp-bc-1200gg-1200-kg-70-mm-v12/"
+ },
  "102751": {
   "avail": "Skladem",
   "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky",
@@ -2870,6 +2904,13 @@
   "name": "Kolečko opěrné automat AK60-500, trubka 60 mm, 500 kg, 200x60",
   "price": 1552,
   "url": "https://www.w-trailers.cz/kolecko-operne-automat-ak60-500-trubka-60-mm-500-kg-200x60/"
+ },
+ "102801": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu",
+  "name": "Pneu 195/50 R13 C 104/101N Security TR603, M+S",
+  "price": 2097,
+  "url": "https://www.w-trailers.cz/pneu-195-50-r13-c-104-101n-security-tr603-m-s/"
  },
  "102817": {
   "avail": "Skladem",
@@ -3052,6 +3093,13 @@
   "name": "Zajišťovací gumotah nájezdů 36 cm, Ø 8 mm",
   "price": 123,
   "url": "https://www.w-trailers.cz/zajistovaci-gumotah-najezdu-36-cm-8-mm/"
+ },
+ "110077": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
+  "name": "Svítilna boční obrysová LED Fristom MD-013, 12–36 V, s odrazkou",
+  "price": 155,
+  "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-fristom-md-013-12-36-v-s-odrazkou/"
  },
  "110081": {
   "avail": "Skladem",
@@ -3479,7 +3527,8 @@
   "url": "https://www.w-trailers.cz/sroub-m10-67-s-plastovou-ruzici-k-uchyceni-najezdu/"
  },
  "110434": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
   "name": "Svítilna přední obrysová LED Fristom MD-013, 12-36V, s odrazkou",
   "price": 155,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-md-013--12-36v--s-odrazkou/"
@@ -3695,7 +3744,8 @@
   "url": "https://www.w-trailers.cz/sroub-kolovy-m12-1-5-24-kuzelovy-8-8/"
  },
  "160500": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
   "name": "Svítilna přední obrysová LED Fristom FT-060, 12-36V",
   "price": 132,
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-ft-060--12-36v/"
@@ -3722,10 +3772,18 @@
   "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-ft-076-12-36-v-kabel-qs75/"
  },
  "160701": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Boční obrysové svítilny",
   "name": "Svítilna boční obrysová LED Fristom FT-076, 12–36 V, kabel QS75",
   "price": 139,
   "url": "https://www.w-trailers.cz/svitilna-bocni-obrysova-led-fristom-ft-076-12-36-v-kabel-qs75/"
+ },
+ "160834": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Přední obrysové svítilny",
+  "name": "Svítilna přední obrysová LED Fristom FT-069, 12–24 V",
+  "price": 114,
+  "url": "https://www.w-trailers.cz/svitilna-predni-obrysova-led-fristom-ft-069-12-24-v/"
  },
  "160843": {
   "avail": "Skladem",
@@ -3763,7 +3821,8 @@
   "url": "https://www.w-trailers.cz/lanovod-brzdovy-al-ko-profi-long-life-530-726-mm-rychlomont-s-cockou-/"
  },
  "260205": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Svítilny a elektro > Obrysové svítilny > Doplňkové obrysové svítilny",
   "name": "Svítilna doplňková obrysová LED Lucidity 26560K, 12-24V, L/P, závěsná, QS150",
   "price": 422,
   "url": "https://www.w-trailers.cz/svitilna-doplnkova-obrysova-led-lucidity-26560k--12-24v--l-p--zavesna--qs150/"
@@ -4345,6 +4404,13 @@
   "price": 64,
   "url": "https://www.w-trailers.cz/sroub-kolovy-m12-1-5-28-kuzelovy-10-9-pro-alu-disky/"
  },
+ "50742": {
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu",
+  "name": "Pneu 195/55 R10 C 98/96N Security TR603, M+S",
+  "price": 1701,
+  "url": "https://www.w-trailers.cz/pneu-195-55-r10-c-98-96n-security-tr603-m-s/"
+ },
  "50789": {
   "avail": "Skladem",
   "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Pneu",
@@ -4353,7 +4419,8 @@
   "url": "https://www.w-trailers.cz/pneu-175-70-r13-86n-security-m-s/"
  },
  "600050": {
-  "avail": "Skryto",
+  "avail": "Skladem",
+  "category": "Náhradní díly pro přívěsy > Pneu, disky, kola > Disky",
   "name": "Disk 6Jx13 ET30 5×112, nosnost 950 kg",
   "price": 941,
   "url": "https://www.w-trailers.cz/disk-6jx13-et30-5-112-nosnost-950-kg/"
